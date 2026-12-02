@@ -4,6 +4,7 @@
 
 - Link the README introduction directly to the standards catalog and explain that projects can adapt standards at any time.
 - Add a concise customization sequence: choose, explain, confirm, update and verify. Reuse existing project authority and records, distinguish local rules, and keep changes readable for people and AI.
+- Make the purpose explicit: prevent careless AI-generated code and rushed, unreviewed projects. Welcome community ideas, suggestions, clearer wording and practical examples in the README and contribution guide.
 - Clarify existing customization guidance without changing numbered rules, licensing, visibility or setup defaults.
 
 ## 0.3.1 — draft

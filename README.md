@@ -6,6 +6,8 @@ RES helps you, your developers and your AI tools agree on **what to build, how t
 
 Adapt the standards to your project's needs at any time. Keep changes clear and concise: **what changes, why, and how to check the result.** See [how to customize RES](docs/customization.md#adapt-the-standards-at-any-time).
 
+**Built in public, improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
+
 [Get started](#get-started) · [How it helps](#how-res-helps) · [Read the full guide](docs/guide.md)
 
 ## Get started
@@ -50,6 +52,14 @@ Your AI needs access to this repository and permission to edit your project. If 
 That last part is **governance**: a clear agreement about how the project is run and who decides.
 
 RES provides guidance and starting documents. Your project still needs real tests and working release controls; copying documents alone does not make it safe or complete.
+
+## Why RES exists
+
+RES aims to prevent **AI slop and cowboy coding**: software rushed out without clear intent, meaningful checks or responsibility for the result.
+
+It helps people build with confidence and creativity while keeping work understandable, tested, focused and secure. Human and AI contributions both need clear instructions, sound judgment and evidence that the result works.
+
+RES should improve through real experience. Share unclear wording, missing guidance, unnecessary complexity or a practice that helped your project. You do not need to write code to contribute an idea.
 
 ## Starting fresh or already building?
 
