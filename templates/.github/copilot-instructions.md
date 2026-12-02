@@ -1,0 +1,1 @@
+Read and follow the project's root `AGENTS.md`, `PROJECT.md` and applicable adopted RES standards. Use documented commands and review gates. Preserve unrelated behavior, protect secrets and permissions, and report actual checks, blockers and assumptions. Do not assume missing instructions or failing gates are approved exceptions.

@@ -1,0 +1,13 @@
+# Development workflows
+
+These are practical procedures for applying the [standards](../standards/README.md). Adjust depth to the risk tier without omitting applicable mandatory controls. An unverified gate remains unverified; use a valid exception only where permitted.
+
+| Workflow | When to use |
+|---|---|
+| [New project](new-project.md) | Starting or adopting a project |
+| [Feature development](feature-development.md) | Changing behavior or adding functionality |
+| [Bug fix](bug-fix.md) | Correcting a defect |
+| [Code review](code-review.md) | Reviewing a proposed change |
+| [Security review](security-review.md) | Changing a trust boundary or responding to security concerns |
+| [Release](release.md) | Preparing or shipping a revision |
+| [Incident response](incident-response.md) | Handling an operational or security incident |
