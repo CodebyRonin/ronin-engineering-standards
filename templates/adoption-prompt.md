@@ -3,13 +3,24 @@
 Paste this into the intended project's AI coding tool. It authorizes local setup within existing project restrictions; it does not grant a license or authorize publication or deployment.
 
 ```text
-Add RES to this project: https://github.com/CodebyRonin/ronin-engineering-standards
+Help this project use RES:
+https://github.com/CodebyRonin/ronin-engineering-standards
 
-First ask: "Keep weekly RES update checks (recommended), turn them off, or choose daily/monthly?" Reuse any preference I already gave; wait for confirmation before scheduling.
+First ask whether I want weekly update checks (recommended), Off, or
+daily/monthly. Keep any choice I already made. Wait for confirmation before
+scheduling.
 
-Read START_HERE.md from one verified RES revision and follow the appropriate setup path. Inspect existing governance, versions and launch status first. Preserve them; add only what is missing. Use relevant rules and existing documents instead of loading or copying the entire repository.
+Read START_HERE.md from one verified RES revision and follow the setup path
+that fits this project. Look at its current rules, version and launch
+status. Keep what already works and add only what is missing. Read relevant
+files instead of loading the whole repository.
 
-Make the appropriate local setup changes within my authorization. Verify the result and report the pinned revision, any approval still needed, changes, checks and gaps. Do not deploy, publish, alter permissions or licensing, or overwrite unrelated work.
+Make only the local setup changes I have authorized. Check the result and
+tell me what changed, which RES revision is used, and what still needs my
+approval.
+
+Do not deploy, publish, change permissions or licensing, or overwrite
+unrelated work.
 ```
 
 The agent begins with [START_HERE.md](../START_HERE.md), then reads setup details relevant to the observed project. Use the same source commit for all RES files. If access is unavailable, report it and use a verified local copy; never claim inaccessible material was read.
