@@ -1,8 +1,8 @@
 # Efficient AI sessions
 
-**Read the checkpoint → load relevant instructions → work → verify → save progress → finish.**
+This workflow helps an AI start, resume and finish work without repeatedly reading the whole project. Use a short checkpoint to preserve useful progress for the next session.
 
-A checkpoint is a short record that helps the next person or AI continue.
+**Read the checkpoint → load relevant instructions → work → verify → save progress → finish.**
 
 This workflow explains `AI-001`, `AI-006`–`AI-011`, `DOC-004`, `TEST-008` and `REL-009` within the project's selected scope; reading it does not enable disabled modules. Efficiency changes how context and evidence are retrieved; it does not waive requirements.
 
@@ -37,7 +37,7 @@ Keep the current checkpoint to a useful short summary with evidence links; updat
 
 Use focused checks while developing and retain applicable final gates. Reuse earlier results only under the project's approved policy, with matching inputs, sufficient freshness and links showing what was checked, when and where. Rerun affected or uncertain checks. A past green run does not prove current deployment state.
 
-For unchanged upstream metadata, stop after the small status check. If automation can perform that comparison without a model, prefer it; launch AI review only for a new relevant candidate or an error needing investigation.
+For unchanged source metadata and relevant local fingerprints, stop after the small status check. Reuse accepted or ignored area decisions only while their inputs and authority match. Follow the [update workflow](res-updates.md) for core-only comparison and merge; never replace project edits automatically. If automation can compare metadata and hashes without a model, prefer it; launch AI review only when changes or errors need investigation.
 
 ## Finish and measure honestly
 

@@ -1,8 +1,8 @@
 # Incident response
 
-**Assess impact → contain → investigate → recover → learn.**
+This workflow guides the response to an operational or security incident. Use it to protect users, restore service and record what happened within approved authority.
 
-Use this for an operational or security incident. Act within the approved incident procedure.
+**Assess impact → contain → investigate → recover → learn.**
 
 1. Identify the impact and scope, notify the accountable operator, protect users and preserve relevant evidence securely. Distinguish confirmed observations from hypotheses.
 2. Contain within approved authority: isolate compromised access, stop unsafe processing or roll back when justified. Do not destroy evidence, expose secrets or make irreversible changes without authorization.

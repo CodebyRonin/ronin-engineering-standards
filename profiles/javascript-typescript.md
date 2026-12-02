@@ -1,6 +1,6 @@
 # JavaScript and TypeScript
 
-Use this guidance for projects built with JavaScript or TypeScript.
+This file adds JavaScript and TypeScript guidance for dependencies, browser safety and checks. Adapt it to the runtimes and browsers your project supports.
 
 - Record runtime and package-manager versions. Commit application lockfiles where appropriate so dependencies can be reproduced.
 - Use TypeScript or deliberate runtime checks at important boundaries. Type declarations alone do not validate incoming JSON.

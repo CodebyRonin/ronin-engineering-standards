@@ -1,5 +1,7 @@
 # Release management
 
+This workflow explains how to prepare, authorize, deliver and verify a release. Use it to keep the candidate, required checks and recovery plan clear.
+
 **Choose candidate → verify → prepare recovery → authorize → deploy → check the result.**
 
 Use the project's adopted rules and release policy. A candidate is the exact revision or build proposed for delivery. A gate is a required check or approval.

@@ -1,3 +1,6 @@
+# Check the RES library automatically for pull requests or a manual run.
+# This runs file validation and validator tests; it does not deploy an application.
+
 name: Validate RES
 
 on:

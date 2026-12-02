@@ -6,7 +6,7 @@ RES helps you, your developers and your AI tools agree on **what to build, how t
 
 Adapt the standards to your project's needs at any time. Keep changes clear and concise: **what changes, why, and how to check the result.** See [how to customize RES](docs/customization.md#adapt-the-standards-at-any-time).
 
-**Open source under [MIT](LICENSE), improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
+**Open source, improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
 
 [Get started](#get-started) · [How it helps](#how-res-helps) · [Read the full guide](docs/guide.md)
 
@@ -83,7 +83,11 @@ Choosing a few modules does not mean the project follows the full standard. [See
 
 The next setup question offers **Weekly checks by default**, **Off**, or daily/monthly.
 
-Your choice is confirmed before a schedule is created. Off means no automatic checks; you can still request a one-off check. When RES changes, the AI explains relevant updates for review before changing your project's adopted rules.
+Your choice is confirmed before a schedule is created. Off means no automatic checks; you can still request a one-off check.
+
+**Update → check your changes → compare, ignore or accept → verify → updated RES.**
+
+Updates target RES-owned parts and **merge by default**, preserving your customizations. Compare the proposal, accept the merge, ignore a change, or explicitly overwrite the named area. Unchanged accepted or ignored decisions are remembered; only affected areas need review again. [How updates work](workflows/res-updates.md).
 
 ## Go deeper when you need to
 
@@ -97,7 +101,7 @@ You do not need to read the whole repository to begin.
 
 ## Status and licensing
 
-**Draft 0.3.2 · CodeByRonin**
+**Draft 0.4.0 · CodeByRonin**
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 

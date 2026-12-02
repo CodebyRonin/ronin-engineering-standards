@@ -1,11 +1,12 @@
 # RES — project entry point
 
-Keep this short. This is the only RES selection record; point to existing project rules instead of copying them.
+This template is the project's short starting file for RES. Record included parts and their source once, then link to existing project instructions and update decisions.
 
 At new setup, offer FULL (recommended) or choosing parts, then ask about update frequency. Keep prior choices. FULL is only a proposal until confirmed; it does not require loading all files for every task.
 
 - Status: [PROPOSED / ACTIVE / REMOVING / REMOVED]
-- Source: [version, full commit, local reference directory or remote source]
+- Source: [version, full commit, local reference directory or remote source; clean baseline for comparison]
+- Update state: [complete at recorded source / pending / PARTIAL; link to per-area source overrides when partial]
 - Scope: [FULL / SELECTED / REFERENCE ONLY; confirmed owner choice and date]
 - Project authority and working rules: [existing file/section]
 - Current task / checkpoint: [existing location]
@@ -25,9 +26,18 @@ Read existing project authority first, then only enabled parts relevant to the t
 
 ## Updates
 
-- Confirmed preference: [weekly / daily / monthly / off]
+- Confirmed preference: [weekly / daily / monthly / off, or link to the single policy field; do not duplicate it]
 - Mechanism and record: [matching job reference or session-start record; timing/timezone]
-- Upgrade authority: [who accepts the exact revision and scope]
+- Upgrade authority: [who accepts new or changed area decisions; existing valid decisions are reused]
+- Update decisions and recovery: [existing record; MERGE by default, explicit scoped overwrite only]
+
+For a partial update, record only source exceptions here or link to one existing record:
+
+| Area | Actual clean RES source revision and path | Local result reference / reason |
+|---|---|---|
+| [rule ID or exact path and section] | [full commit; overrides the shared source for this area] | [merged result hash or path; ignored, customized or blocked] |
+
+Omit this table for a uniform source. Never replace project-owned rules or filled templates during a core update.
 
 ## Setup additions and removal
 

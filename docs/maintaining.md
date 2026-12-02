@@ -1,6 +1,6 @@
 # How RES maintains itself
 
-RES follows the same ideas it recommends: one source of instructions, small changes, explicit scope, useful tests, preserved history and a clear handoff. This guide applies to the library itself.
+This guide explains how to maintain the RES library itself. Use it to place files correctly, write clear instructions and check a change before publishing it.
 
 ## How this repository works
 
@@ -19,6 +19,8 @@ RES follows the same ideas it recommends: one source of instructions, small chan
 | Location | Purpose |
 |---|---|
 | Root entry and metadata files | Human overview, RES starting file, AI tool entry files, version/history and contribution entry |
+| LICENSE | Standard MIT permission and disclaimer text; keep its wording intact |
+| VERSION | The product's current version number; keep it machine-readable |
 | foundation/ | Principles, scope and governance |
 | standards/ | Numbered rules and topic catalog |
 | workflows/ | Optional procedures for specific work |
@@ -33,11 +35,13 @@ Prefer extending the correct existing file to creating another authority. Add a 
 
 ## Write for people and AI
 
-Use the simplest wording that preserves the meaning. Begin each instruction file with its purpose or when to use it. For a procedure, prefer a short sequence such as **fix → test → owner acceptance → freeze**, then explain conditions that affect the result.
+Use the simplest wording that preserves the meaning. Start each readable file with a human-readable summary of no more than three sentences: what the file does and, when useful, what the reader would change. For a procedure, prefer a short sequence such as **fix → test → owner acceptance → freeze**, then explain conditions that affect the result.
 
 State who acts, when the instruction applies, what to do, and how the result is checked where those details matter. Define necessary technical terms where they appear. If judgment is needed, identify the decision, responsible role and record instead of leaving a vague “as appropriate.”
 
-Keep one authoritative instruction; do not add a second simplified rulebook. Preserve exact rule IDs, requirement levels, exceptions and machine-readable syntax. Examples explain a rule and do not silently add requirements. Keep code and configuration as technical as they need to be.
+Keep one authoritative instruction; do not add a second simplified rulebook. Preserve exact rule IDs, requirement levels, exceptions and machine-readable syntax. Examples explain a rule and do not silently add requirements. Use supported comments or a module docstring for code and configuration summaries. Keep code and configuration as technical as they need to be. VERSION stays a machine-readable number, and LICENSE keeps the standard legal text; their purposes are explained in the repository map above.
+
+Keep standalone licensing explanations at the bottom. Retain required notices and keep operational instructions about copying them with the relevant task.
 
 Review every affected file for unclear references, long compound instructions and competing meanings. Keep existing concise wording when it already works. Do not rewrite published historical records just for style.
 

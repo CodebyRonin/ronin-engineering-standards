@@ -1,6 +1,6 @@
 # Launch plan and readiness record
 
-Use when selected under the project's scope, an initial launch is still ahead and no equivalent record exists. Already launched projects retain their release history and current release process; adoption does not require this new checklist.
+This template records the milestones, required checks and evidence for an initial launch. Use it only when that launch is still ahead, the guidance is in scope and no equivalent plan exists. Already launched projects keep their release history and current release process.
 
 Use one authoritative plan; link existing roadmap, acceptance and release records instead of copying them. Scale detail to risk. This template implements [project lifecycle controls](../standards/project-lifecycle.md) alongside [release controls](../standards/ci-cd-and-deployment.md).
 

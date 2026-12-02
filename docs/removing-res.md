@@ -1,8 +1,8 @@
 # Remove RES from a project
 
-[Back to the overview](../README.md)
+This guide explains how to remove all or part of RES while preserving the project. It offers an optional risk assessment, skipping that assessment or cancelling removal.
 
-Remove RES integration while preserving the project. This is for a project using RES or reference workspace, not for deleting the RES source repository.
+This procedure applies to a project using RES or a reference workspace. Do not use it to delete the RES source repository.
 
 ## Copy this prompt
 

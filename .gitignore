@@ -1,3 +1,6 @@
+# Keep temporary files, local environments and secrets out of version control.
+# Edit these patterns only when the project's generated or private files change.
+
 __pycache__/
 *.py[cod]
 .venv/

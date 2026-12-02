@@ -1,6 +1,6 @@
 # WordPress
 
-Use this guidance for WordPress projects.
+This file covers WordPress-specific code, permissions, data and upgrade practices. Adapt it to the plugins and platform versions your project uses.
 
 - Put business logic in suitable plugins or the existing component responsible for it.
 - Use established WordPress APIs. Check user capabilities separately from nonces; a nonce is not permission.

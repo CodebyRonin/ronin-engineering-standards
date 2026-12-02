@@ -1,8 +1,8 @@
 # Bug fix
 
-**Reproduce → find the cause → fix → test → review → release when authorized.**
+This workflow guides you from a reported problem to a checked correction. Use it when actual behavior differs from the intended result.
 
-Use this when actual behavior differs from intended behavior.
+**Reproduce → find the cause → fix → test → review → release when authorized.**
 
 1. Record expected and observed behavior, affected revision/environment, impact and reproducible steps. Redact sensitive evidence. Escalate active incidents through the [incident workflow](incident-response.md).
 2. Inspect the responsible layer and relevant tests. Reproduce with a failing regression test when feasible; otherwise capture reproducible evidence and explain the limitation.

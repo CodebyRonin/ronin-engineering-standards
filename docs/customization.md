@@ -1,8 +1,6 @@
 # Choose, extend and reuse RES
 
-[Back to the overview](../README.md)
-
-RES's [MIT License](../LICENSE) allows reuse and adaptation, including commercial use. Keep its copyright and license notice with copies or substantial portions.
+This guide explains how to choose, adapt and extend RES for your project. Use it when changing which standards apply or adding your own practices.
 
 Use one small **RES.md** as the integration's entry point. It lists enabled parts and points to existing project rules. The AI reads that file, then only relevant enabled sources.
 
@@ -44,6 +42,14 @@ Do not silently change an adopted rule's meaning under its original ID. Use the 
 
 Tool entry files point to the same entry file; they do not copy the whole standard. No particular stack, file naming scheme for the rest of the project, service, or full set of templates is required.
 
+## Keep customizations through updates
+
+Core updates compare the original RES source, your current version and the proposed update. **Merge is the default.** New changes affecting your customizations get one focused choice: compare, accept the merge, ignore the change, or explicitly overwrite that area.
+
+Accepted and ignored decisions are remembered until relevant content, dependencies or authority change. Your filled templates and project-owned rules are preserved. Keep the clean source and local additions distinguishable; modified rules remain identified as project policy.
+
+See [the update workflow](../workflows/res-updates.md) for exact choices and partial-update records. An updater must check current local edits before writing; it cannot rely only on the last saved decision.
+
 ## Verify the routing
 
 Read normal project authority, then the integration entry file. REMOVING/REMOVED stops RES-specific loading. Otherwise select relevant enabled rows and read their exact sources or rule sections. Do not traverse disabled modules from cross-links. Propose missing coverage before changing scope.
@@ -54,4 +60,8 @@ Ask the actual AI tool to identify enabled parts and sources used for a sample t
 
 As setup changes files, instruction sections or external jobs, record their exact location, ownership and baseline in RES.md's additions table. Keep detailed evidence in the existing diff. Do not store secrets.
 
-Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working. Retain the MIT notice for any RES material kept in the project.
+Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working.
+
+## Licensing
+
+The [MIT License](../LICENSE) allows reuse and adaptation, including commercial use. Keep its copyright and license notice with copies or substantial portions, including RES material retained after removal.

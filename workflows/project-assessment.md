@@ -1,5 +1,7 @@
 # Assess the project's current state
 
+This workflow identifies the project's current stage, version and working rules before planning changes. Use it to align a new idea or assess gaps in an existing project.
+
 **Identify current state → preserve accepted work → find gaps → agree the next step.**
 
 Use this workflow when LIFE is adopted or the project requests this assessment guidance. Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) within that scope; linked procedures do not automatically enable other modules. An existing product needs a review of its current state and gaps; it does not need its idea or first launch recreated.

@@ -1,6 +1,6 @@
 # Add RES to a project
 
-Paste this into the intended project's AI coding tool. It authorizes local setup within existing project restrictions. RES uses the [MIT License](../LICENSE); keep its notice with copied material. The prompt does not authorize publication, deployment or changing the project's own license.
+This prompt asks an AI coding tool to help add RES to your project. Paste it into the intended project's workspace. It permits local setup within existing restrictions, not publication, deployment or changes to the project's own license.
 
 ```text
 Help this project use RES:
@@ -32,3 +32,7 @@ Keep selections in one entry file. Track exact setup additions for removal, and 
 The result is a small, reviewable setup: selected revision and acceptance status, project stage and version, reused instruction/evidence sources, missing coverage, applicable checks and confirmed update preference. No new document is needed when an existing one serves the purpose.
 
 Verify actual project checks and instruction discovery. For enabled updates, distinguish a registered background job from session-start checks; Off means neither. Prepare owner decisions still needed after completing safe, authorized work. Finish when setup is complete; do not use adoption as permission for a broad refactor or full historical audit.
+
+## Licensing
+
+RES uses the [MIT License](../LICENSE). Keep its notice with copied material; the setup prompt does not authorize changing the project's own license.

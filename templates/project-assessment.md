@@ -1,6 +1,8 @@
 # Assess an idea or an existing project
 
-Reuse an existing brief, contract or audit. A short linked record is sufficient; complete the relevant path from [assessment](../workflows/project-assessment.md), not every field for every project.
+This template records a project's goal, current state, risks and next step. Reuse an existing brief or audit and fill only the fields relevant to the project.
+
+Follow the relevant path in [assessment](../workflows/project-assessment.md); a short linked record is sufficient.
 
 - Owner / requested outcome / existing creator decisions:
 - Assessed scope and evidence sources / areas NOT VERIFIED:

@@ -1,3 +1,5 @@
+This form records what a project change does, why it is needed and how it was checked. Fill only relevant sections and link to existing evidence.
+
 ## Purpose and scope
 
 [What changes, why, how to tell it works, and what is outside this task]

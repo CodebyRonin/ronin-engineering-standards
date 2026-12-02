@@ -1,4 +1,6 @@
-"""Positive and negative tests of the structural validator."""
+"""Check that the RES validator accepts valid files and catches common errors.
+Run these tests when maintaining the library or its validation script.
+"""
 import shutil
 import tempfile
 import unittest

@@ -1,6 +1,6 @@
 # Python
 
-Use this guidance for projects built with Python.
+This file adds Python guidance for environments, dependencies, safe inputs and testing. Adapt it to the platforms and interpreter versions your project supports.
 
 - Record supported interpreter versions. Use an isolated environment and dependency inputs that can be reproduced.
 - Keep imports free of unintended actions; use explicit program entry points and document setup.

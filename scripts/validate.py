@@ -1,4 +1,6 @@
-"""Validate RES repository structure; not consuming-project compliance."""
+"""Check RES files, links and rule structure after a library change.
+These checks do not assess whether a project follows RES.
+"""
 from __future__ import annotations
 
 import re

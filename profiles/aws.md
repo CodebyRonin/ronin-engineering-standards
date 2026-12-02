@@ -1,6 +1,6 @@
 # AWS infrastructure
 
-Use this guidance when a project runs on Amazon Web Services (AWS).
+This file adds AWS-specific guidance for access, infrastructure, costs and recovery. Adapt the guidance to the AWS services your project actually uses.
 
 - Give roles only the permissions they need. Prefer short-lived credentials where suitable.
 - Separate environments and accounts where appropriate. Keep secrets out of code and logs; use managed secret storage when justified.

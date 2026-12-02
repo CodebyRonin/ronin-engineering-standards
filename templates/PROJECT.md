@@ -1,6 +1,8 @@
 # Project agreement
 
-Use this to record how the project is built and run. Reuse an existing handbook or agreement; add only missing information and link to its authoritative sections. The fields below are prompts, not a requirement to create a new file. Use `N/A — reason` only when the situation does not apply.
+This template records how a project is built and run. Reuse an existing handbook or agreement and add only missing information. The fields are prompts, not a requirement to create another file.
+
+Use `N/A — reason` only when the situation does not apply, and link to authoritative sections instead of duplicating them.
 
 ## Purpose and current state
 

@@ -1,6 +1,6 @@
 # Understanding RES
 
-[← Back to the overview](../README.md)
+This guide explains how RES's principles, standards and working steps fit together. Read it when you want more detail about setup, versions, launch or efficient AI use.
 
 **Ronin Engineering Standard (RES) is a shared way of working for people and AI building software.** It connects the creator's goal to practical engineering decisions, useful checks and clear responsibility.
 
@@ -115,7 +115,11 @@ For enabled checks, setup records the time, timezone and where results appear, t
 
 Off disables both automatic methods. One-off checks remain available on request.
 
-An update check compares the upstream revision before reading a large amount of content. A new revision gets a relevant change review. Existing project rules remain in place until a specific upgrade is approved. Read [update checks](../workflows/res-updates.md) for failures, scheduling limitations and review behavior.
+An update check compares source metadata and relevant local fingerprints before reading detailed content. Updates target RES-owned components and merge by default, preserving project customizations.
+
+For changed areas, compare the clean source, current project version and incoming update. Review only new decisions: accept the merge, ignore the change, or explicitly overwrite the named area. Saved decisions remain valid while their content, dependencies and authority remain unchanged. A new repository commit alone does not require approval again.
+
+A scheduled check prepares a proposal; it does not apply it. An authorized update verifies affected changes and records per-area sources if only part was accepted. Read [update checks](../workflows/res-updates.md) for the exact process.
 
 ## Adapt it, extend it or leave
 
@@ -146,5 +150,7 @@ python -m unittest discover -s scripts -p 'test_*.py'
 ```
 
 [GitHub Actions](https://github.com/CodebyRonin/ronin-engineering-standards/actions/workflows/validate.yml) checks repository structure, rule IDs, version consistency and local Markdown paths. These checks do not certify an application's compliance, prove every AI tool loads instructions, or measure token savings.
+
+## Licensing
 
 RES remains a draft for owner acceptance and is available under the [MIT License](../LICENSE). Keep its notice with copied RES material; see [status and licensing](../README.md#status-and-licensing).
