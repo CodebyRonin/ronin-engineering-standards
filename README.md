@@ -6,7 +6,7 @@ RES helps you, your developers and your AI tools agree on **what to build, how t
 
 Adapt the standards to your project's needs at any time. Keep changes clear and concise: **what changes, why, and how to check the result.** See [how to customize RES](docs/customization.md#adapt-the-standards-at-any-time).
 
-**Built in public, improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
+**Open source under [MIT](LICENSE), improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
 
 [Get started](#get-started) · [How it helps](#how-res-helps) · [Read the full guide](docs/guide.md)
 
@@ -101,6 +101,8 @@ You do not need to read the whole repository to begin.
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 
-No license has been selected. External reuse needs appropriate permission from CodeByRonin; public visibility alone does not grant general reuse rights. See [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+RES's standards, documentation, templates and supporting code use the [MIT License](LICENSE). You can use, adapt and share them, including commercially. Keep the copyright and license notice with copies or substantial portions. The license includes warranty and liability disclaimers.
+
+Your project's own license remains a separate choice. Ideas and contributions are welcome; see [Contributing](CONTRIBUTING.md).
 
 [What's changed](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)

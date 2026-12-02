@@ -86,7 +86,7 @@ Use [customization](../docs/customization.md) to add local guidance, tool entry 
 
 Owners can change scope, switch to reference-only use or remove integration. Record the decision, authority and consequences. An agent cannot drop a failing rule to manufacture a pass. Earlier findings remain facts. Changing scope does not itself authorize removing application tests, security controls or independent obligations.
 
-[Removal](../docs/removing-res.md) offers assessment first, skipping assessment, or cancellation. Preserve useful project work. No permanent installation is required. Reuse and distribution rights are separate; these instructions do not grant a license.
+[Removal](../docs/removing-res.md) offers assessment first, skipping assessment, or cancellation. Preserve useful project work. No permanent installation is required. Reuse and distribution are governed by the [MIT License](../LICENSE), separately from claims about following RES rules.
 
 ## Owner acceptance and evolution
 

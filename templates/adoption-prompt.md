@@ -1,6 +1,6 @@
 # Add RES to a project
 
-Paste this into the intended project's AI coding tool. It authorizes local setup within existing project restrictions; it does not grant a license or authorize publication or deployment.
+Paste this into the intended project's AI coding tool. It authorizes local setup within existing project restrictions. RES uses the [MIT License](../LICENSE); keep its notice with copied material. The prompt does not authorize publication, deployment or changing the project's own license.
 
 ```text
 Help this project use RES:
