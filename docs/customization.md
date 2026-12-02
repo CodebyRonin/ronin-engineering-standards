@@ -6,7 +6,7 @@ Use one small **RES.md** as the integration's entry point. It lists enabled part
 
 ## Installed or reference-only
 
-**Installed in a project:** use [the RES.md template](../templates/RES.md), add a small pointer from the project's normal AI instructions, and keep unchanged copies of selected modules and needed references at one recorded commit. Do not vendor the whole library by default.
+**Installed in a project:** use [the RES.md template](../templates/RES.md), add a small pointer from the project's normal AI instructions, and keep unchanged copies of adopted modules and needed references at one recorded commit. Full scope includes all standard modules; choosing parts includes only those modules. Add workflows, profiles and templates only when needed. Read only task-relevant files in either case.
 
 **Reference-only:** keep RES wherever it is useful or read a selected source remotely. Record the task's selected sources and revision; no copied files, scheduler or persistent project changes are required. If continuity is useful, save one small entry file in the chosen workspace.
 
@@ -14,25 +14,25 @@ An already governed project may use one equivalent section instead of a new RES.
 
 ## Select useful parts
 
-Use the [catalog](../standards/README.md) to see module names without loading their contents. Recommend a small relevant set, then record the owner's confirmed choice: selected modules/rules, the full standard, or reference-only use. Existing commitments remain until deliberately changed.
+Use the [catalog](../standards/README.md) to see module names without loading their contents. First offer full RES (recommended) or choosing parts. If choosing parts, recommend a suitable set and explain important gaps. Record the owner's confirmed choice; reference-only use is also available. Existing commitments remain until deliberately changed.
 
 A selected rule keeps its meaning. Omitted rules are outside RES scope, not automatically passed or N/A. Check necessary dependencies and independent project obligations; report gaps instead of silently enabling other modules. See [governance](../foundation/governance.md#choose-the-adoption-scope).
 
-Keep exact source paths and provenance for selected copies. Leave project additions outside upstream files. Existing full snapshots can stay without enabling everything; trimming them is a deliberate owned-file change.
+Keep exact source paths and the revision they came from for selected copies. Leave project additions outside upstream files. Existing full snapshots can stay without enabling everything; trimming them is a deliberate owned-file change.
 
 ## Extend without duplicating
 
-Add project profiles, adapters or controls when useful. Put them in existing project-owned sources and list their paths in RES.md. Give new or changed controls distinct IDs, such as TEAM-001, and link their RES origin where useful.
+Add project profiles, tool entry files or controls when useful. Put them in existing project-owned sources and list their paths in RES.md. Give new or changed controls distinct IDs, such as TEAM-001, and link their RES origin where useful.
 
 Do not silently change an adopted rule's meaning under its original ID. Use the applicable exception process or declare the custom policy and its differences. Preserve independent obligations and disclose conflicts.
 
-Adapters point to the same entry file; they do not copy the whole standard. No particular stack, file naming scheme for the rest of the project, service, or full set of templates is required.
+Tool entry files point to the same entry file; they do not copy the whole standard. No particular stack, file naming scheme for the rest of the project, service, or full set of templates is required.
 
 ## Verify the routing
 
 Read normal project authority, then the integration entry file. REMOVING/REMOVED stops RES-specific loading. Otherwise select relevant enabled rows and read their exact sources or rule sections. Do not traverse disabled modules from cross-links. Propose missing coverage before changing scope.
 
-Ask the actual AI tool to identify enabled parts and sources used for a sample task. Inspect available context/tool diagnostics; a written answer alone does not prove it avoided extra loading. This is an instruction and file-layout convention, not a runtime access-control mechanism.
+Ask the actual AI tool to identify enabled parts and sources used for a sample task. Inspect available context/tool diagnostics; a written answer alone does not prove it avoided extra loading. This is an instruction and file-layout convention, not a technical restriction on file access.
 
 ## Record the exit path
 

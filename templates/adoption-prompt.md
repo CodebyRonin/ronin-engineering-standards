@@ -6,18 +6,21 @@ Paste this into the intended project's AI coding tool. It authorizes local setup
 Help this project use RES:
 https://github.com/CodebyRonin/ronin-engineering-standards
 
-First ask whether I want weekly update checks (recommended), Off, or
-daily/monthly. Keep any choice I already made; wait before scheduling.
+First ask: use full RES as provided (recommended), or choose only parts?
+Then ask: weekly update checks (recommended), Off, or daily/monthly?
+Keep choices I already made. Wait for my answers before activating them.
 
-Start at RES.md from one verified source revision. Help me choose the
-parts that fit this project. Keep one small project RES.md for confirmed
-selections, source paths, extensions and exact setup additions. Read only
-enabled parts relevant to the task; preserve existing rules and versions.
+Start at RES.md from one verified source revision. Inspect what this
+project already has. Preserve its rules, versions and working practices.
+Keep one short project RES.md for confirmed choices, source paths,
+extensions and exact setup additions.
 
-Use selected local copies if installing RES, or referenced sources if
-using it without installation. Make only authorized setup changes.
-Verify what works and report the source revision, changes and gaps.
+Read only included parts relevant to the task, even with full RES.
+Use local copies or referenced sources. Add only the setup this project
+needs. Make instructions clear for humans and AI: say when they apply,
+what to do and how to check the result. Explain necessary technical terms.
 
+Verify what works and report the revision, changes and gaps.
 Do not deploy, publish, change permissions or licensing, or overwrite
 unrelated work.
 ```

@@ -1,34 +1,36 @@
 # APIs and integrations
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when software communicates with another component or service. An API is an agreed way for software to exchange requests and responses.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## API-001 — MUST — Contracts
 
-Define input/output contracts, errors, identity and authorization requirements for exposed interfaces; validate at the boundary.
+For interfaces other software can call, define accepted inputs, expected outputs, errors, identity checks and permissions. Validate inputs where they enter the interface.
 
 **Evidence:** API or integration contract and tests.
 
 ## API-002 — MUST — External failure
 
-Set bounded timeouts and appropriate retries with backoff for remote dependencies; retry only safe operations or use idempotency; handle partial or unavailable responses explicitly.
+Set a time limit for calls to outside services. Limit retries and increase the delay between attempts where appropriate. Retry only operations that are safe to repeat, or prevent duplicate effects through idempotency. Handle incomplete responses and unavailable services explicitly.
 
 **Evidence:** Failure-path and retry tests.
 
 ## API-003 — MUST — Callbacks
 
-Authenticate incoming webhooks/callbacks when supported; protect against replay and duplicate delivery; verify signatures using the raw required payload; reconcile consequential external state.
+For incoming webhooks or callbacks (notifications from another service), verify the sender when supported. Protect against replayed or duplicate messages. When checking a signature, use the original, unmodified message body required by the signature scheme. Compare consequential external state with local records and resolve differences.
 
 **Evidence:** Signature, replay and duplicate tests.
 
 ## API-004 — SHOULD — Compatibility
 
-Preserve supported consumers through additive evolution or an explicit version/deprecation and migration plan.
+Keep supported consumers working when interfaces change. Prefer compatible additions; otherwise define version changes, retirement dates and a migration plan.
 
 **Evidence:** Contract comparison and migration notes.
 
 ## API-005 — SHOULD — Bounded interfaces
 
-Use limits, pagination and consistent error semantics where applicable; avoid leaking internal implementation or sensitive detail.
+Where applicable, limit request and response sizes, split large result sets into pages, and use consistent meanings for errors. Avoid exposing internal implementation or sensitive details.
 
 **Evidence:** API review and boundary tests.
 

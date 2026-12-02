@@ -1,5 +1,11 @@
 # Python
 
-Use a declared supported interpreter range, isolated environment and reproducible dependency inputs. Keep modules import-safe, use explicit entry points, and document setup. Prefer standard library features when adequate; use type hints for important boundaries and a suitable formatter/linter and test runner. Validate paths, subprocess arguments, deserialization and network timeouts. Package and test on actual target platforms.
+Use this guidance for projects built with Python.
 
-Apply relevant [canonical standards](../standards/README.md) and document project-specific tool versions, commands and gates in the [project contract](../templates/PROJECT.md).
+- Record supported interpreter versions. Use an isolated environment and dependency inputs that can be reproduced.
+- Keep imports free of unintended actions; use explicit program entry points and document setup.
+- Prefer the standard library when it meets the need. Use type hints at important boundaries and suitable formatting, linting and test tools.
+- Validate paths, arguments passed to other programs, data loaded into objects, and network time limits.
+- Package and test on the platforms the project actually supports.
+
+Apply the relevant adopted [standards](../standards/README.md). Record project-specific versions, commands and required checks in the existing [project agreement](../templates/PROJECT.md).

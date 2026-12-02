@@ -1,5 +1,11 @@
 # JavaScript and TypeScript
 
-Declare runtime/package-manager versions and commit appropriate application lockfiles. Use TypeScript or deliberate runtime validation for important boundaries; types do not validate untrusted JSON. Keep server secrets out of browser bundles, validate authorization on the server, avoid unsafe rendering and audit dependencies. Verify builds and key user journeys on supported browsers/runtime targets.
+Use this guidance for projects built with JavaScript or TypeScript.
 
-Apply relevant [canonical standards](../standards/README.md) and document project-specific tool versions, commands and gates in the [project contract](../templates/PROJECT.md).
+- Record runtime and package-manager versions. Commit application lockfiles where appropriate so dependencies can be reproduced.
+- Use TypeScript or deliberate runtime checks at important boundaries. Type declarations alone do not validate incoming JSON.
+- Keep server secrets out of browser code. Check permissions on the server.
+- Avoid rendering untrusted content unsafely and check dependencies for vulnerabilities.
+- Verify builds and important user journeys on supported browsers and runtimes.
+
+Apply the relevant adopted [standards](../standards/README.md). Record project-specific versions, commands and required checks in the existing [project agreement](../templates/PROJECT.md).

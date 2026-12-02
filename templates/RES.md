@@ -2,16 +2,18 @@
 
 Keep this short. This is the only RES selection record; point to existing project rules instead of copying them.
 
+At new setup, offer FULL (recommended) or choosing parts, then ask about update frequency. Keep prior choices. FULL is only a proposal until confirmed; it does not require loading all files for every task.
+
 - Status: [PROPOSED / ACTIVE / REMOVING / REMOVED]
 - Source: [version, full commit, local reference directory or remote source]
-- Scope: [SELECTED / FULL / REFERENCE ONLY; owner decision and date]
+- Scope: [FULL / SELECTED / REFERENCE ONLY; confirmed owner choice and date]
 - Project authority and working rules: [existing file/section]
 - Current task / checkpoint: [existing location]
 - Commands, required checks and release authority: [existing location]
 
 ## Enabled parts
 
-For SELECTED scope, list only confirmed modules or exact rule IDs. Replace the example row. FULL explicitly selects the pinned catalog; still read only task-relevant rules. REFERENCE ONLY imposes no RES control commitment.
+For SELECTED scope, list only confirmed modules or exact rule IDs. Replace the example row. FULL includes every module in the catalog at the recorded commit; still read only task-relevant rules. REFERENCE ONLY imposes no RES control commitment.
 
 | Module or exact IDs | Exact source path | When needed |
 |---|---|---|

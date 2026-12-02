@@ -1,6 +1,6 @@
 # Current project state
 
-> Copy only if the project has no equivalent handoff. Keep the current summary short and at the top. This is an evidence index, not a transcript or a new source of authority.
+> Copy only if the project has no equivalent handoff. Keep the current summary short and at the top. Link to evidence and decisions; do not copy transcripts or create competing project rules.
 
 - Updated at / by: [date, timezone, person or agent]
 - Task and authorized scope: [goal, acceptance criteria, exclusions]
@@ -8,8 +8,8 @@
 - Instruction and decision sources: [contract, applicable standards, decision links]
 - Current outcome: [planned / implemented / tested / blocked / released; distinguish these]
 - Important changes or findings: [brief facts with source paths]
-- Verification: [check, tested revision/artifact, relevant environment/config, result, evidence link]
-- Evidence reusable / invalidated: [reason and scope under the project's verification policy]
+- Verification: [check, tested revision/build output, relevant environment/config, result, evidence link]
+- Evidence that can be reused / no longer applies: [reason and scope under the project's verification policy]
 - Decisions: [decision, rationale and authoritative record; label assumptions]
 - Known issues / NOT VERIFIED / deferred work: [impact and owner]
 - Approved actions and remaining boundaries: [source, action, target, conditions; never infer approval]

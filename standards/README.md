@@ -1,6 +1,10 @@
-# Canonical standards
+# Engineering standards
 
-Only numbered rules in these modules are normative. Read [governance](../foundation/governance.md) for requirement levels, applicability, exceptions and audit states. Each rule includes a suggested evidence source; use an equivalent when appropriate. Stable IDs are not reused. This table is also the selection catalog; reading it does not load or enable every module. The project's RES.md declares selected or full scope.
+Each module below is a file about one topic. At setup, offer full RES (recommended) or a choice of parts. This catalog lists the topics without requiring you or your AI to read every file.
+
+Inside a module, each rule has a stable ID, a requirement level, an instruction and suggested evidence. For example, `SEC-001 — MUST — Secrets` identifies a required security rule about protecting credentials. [Governance](../foundation/governance.md) explains when rules apply and how exceptions work.
+
+Read the instructions relevant to the task. The project's RES.md records which modules are included and the exact source revision. Reading a file does not automatically adopt it.
 
 | Module | Prefix | Rules |
 |---|---|---:|

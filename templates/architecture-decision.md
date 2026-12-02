@@ -1,4 +1,6 @@
-# ADR — [number and title]
+# Design decision — [number and title]
+
+An architecture decision record (ADR) explains an important design choice and why it was made. Keep one record per decision or link to an existing equivalent.
 
 - Status: Proposed / Accepted / Superseded / Rejected
 - Date / decision owner / approval evidence:

@@ -1,4 +1,4 @@
-# RES update policy and current check
+# RES update choices and latest result
 
 Use these fields in PROJECT.md or an existing policy record; create a separate file only if useful. Follow [RES update checks](../workflows/res-updates.md). A filled template is not a registered schedule.
 
@@ -7,8 +7,8 @@ Use these fields in PROJECT.md or an existing policy record; create a separate f
 - Source repository: https://github.com/CodebyRonin/ronin-engineering-standards
 - Upstream ref/channel to check: [e.g. main; currently draft, not an accepted release]
 - RES entry point: [revision and selections stay there; do not duplicate]
-- First setup question: [Weekly (default, recommended) / Off / daily or monthly; preserve an existing preference]
-- Confirmed cadence: [weekly / daily / monthly / off; no answer means NOT CONFIGURED, not automatic weekly activation]
+- Update question, after the full-RES-or-parts choice: [Weekly (default, recommended) / Off / daily or monthly; preserve an existing preference]
+- Confirmed frequency: [weekly / daily / monthly / off; no answer means NOT CONFIGURED, not automatic weekly activation]
 - Local time / timezone:
 - Weekly day or monthly date / short-month fallback, if applicable:
 - Mechanism: [background scheduler / due check at session start / off]

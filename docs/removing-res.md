@@ -2,7 +2,7 @@
 
 [Back to the overview](../README.md)
 
-Remove RES integration while preserving the project. This is for a consuming project or reference workspace, not for deleting the RES source repository.
+Remove RES integration while preserving the project. This is for a project using RES or reference workspace, not for deleting the RES source repository.
 
 ## Copy this prompt
 
@@ -13,14 +13,14 @@ First ask whether I want an optional uninstall risk assessment:
 "Assess removal risks first (recommended), skip the assessment,
 or cancel uninstall?"
 Respect my answer. Cancel stops before any changes. If I skip the
-assessment, continue the scoped removal and record that choice.
+assessment, continue the requested removal and record that choice.
 
 Use the RES.md selection and additions record to identify exact owned
 files, sections and matching update jobs. Keep removal reversible.
 Preserve the application, project-authored content, useful safeguards
 and the instructions and context the AI needs to continue work.
 
-Disable and verify matching automatic checks. Remove only the scoped
+Disable and verify matching automatic checks. Remove only the requested
 RES additions, repair affected links, and verify the remaining setup.
 Do not delete shared files wholesale, rewrite history, change licensing
 or deploy. Report removed, retained, tested and blocked items honestly.
@@ -49,7 +49,7 @@ Complete accepted preservation steps within authority and disclose unresolved ri
 5. **Keep project assets.** Tests, application code, security controls, history and release gates remain by default, even if RES helped create them. Changing those needs its own explicit scope and impact review. Historical RES mentions need not be erased.
 6. **Verify and finish.** Check affected imports, links, remaining entry points and external job state. Run applicable checks for the actual changes. Report the assessment choice, exact removals, retained items, actual verification and blockers once in the existing PR/task record.
 
-Delete the RES-only entry file last. If an unresolved external job needs its stop signal, keep a minimal REMOVED marker and disclose incomplete external cleanup. Reconcile any required-check setting that refers to a removed RES-only workflow with proper authority; do not disable unrelated checks to make removal pass.
+Delete the RES-only entry file last. If an unresolved external job needs its stop signal, keep a minimal REMOVED marker and disclose incomplete external cleanup. Update any required-check setting that refers to a removed RES-only workflow with proper authority; do not disable unrelated checks to make removal pass.
 
 ## Partial removal and recovery
 

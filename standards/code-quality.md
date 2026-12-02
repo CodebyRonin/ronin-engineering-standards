@@ -1,6 +1,8 @@
 # Code quality
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when writing or changing code. The aim is clear, focused changes that preserve working behavior.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## CODE-001 — MUST — Scope discipline
 
@@ -10,7 +12,7 @@ Inspect related implementation and tests; preserve unrelated behavior and user c
 
 ## CODE-002 — SHOULD — Readability
 
-Use meaningful names, cohesive functions, predictable control flow and comments explaining non-obvious intent rather than restating code.
+Use meaningful names, functions with clear responsibilities and predictable control flow. Use comments to explain reasons that the code does not make obvious.
 
 **Evidence:** Code review.
 
@@ -22,13 +24,13 @@ Follow documented project formatting, linting and language conventions; resolve 
 
 ## CODE-004 — SHOULD — Duplication
 
-Reuse established behavior when it has the same responsibility; avoid both duplicated business logic and premature abstraction.
+Reuse existing behavior when it serves the same responsibility. Avoid duplicating business rules, but do not create shared abstractions before there is a real need.
 
 **Evidence:** Inspection of analogous components.
 
 ## CODE-005 — MUST — Configuration
 
-Keep deployment-specific settings outside business logic and secrets outside source; validate required configuration at an appropriate startup or boundary.
+Keep settings that differ between deployments outside business logic, and keep secrets outside source code. Check required configuration at startup or at the point where it is needed.
 
 **Evidence:** Config schema or startup check.
 

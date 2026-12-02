@@ -1,5 +1,14 @@
 # Example: hosted subscription service
 
-A fictional public application lets account holders purchase access and maintain profiles. Because it handles authentication, customer information and payments, classify it T3. Use the hosted/SaaS profile and appropriate stack profiles.
+This fictional public app lets people buy access and maintain profiles. Authentication, customer data and payments make it T3: failures could cause significant harm. Use the hosted-service profile and relevant technology profiles.
 
-Define account ownership, entitlement authority and billing transitions; enforce object-level authorization on every protected operation. Test cross-account access and private-field exclusion, duplicate/out-of-order billing events, failed payments, migrations and critical onboarding/upgrade journeys. Keep development and staging isolated from production credentials and real charges. Test recovery against representative data. Require independent review of consequential changes, actual CI and staging acceptance evidence, and owner release authorization. Record deploy revision, smoke checks and operational signals. No sample results are claimed: evidence must come from the real implementation.
+**Define ownership → protect access → test failures → review → release → monitor.**
+
+- Define who owns accounts, who decides access rights and how billing states change.
+- Check permission for every protected action and resource. Test that one account cannot access another's data and private fields stay private.
+- Test duplicate or out-of-order billing messages, failed payments, data migrations, signup and upgrades.
+- Keep development and staging separate from production credentials and real charges. Test recovery with representative data.
+- Obtain independent review for consequential changes, actual automated-check and staging evidence, and owner release authorization.
+- Record the deployed revision, basic post-release checks and health signals.
+
+This is an illustration, not a verified project. Results must come from the actual implementation.

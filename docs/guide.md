@@ -27,13 +27,13 @@ In the standards:
 - **SHOULD** is expected; a deviation needs a recorded reason.
 - **MAY** is optional.
 
-Choose selected modules/rules, full-standard adoption or reference-only use. Record the choice once in the project's RES.md. [Customization](customization.md) explains extensions and routing; [governance](../foundation/governance.md) defines accurate scope claims. Disabled modules are not automatically loaded or treated as passed.
+Setup first offers full RES (recommended) or choosing parts. A module is one topic file. Reference-only use is also available. Record the choice once in the project's RES.md. [Customization](customization.md) explains extensions and routing; [governance](../foundation/governance.md) defines accurate scope claims. Disabled modules are not automatically loaded or treated as passed.
 
 Each rule has a stable label, such as `AI-009`, so a developer or reviewer can point to a specific requirement. In-scope applicable requirements still matter even when not loaded into the current conversation. Independent project obligations remain in force.
 
 ## What happens during setup
 
-The [setup prompt](../templates/adoption-prompt.md) asks about update frequency first. It then guides the AI through inspection, adaptation and verification within the user's authority.
+The [setup prompt](../templates/adoption-prompt.md) first asks whether to use full RES or choose parts, then asks about update frequency. It then guides the AI through inspection, adaptation and verification within the user's authority.
 
 1. **Understand the project.** Identify its purpose, current state, version, existing instructions and owners.
 2. **Choose the RES reference.** Record the exact version and commit: the commit identifies the precise saved revision, including changes within a draft version.
@@ -106,7 +106,7 @@ The [AI session workflow](../workflows/ai-session.md) gives the working routine.
 
 ## Keeping up with RES
 
-Setup presents **Weekly (recommended)** first, with **Off**, daily and monthly alternatives. Nothing is scheduled until the choice is confirmed.
+After the full-RES-or-parts choice, setup presents **Weekly (recommended)**, with **Off**, daily and monthly alternatives. Nothing is scheduled until the choice is confirmed.
 
 For enabled checks, setup records the time, timezone and where results appear, then verifies the mechanism:
 

@@ -1,6 +1,8 @@
 # Assess the project's current state
 
-Use this workflow when LIFE is adopted or the project requests this assessment guidance. Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) within that scope; linked procedures do not automatically enable other modules. An existing product needs a baseline and gap review; it does not need its idea or first launch recreated.
+**Identify current state → preserve accepted work → find gaps → agree the next step.**
+
+Use this workflow when LIFE is adopted or the project requests this assessment guidance. Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) within that scope; linked procedures do not automatically enable other modules. An existing product needs a review of its current state and gaps; it does not need its idea or first launch recreated.
 
 ## Establish three independent facts
 
@@ -24,7 +26,7 @@ Use the [assessment template](../templates/project-assessment.md) only if no exi
 
 Preserve its version, creator decisions, accepted architecture, current roadmap and working checks. Review only unresolved requirements, material assumptions and gaps relevant to the next milestone. Link the existing launch plan; add missing gates or evidence without restarting completed work. Keep future ideas distinct from authorized scope.
 
-Apply initial-launch gates prospectively. Do not reset an existing prelaunch version to `0.0.1` or rewrite published candidates.
+Apply initial-launch checks to the remaining work. Do not reset an existing prelaunch version to `0.0.1` or rewrite published candidates.
 
 ## Already launched
 
@@ -36,6 +38,6 @@ If the launched project has no established version after inspection, record that
 
 ## Finish with one useful record
 
-Reuse the current brief or [assessment template](../templates/project-assessment.md). Record lifecycle/version sources, creator intent already established, governance reused, assessed scope, specific gaps/conflicts, owners and the next bounded step. Distinguish a completed baseline from confirmed compliance. Do not generate an additional roadmap, checklist or report when existing records suffice.
+Reuse the current brief or [assessment template](../templates/project-assessment.md). Record lifecycle/version sources, creator intent already established, governance reused, assessed scope, specific gaps/conflicts, owners and the next focused step. Distinguish a completed baseline from confirmed compliance. Do not generate an additional roadmap, checklist or report when existing records suffice.
 
-Reassess on material changes, not every AI session. For a pending initial launch, final `1.0.0` follows the [release workflow](release.md) and actual completed-launch evidence. For later releases, preserve the project's established compatibility policy. Version increments follow changes, not task counts.
+Reassess on significant changes, not every AI session. For a pending initial launch, final `1.0.0` follows the [release workflow](release.md) and actual completed-launch evidence. For later releases, preserve the project's established compatibility policy. Version increments follow changes, not task counts.

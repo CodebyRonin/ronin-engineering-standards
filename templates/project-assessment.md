@@ -1,4 +1,4 @@
-# Project assessment or existing-project baseline
+# Assess an idea or an existing project
 
 Reuse an existing brief, contract or audit. A short linked record is sufficient; complete the relevant path from [assessment](../workflows/project-assessment.md), not every field for every project.
 
@@ -10,8 +10,8 @@ Reuse an existing brief, contract or audit. A short linked record is sufficient;
 - Current authorized milestone / accepted work to preserve:
 - Relevant risks, gaps, uncertainties and owners:
 - Changes needed to adopt RES / existing coverage to reuse:
-- Owner decisions still needed / accepted revision or proposed pin:
-- Result and next bounded step / authority and stop point:
+- Owner decisions still needed / accepted revision or proposed source revision:
+- Result and next focused step / authority and stop point:
 
 ## Only where the idea or initial launch is unresolved
 

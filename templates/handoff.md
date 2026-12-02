@@ -1,5 +1,7 @@
 # Development handoff
 
+Leave enough information for the next person or AI to continue: what changed, what was checked, what remains, and who acts next. Reuse an existing task record.
+
 - Task / scope / revision:
 - Outcome: [implemented / partially implemented / blocked / verified within scope]
 - Changed behavior and important files:

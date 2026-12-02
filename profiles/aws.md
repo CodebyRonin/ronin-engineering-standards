@@ -1,5 +1,11 @@
 # AWS infrastructure
 
-Prefer scoped roles and short-lived credentials where appropriate, separate environments and account boundaries, and avoid secrets in source or logs. Use managed secret storage when justified. Inventory runtime identities, service limits, encryption/key access and recovery. Define infrastructure through version-controlled configuration where practical. Review spend, alerts and deployment permissions before enabling services.
+Use this guidance when a project runs on Amazon Web Services (AWS).
 
-Apply relevant [canonical standards](../standards/README.md) and document project-specific tool versions, commands and gates in the [project contract](../templates/PROJECT.md).
+- Give roles only the permissions they need. Prefer short-lived credentials where suitable.
+- Separate environments and accounts where appropriate. Keep secrets out of code and logs; use managed secret storage when justified.
+- Record which identities services run as, service limits, encryption and key access, and recovery arrangements.
+- Keep infrastructure configuration in version control where practical.
+- Review spending, alerts and deployment permissions before enabling services.
+
+Apply the relevant adopted [standards](../standards/README.md). Record project-specific versions, commands and required checks in the existing [project agreement](../templates/PROJECT.md).

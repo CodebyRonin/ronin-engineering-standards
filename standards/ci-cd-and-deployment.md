@@ -1,16 +1,18 @@
 # CI/CD, releases and deployment
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when preparing or delivering a release. CI runs automated checks; deployment delivers software to an environment. A release gate is a required check or approval.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## REL-001 — MUST — Release gates
 
-Define required tests, reviews, security checks, acceptance and release authority; enforce or record them before deployment. Do not silently bypass failures.
+Define the tests, reviews, security checks and acceptance needed for release, and who can authorize it. Enforce those checks or record their results before deployment. Do not silently bypass failures.
 
 **Evidence:** CI configuration and release checklist.
 
 ## REL-002 — MUST — Environment isolation
 
-Separate development, staging and production configuration, credentials and data as appropriate; verify the deployment target before changes.
+Separate development, staging and production settings, credentials and data as appropriate. Before changing an environment, verify it is the intended target.
 
 **Evidence:** Environment inventory and target verification.
 
@@ -22,13 +24,13 @@ Production writes, deployments, billing changes and destructive operations requi
 
 ## REL-004 — MUST — Release integrity
 
-Deploy the reviewed revision or a traceably equivalent artifact; record version, commit and environment; do not replace artifacts silently after verification.
+Deploy the reviewed revision or a build whose equivalence to it can be demonstrated. Record the version, commit and environment. Do not silently replace a verified build with another one.
 
-**Evidence:** Release provenance and deployment record.
+**Evidence:** Build source, reviewed revision and deployment record.
 
 ## REL-005 — MUST — Rollback or recovery
 
-Before consequential changes, identify rollback or forward-recovery steps, data implications, triggers and responsibility; verify capability appropriate to risk.
+Before consequential changes, identify how to undo them or safely repair them through a further change. Record effects on data, when to recover, and who is responsible. Verify recovery capability to a depth that fits the risk.
 
 **Evidence:** Release checklist and recovery evidence.
 
@@ -40,18 +42,22 @@ Check relevant health and critical behavior after release; stop or recover when 
 
 ## REL-007 — SHOULD — Efficient CI
 
-Choose production-parity matrices and risk-based jobs; use safe caching and change detection only when required gates cannot be accidentally skipped.
+Choose automated test environments that represent production and jobs that cover the risks. Use caching or change-based job selection only when they cannot accidentally skip required checks.
 
 **Evidence:** CI timing, job rationale and skip-path tests.
 
 ## REL-008 — MUST — Failure safety
 
-Serialize conflicting deployments/migrations or use appropriate coordination; prevent untrusted code from receiving privileged production credentials.
+Prevent conflicting deployments or data migrations from running at the same time, or coordinate them safely. Do not give untrusted code privileged production credentials.
 
 **Evidence:** Workflow concurrency and permission checks.
 
 ## REL-009 — MUST — Verify automatic release effects
 
-Before a push, merge or workflow invocation that may affect a shared environment, inspect the applicable triggers, selected branch or revision, destination and resulting operations. Confirm authority covers those effects, including automatic staging or production deployment; repository write access and passing CI do not supply release authority. If effects or authorization are unclear, pause that action while continuing safe independent work.
+Before a push, merge or workflow run that could affect a shared environment:
+
+1. Inspect what triggers it, which branch or revision it uses, where it runs, and what operations it performs.
+2. Confirm existing authorization covers those effects, including automatic staging or production deployments. Repository write access and passing tests do not grant release authority.
+3. If effects or permission are unclear, pause that action. Continue safe independent work where possible.
 
 **Evidence:** Branch/workflow trigger map, selected candidate and target, and scoped release authority.

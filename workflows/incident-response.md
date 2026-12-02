@@ -1,5 +1,9 @@
 # Incident response
 
+**Assess impact → contain → investigate → recover → learn.**
+
+Use this for an operational or security incident. Act within the approved incident procedure.
+
 1. Identify the impact and scope, notify the accountable operator, protect users and preserve relevant evidence securely. Distinguish confirmed observations from hypotheses.
 2. Contain within approved authority: isolate compromised access, stop unsafe processing or roll back when justified. Do not destroy evidence, expose secrets or make irreversible changes without authorization.
 3. Establish likely cause, affected data/users and recovery options. Coordinate required legal, privacy, security and customer communications with responsible people; do not speculate publicly.

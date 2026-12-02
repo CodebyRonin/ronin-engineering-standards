@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — draft
+
+- Review all 78 repository files for clarity. Simplify instruction text across the foundation, standards, workflows, profiles, templates and guides. Explain technical terms where needed and use short action sequences with explicit conditions.
+- Preserve all 99 rule IDs and MUST/SHOULD levels. These wording changes intend to preserve obligations, exceptions and required evidence; they do not add controls or claim application compliance.
+- Make new setup ask “Full RES as provided (recommended), or choose parts?” before update frequency. Weekly remains the suggested frequency. Both choices require confirmation; existing choices remain unchanged. Full adoption still reads only task-relevant sources.
+- Record the plain-language writing approach in the maintenance and contribution instructions. Fix the Copilot maintenance entry's stale governance path.
+- Keep licensing, visibility, release history, the file layout and validation behavior unchanged.
+
 ## 0.3.0 — Draft
 
 - Establishes RES.md as the library router and a compact project RES.md as the single selected-module, source-path and extension record. Disabled parts are not automatically loaded; setup keeps selected local sources or uses reference-only guidance without installation.

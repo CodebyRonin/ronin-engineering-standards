@@ -1,10 +1,10 @@
 ## Purpose and scope
 
-[What behavior changes and why; issue/acceptance criteria; non-goals]
+[What changes, why, how to tell it works, and what is outside this task]
 
 ## Implementation
 
-[Key changes, affected paths, decisions and compatibility/migration impact]
+[Key changes, affected files, decisions, and effects on existing users or data]
 
 ## Risk and RES controls
 
@@ -21,7 +21,7 @@
 
 ## Release and recovery
 
-[Required review/acceptance, migration, rollout, rollback or forward recovery, smoke checks]
+[Required review and approval, data changes, delivery steps, how to undo or repair a failure, and checks after release]
 
 ## Open items
 

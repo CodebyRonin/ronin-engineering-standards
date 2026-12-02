@@ -1,5 +1,7 @@
 # Implementation plan
 
+Use this before a significant change. Agree the intended result, preserve accepted behavior, plan the smallest useful change and identify how to check it. A short task record can serve the same purpose.
+
 - Task / owner / revision / risk tier:
 - Problem / observed current behavior:
 - Governing creator outcome / authorized milestone / decision link:

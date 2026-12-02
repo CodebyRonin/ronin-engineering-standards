@@ -1,10 +1,12 @@
 # AI-assisted development and accountability
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when AI helps plan, build, check or release software. Give it the context and authority the task needs, and require honest results.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## AI-001 — MUST — Read context
 
-Read applicable instructions, pinned RES controls, project contract and relevant implementation before editing. If essential context is inaccessible, identify the gap and avoid claiming compliance.
+Before editing, read the applicable instructions, adopted RES rules at the recorded revision, project agreement and relevant code. If essential context is unavailable, identify what is missing and do not claim compliance.
 
 **Evidence:** Work summary and referenced controls.
 
@@ -34,36 +36,42 @@ Do not weaken security, tests, release gates, privacy, data integrity or user fu
 
 ## AI-006 — MUST — Handoff
 
-Report changed behavior/files, verification with outcomes, blockers, known risks, decisions made without explicit direction and next owner action when required. Use NOT VERIFIED for unexecuted checks.
+Report what changed, the checks actually run and their results, blockers, known risks, and decisions made without explicit direction. Identify any next action needed from the owner. Mark checks that were not run as NOT VERIFIED.
 
 **Evidence:** Handoff record.
 
 ## AI-007 — SHOULD — Efficient collaboration
 
-Use targeted inspection and relevant rule modules; avoid repetitive reports, gratuitous rewrites, unnecessary CI reruns and oversized context. Scale planning and reporting to risk.
+Inspect relevant files and rule modules. Avoid repeated reports, unnecessary rewrites or automated-check reruns, and more context than the task needs. Match planning and reporting to the risk.
 
 **Evidence:** Proportionate execution and report.
 
 ## AI-008 — MUST — Escalation
 
-Escalate conflicts, material uncertainty, suspected security incidents and missing authorization; continue safe independent work when possible without fabricating resolution.
+Raise conflicting requirements, significant uncertainty, suspected security incidents and missing permission with the responsible person. Continue safe independent work when possible. Do not claim the issue is resolved without evidence.
 
 **Evidence:** Escalation or blocker record.
 
 ## AI-009 — SHOULD — Durable session continuity
 
-For work spanning sessions or contributors, maintain a concise shared checkpoint in the project's existing handoff or current-state record. Capture the authorized objective, last observed revision, material decisions, evidence links, blockers and next step. Read the current summary and relevant linked detail on resumption; avoid full transcripts, duplicate governance and automatic loading of all historical records. Save material progress, not every trivial action.
+For work spanning sessions or contributors, keep a short checkpoint in the project's existing handoff or current-work record. Include the authorized goal, last observed revision, important decisions, evidence links, blockers and next step.
 
-**Evidence:** Current checkpoint with source pointers and bounded startup reading.
+When resuming, read that summary and relevant linked details. Avoid full transcripts, duplicate project rules and automatic loading of all history. Save meaningful progress, not every small action.
+
+**Evidence:** Current checkpoint with source pointers and focused startup reading.
 
 ## AI-010 — MUST — Revalidate saved context
 
-When saved notes or earlier results inform a consequential action, verify the material volatile facts against current authoritative sources, including candidate revision, affected environment, check status and authorization scope. Label stale or unavailable observations and do not treat memory as proof of current state or new permission. Keep credentials and sensitive data out of shared context records.
+Before a consequential action relies on saved notes or earlier results, check current authoritative sources for facts that may have changed: the candidate revision, affected environment, check results and permission scope.
+
+Label stale or unavailable facts. Memory is not proof of current state or new permission. Keep credentials and sensitive data out of shared notes.
 
 **Evidence:** Dated source checks, scoped authority and disclosed unresolved facts.
 
 ## AI-011 — SHOULD — Bounded effort and completion
 
-Use a task-appropriate plan, completion criteria and limits for costly scans, retries or delegated work. Expand investigation only to resolve a concrete uncertainty or risk. When the authorized outcome and required gates are satisfied, finish without unrelated refactors, duplicate reports or unnecessary reruns. Preserve valid existing authorization rather than repeatedly seeking the same unchanged permission; reassess material changes to its scope or conditions.
+Set a plan, finish conditions and limits on costly searches, retries or delegated work that fit the task. Expand investigation only to resolve a specific uncertainty or risk.
+
+Finish when the authorized outcome and required checks are complete. Avoid unrelated refactors, duplicate reports and unnecessary reruns. Reuse valid authorization instead of asking again for the same unchanged action; reassess it when its scope or conditions change.
 
 **Evidence:** Scoped work record, rationale for additional work and concise completion report.

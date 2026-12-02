@@ -1,3 +1,14 @@
 # Contributing
 
-This draft is maintained by CodeByRonin. Propose changes via a focused issue or PR after reviewing [governance](foundation/governance.md). State the problem, affected rule IDs, rationale, alternatives, compatibility impact and verification. Never reuse retired IDs. Keep references to external tools informative. Avoid private project data and secrets. Follow the [folder purposes and maintenance contract](docs/maintaining.md). Keep one authority per concern, update affected links and avoid adding a file without a distinct purpose. Run the structural validator and its unit tests. Owner acceptance is required before a normative release or license/publication decision.
+CodeByRonin maintains this draft. Start with [governance](foundation/governance.md) and the [maintenance guide](docs/maintaining.md).
+
+For a focused issue or pull request:
+1. Explain the problem and the result you want.
+2. Identify affected rule IDs, the reason for the change, alternatives and any compatibility impact.
+3. Write instructions in plain language. State when they apply, what to do and how to check the result. Explain necessary technical terms where they appear.
+4. Keep one source for each topic. Use the existing folder structure and update affected links. Add a file only when it has a distinct purpose.
+5. Run the structural validator and its unit tests. Report actual results.
+
+Keep rule IDs stable; never reuse retired IDs. Do not include private project data or secrets. External tool references should help readers, not create hidden requirements.
+
+The owner must accept releases that change requirements and decisions about licensing or publication.
