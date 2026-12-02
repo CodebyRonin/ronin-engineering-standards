@@ -29,6 +29,7 @@ This guide explains how to maintain the RES library itself. Use it to place file
 | examples/ | Illustrations, not audited applications |
 | docs/ | Adoption, explanation, customization, removal and maintenance guides |
 | scripts/ | Dependency-free repository validation and its tests |
+| tests/ | Repeatable agent behavior trials, synthetic fixtures and bounded results; optional for consuming projects |
 | .github/ | This repository's automation and contribution configuration |
 
 Prefer extending the correct existing file to creating another authority. Add a file only for a distinct purpose with an appropriate link. Keep copied install content separate from this source library and preserve the source revision.
@@ -59,3 +60,5 @@ Review meaningful changes, links, stable IDs, effects on the agreed scope, versi
 The [workflow](../.github/workflows/validate.yml) runs on pull requests and manual invocation, with read-only contents access and no application deployment. Recheck actual triggers before consequential publication. Merge/release only within task authority; preserve history. Use a revert or forward correction to recover a repository change.
 
 Test changes proportionately, record real evidence, and finish at the authorized outcome. Templates do not create real schedules or installations. Verify actual routing/removal in a project using RES before claiming runtime behavior. Never treat the library's product files as a removable installation.
+
+For changes to handoff behavior, use the [agent trial](../tests/agent-handoff/README.md) when useful. Fresh test agents get only the assigned fixture, never the author's conversation or scoring key. Keep trials outside source files, use synthetic data and report unsuccessful or unavailable runs. The active task/PR remains RES's own checkpoint; name concurrent assignments and preserve the publishing boundary there.

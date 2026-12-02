@@ -11,6 +11,7 @@ At new setup, offer FULL (recommended) or choosing parts, then ask about update 
 - Project authority and working rules: [existing file/section]
 - Current task / checkpoint: [existing location]
 - Commands, required checks and release authority: [existing location]
+- Collaboration workflow: [optional existing procedure or pinned RES workflow; omit if unused]
 
 ## Enabled parts
 
