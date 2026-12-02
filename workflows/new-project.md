@@ -1,5 +1,7 @@
 # New project
 
+Use this path only for a new project. Existing or launched projects use [the baseline assessment](project-assessment.md) and fill gaps in their current setup; do not rerun this sequence merely to adopt RES.
+
 1. Follow the [project assessment workflow](project-assessment.md) before implementation. Agree the creator's intended outcome, users, feasibility, constraints, smallest useful launch, non-goals and success criteria; record material unknowns and the authorized next step.
 2. Inspect existing version sources and release history. Initialize the product to `0.0.1` only when no version is established. Preserve existing identity; keep the product version distinct from RES and independent schema/components.
 3. Classify risk using [governance](../GOVERNANCE.md), identify data and trust boundaries, and document important failure modes. Evaluate realistic architectures and existing services; record consequential choices in an [ADR](../templates/architecture-decision.md).

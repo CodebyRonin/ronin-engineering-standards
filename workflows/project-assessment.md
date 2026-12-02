@@ -1,21 +1,41 @@
-# Assess an idea and plan its launch
+# Assess the project's current state
 
-Use this before implementation, or to baseline an existing project. The human or AI applies RES to the idea; RES does not automatically assess a repository or approve the product. Implement [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) using existing project documents where they fit.
+Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) proportionately. An existing product needs a baseline and gap review; it does not need its idea or first launch recreated.
 
-1. **Understand the creator.** Capture the problem, people served, desired outcome and what a successful first launch means in the creator's words. Read supplied context before asking questions. Resolve consequential uncertainties; make assumptions visible.
-2. **Test the idea against reality.** Assess feasibility, existing alternatives, technical and operational constraints, budget, time, data/privacy/security risks, relevant obligations, accessibility and external dependencies. Mark unverified assumptions. Use small authorized experiments when they can resolve expensive uncertainty.
-3. **Agree the smallest useful launch.** Describe the core user journey, measurable acceptance criteria, explicit non-goals and future ideas. Recommend scope tradeoffs with reasons. Preserve the creator's direction and let the owner decide material changes. Record ready to plan, needs evidence, or blocked, with the reason and next action.
-4. **Establish the baseline.** Inspect existing versions and history. If none is set, initialize the product version to `0.0.1` within the setup scope. Preserve existing identities. Record the product's version separately from its RES revision and any independent schema/component versions.
-5. **Build one route to launch.** Use the [assessment](../templates/project-assessment.md) and [launch plan](../templates/launch-plan.md), or equivalent sections in the project contract. Order small milestones by dependency and risk. Connect each to observable outcomes, gates and evidence. Separate current authorization from future possibilities.
-6. **Decide what will block launch.** Define applicable product acceptance, quality, security/privacy, obligations, recovery and operational gates. Include supported-device checks for UI products, relevant real-environment integrations, and post-launch smoke/health checks. Record who decides each result. Choose proportional checks; do not copy a hosted-service checklist into a local script without assessing relevance.
-7. **Confirm the next bounded step.** Capture owner acceptance and authority already supplied in the task; ask only for missing material decisions. Assessment approval alone does not authorize deployment or all roadmap work. Continue through [new-project setup](new-project.md), then deliver a thin end-to-end path and validate it before expanding.
+## Establish three independent facts
 
-At meaningful milestones, revisit whether the product still serves the agreed vision. Keep the current checkpoint short, link detailed decisions and evidence, and update one authoritative roadmap. Near launch, stabilize accepted behavior; defer optional improvements without hiding blockers.
+Read existing instructions and the current summary first. Inspect relevant manifests, tags/release records, accepted decisions and current authority; use targeted evidence, not the entire history or production access by default.
 
-## Version path
+| Fact | Record |
+|---|---|
+| Lifecycle | New / initial launch pending / launched / uncertain, with source |
+| Version | Established product identity and policy / absent / conflicting; separate RES and schema versions |
+| Governance | Existing authoritative sources, evidence and gaps; do not infer absence from filenames |
 
-An illustrative path is `0.0.1 → 0.x development releases → 1.0.0-rc.1 → completed launch and acceptance → 1.0.0`. The intermediate numbers depend on actual changes; `0.9` is not a percentage complete and there is no mandatory number of releases. A production pilot can remain a clearly identified candidate while its launch gates are still open.
+A live 0.x service may be a pilot or an accepted launch; a 2.x label alone does not prove a rollout. If evidence conflicts, record uncertainty and ask only for the decision needed to proceed. Keep safe independent setup moving; do not fabricate history.
 
-Plan the candidate-to-final promotion before rollout. Use immutable, traceable artifacts. If final version metadata or packaging changes the artifact, verify those affected changes before final publication. If a platform requires a final stable tag to trigger the first deployment, resolve that workflow conflict before rollout; do not declare the launch complete in order to trigger it.
+## New project
 
-For libraries and local tools, define the equivalent launch as delivery/installation to the intended users and relevant acceptance checks. After stable launch, use the declared compatibility policy: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) distinguishes compatible fixes, compatible additions and breaking public-contract changes. RES's `0.0.1` starting point and launch-completion gate are additional project policy, not requirements imposed by SemVer itself.
+Capture the creator's problem, intended users, desired outcome, constraints and smallest useful first launch. Assess feasibility, material assumptions, dependencies, risks and alternatives. Agree measurable acceptance and non-goals before implementation. Initialize `0.0.1` only when no version is established and setup authority permits it.
+
+Use the [assessment template](../templates/project-assessment.md) only if no existing brief fits. Build small ordered milestones with dependencies, owners and gates in one [launch plan](../templates/launch-plan.md). Continue through [new-project setup](new-project.md) within authorized scope.
+
+## Existing project, launch pending
+
+Preserve its version, creator decisions, accepted architecture, current roadmap and working checks. Review only unresolved requirements, material assumptions and gaps relevant to the next milestone. Link the existing launch plan; add missing gates or evidence without restarting completed work. Keep future ideas distinct from authorized scope.
+
+Apply initial-launch gates prospectively. Do not reset an existing prelaunch version to `0.0.1` or rewrite published candidates.
+
+## Already launched
+
+Record observed release identity, authoritative operating/release policy, current owners, next authorized outcome and known gaps. Map existing governance to applicable RES controls in the existing contract or audit record. Keep current protections until conflicts are explicitly resolved; do not overwrite them with generic templates.
+
+Preserve established versions, release tags and acceptance history. Do not require a new `1.0.0` event, reopen first-launch acceptance merely for adoption, or pretend RES verified an earlier launch. Historical missing evidence remains NOT VERIFIED where relevant. Plan current risk remediation and future changes under the actual release process.
+
+If the launched project has no established version after inspection, record that fact. Apply the `0.0.1` initial identity only within setup authority while retaining launched status; coordinate any package/runtime version edit through existing release controls. Adoption alone does not authorize a release.
+
+## Finish with one useful record
+
+Reuse the current brief or [assessment template](../templates/project-assessment.md). Record lifecycle/version sources, creator intent already established, governance reused, assessed scope, specific gaps/conflicts, owners and the next bounded step. Distinguish a completed baseline from confirmed compliance. Do not generate an additional roadmap, checklist or report when existing records suffice.
+
+Reassess on material changes, not every AI session. For a pending initial launch, final `1.0.0` follows the [release workflow](release.md) and actual completed-launch evidence. For later releases, preserve the project's established compatibility policy. Version increments follow changes, not task counts.
