@@ -1,6 +1,6 @@
 # Understanding RES
 
-[← Back to the overview](../README.md)
+This guide explains how RES's principles, standards and working steps fit together. Read it when you want more detail about setup, versions, launch or efficient AI use.
 
 **Ronin Engineering Standard (RES) is a shared way of working for people and AI building software.** It connects the creator's goal to practical engineering decisions, useful checks and clear responsibility.
 
@@ -150,5 +150,7 @@ python -m unittest discover -s scripts -p 'test_*.py'
 ```
 
 [GitHub Actions](https://github.com/CodebyRonin/ronin-engineering-standards/actions/workflows/validate.yml) checks repository structure, rule IDs, version consistency and local Markdown paths. These checks do not certify an application's compliance, prove every AI tool loads instructions, or measure token savings.
+
+## Licensing
 
 RES remains a draft for owner acceptance and is available under the [MIT License](../LICENSE). Keep its notice with copied RES material; see [status and licensing](../README.md#status-and-licensing).

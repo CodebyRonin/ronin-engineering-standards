@@ -1,6 +1,6 @@
 # React and frontend UI
 
-Use this guidance for React components and browser interfaces.
+This file covers clear, accessible React interfaces and manageable component state. Use it when designing or reviewing frontend changes.
 
 - Give each component a clear job. Avoid storing duplicate state that can be derived from other state.
 - Separate data fetching from display where useful.

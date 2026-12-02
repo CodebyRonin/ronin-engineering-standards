@@ -1,8 +1,6 @@
 # Choose, extend and reuse RES
 
-[Back to the overview](../README.md)
-
-RES's [MIT License](../LICENSE) allows reuse and adaptation, including commercial use. Keep its copyright and license notice with copies or substantial portions.
+This guide explains how to choose, adapt and extend RES for your project. Use it when changing which standards apply or adding your own practices.
 
 Use one small **RES.md** as the integration's entry point. It lists enabled parts and points to existing project rules. The AI reads that file, then only relevant enabled sources.
 
@@ -62,4 +60,8 @@ Ask the actual AI tool to identify enabled parts and sources used for a sample t
 
 As setup changes files, instruction sections or external jobs, record their exact location, ownership and baseline in RES.md's additions table. Keep detailed evidence in the existing diff. Do not store secrets.
 
-Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working. Retain the MIT notice for any RES material kept in the project.
+Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working.
+
+## Licensing
+
+The [MIT License](../LICENSE) allows reuse and adaptation, including commercial use. Keep its copyright and license notice with copies or substantial portions, including RES material retained after removal.

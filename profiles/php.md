@@ -1,6 +1,6 @@
 # PHP
 
-Use this guidance for projects built with PHP.
+This file adds PHP guidance for dependencies, code checks and supported runtimes. Adapt it to your project's actual PHP setup.
 
 - Record the PHP versions and extensions the project actually supports.
 - Use Composer lockfiles for applications, suitable static analysis, tests and dependency vulnerability checks. Static analysis checks code without running it.

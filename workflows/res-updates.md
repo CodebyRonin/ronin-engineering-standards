@@ -1,5 +1,7 @@
 # Update RES without losing project choices
 
+This workflow explains how to update RES-owned components while preserving project customizations. Merge by default and reuse unchanged decisions. Review only affected changes before applying them under project authority.
+
 **Update → check user changes → compare, ignore or accept → verify → updated RES.**
 
 Merge is the default: bring in the RES update while preserving project customizations. Overwrite is an explicit choice for a named area, never the default.

@@ -1,5 +1,7 @@
 # Code review
 
+This workflow helps a reviewer check a proposed change and identify what must be fixed. Use the actual code and evidence to support each finding.
+
 **Read the change → check risks and evidence → record findings → resolve blockers.**
 
 Review the actual proposed revision and its context, not just its summary. A useful finding names the impacted behavior, evidence, relevant rule ID, severity and requested outcome.

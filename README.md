@@ -6,7 +6,7 @@ RES helps you, your developers and your AI tools agree on **what to build, how t
 
 Adapt the standards to your project's needs at any time. Keep changes clear and concise: **what changes, why, and how to check the result.** See [how to customize RES](docs/customization.md#adapt-the-standards-at-any-time).
 
-**Open source under [MIT](LICENSE), improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
+**Open source, improved together.** Ideas, suggestions and constructive feedback are welcome. [Help improve RES](CONTRIBUTING.md).
 
 [Get started](#get-started) · [How it helps](#how-res-helps) · [Read the full guide](docs/guide.md)
 

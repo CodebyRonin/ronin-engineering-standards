@@ -1,6 +1,8 @@
 # Feature development
 
-**Agree the outcome → inspect → implement → verify → review → hand off or release.**\nUse this when adding or changing behavior.
+This workflow guides a feature from agreed requirements through implementation, checks and review. Use it when adding or changing project behavior.
+
+**Agree the outcome → inspect → implement → verify → review → hand off or release.**
 
 1. Resume from the current checkpoint using the [AI session workflow](ai-session.md) when applicable. Establish scope, requirements, acceptance criteria, authorization and exclusions; inspect the existing code, contracts, tests and related functionality.
 2. Identify applicable standards and risk. For significant changes use the [implementation plan](../templates/implementation-plan.md); for small changes keep the plan brief. Identify affected roles, data, migration, integrations, UX and compatibility.

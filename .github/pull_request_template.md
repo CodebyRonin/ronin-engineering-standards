@@ -1,3 +1,5 @@
+This form helps contributors explain a proposed RES change, its impact and the checks performed. Replace the prompts with details relevant to the change.
+
 ## Purpose
 
 [Problem and affected controls]

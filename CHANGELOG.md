@@ -1,11 +1,14 @@
 # Changelog
 
+This file records what changed in each RES version and what users need to consider when updating. Add new changes at the top and preserve earlier release entries.
+
 ## 0.4.0 — draft
 
 - Define updates as changes to recorded RES-owned components and exact integration sections. Preserve project-written rules, filled templates, application files and existing settings.
 - Compare the clean adopted source, current project content and incoming source. Propose a merge by default; show comparison, accept-merge, ignore and explicit scoped-overwrite choices.
 - Remember accepted and ignored decisions per area. Revalidate content, dependencies and authority; ask only about affected new decisions, grouped into one review. Overwrite permission never extends to different edits.
 - Add recovery, concurrent-edit checks and honest partial-update source records. Scheduled checks remain proposals, not automatic adoption.
+- Add or refine brief file summaries, capped at three sentences, with supported comments for code and configuration. Keep VERSION machine-readable and the standard LICENSE text intact; move standalone licensing explanations to footers.
 - Align governance, setup, customization, AI sessions and update templates. This changes update governance; existing installations need a verified baseline and decision record. All 99 numbered rules remain unchanged. MIT licensing and repository visibility are unchanged.
 
 ## 0.3.2 — draft

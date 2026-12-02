@@ -1,6 +1,6 @@
 # Put RES to work in your project
 
-Begin with [RES.md](../RES.md) or the [setup prompt](../templates/adoption-prompt.md). Use this guide for setup details; routine tasks use the project's own entry point. RES materials are available under the [MIT License](../LICENSE).
+This guide explains how to add RES to a new or existing project while preserving what already works. Start at [RES.md](../RES.md) or use the [setup prompt](../templates/adoption-prompt.md); follow the steps here for the setup details.
 
 ## 1. Identify what already exists
 
@@ -23,7 +23,7 @@ Do not infer launch status from the version. Preserve existing versions and publ
 
 Read [principles](../foundation/principles.md), scope choices in [governance](../foundation/governance.md) and the [module catalog](../standards/README.md). Explain that a module is one topic file. Offer full RES as the default proposal; if the owner chooses parts, recommend a suitable set and explain important gaps. Reference-only use is also available. Record the selection and accepted version/full commit once in the project's [RES.md](../templates/RES.md), or one equivalent existing section. Until confirmed, label it proposed. Full scope includes all standard modules, but each task reads only applicable material.
 
-For an installation, keep verified copies of adopted modules and needed references under `docs/res/` or an existing pinned-reference mechanism. Preserve their paths and the revision they came from; full scope keeps all standard modules available, while selected scope needs only its chosen modules. Workflows, profiles and templates are included only as needed. Keeping a file available does not mean automatically reading it. Existing full snapshots can remain without enabling every module. Keep local extensions outside upstream files. Include the RES LICENSE file with copied RES materials, for example at `docs/res/LICENSE`. Keep its copyright and permission notice; do not replace the consuming project's own license. Record this addition for later removal. Keep a recoverable clean source baseline and identify exact RES-owned files or sections so later updates can compare them with project changes. RES's maintenance AGENTS.md governs the source library, not application code.
+For an installation, keep verified copies of adopted modules and needed references under `docs/res/` or an existing pinned-reference mechanism. Preserve their paths and the revision they came from; full scope keeps all standard modules available, while selected scope needs only its chosen modules. Workflows, profiles and templates are included only as needed. Keeping a file available does not mean automatically reading it. Existing full snapshots can remain without enabling every module. Keep local extensions outside upstream files. Keep a recoverable clean source baseline and identify exact RES-owned files or sections so later updates can compare them with project changes. RES's maintenance AGENTS.md governs the source library, not application code.
 
 For reference-only use, read chosen sources at the recorded revision without copying files or changing the project. Keep the selection in the current task, or one entry file in a separate guidance workspace if ongoing continuity is wanted. No installation or scheduler is required.
 
@@ -98,3 +98,7 @@ Apply accepted results with recovery and affected checks. Record per-area source
 - **0.1.0 → 0.2.x:** review added `AI-009`–`AI-011`, `TEST-008`, `REL-009` and `LIFE-001`–`LIFE-005`. Added mandatory controls may require adoption work; no automatic compliance claim.
 
 Setup is ready when the revision is accepted, sources and checks are discoverable, project state is correctly represented, important gaps have a recorded decision and owner, and the next person can resume. This is setup evidence, not certification of application compliance.
+
+## Licensing
+
+RES materials use the [MIT License](../LICENSE). Include its copyright and license notice with copied material, for example at `docs/res/LICENSE`, and record the addition for later removal. Keep the consuming project's own license unchanged.

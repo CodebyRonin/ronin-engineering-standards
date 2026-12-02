@@ -1,5 +1,7 @@
 # Security review
 
+This workflow helps you review security risks and check the protections that address them. Use it for changes to sensitive data, permissions or boundaries between systems.
+
 **Identify risks → inspect protections → test attacks and failures → fix → verify.**
 
 1. Define what is being reviewed, what needs protection, who can interact with it, data sensitivity, permissions and outside interfaces. Identify trust boundaries: places where data or actions move between different levels of trust. For T3 boundary changes, document possible attacks and defenses.

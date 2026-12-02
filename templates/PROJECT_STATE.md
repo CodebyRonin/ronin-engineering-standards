@@ -1,6 +1,6 @@
 # Current project state
 
-> Copy only if the project has no equivalent handoff. Keep the current summary short and at the top. Link to evidence and decisions; do not copy transcripts or create competing project rules.
+This template gives the next person or AI a short record of current work, evidence and the next step. Use it only when the project has no equivalent handoff. Keep the summary at the top and link to decisions instead of copying transcripts or creating competing rules.
 
 - Updated at / by: [date, timezone, person or agent]
 - Task and authorized scope: [goal, acceptance criteria, exclusions]

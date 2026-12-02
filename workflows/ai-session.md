@@ -1,8 +1,8 @@
 # Efficient AI sessions
 
-**Read the checkpoint → load relevant instructions → work → verify → save progress → finish.**
+This workflow helps an AI start, resume and finish work without repeatedly reading the whole project. Use a short checkpoint to preserve useful progress for the next session.
 
-A checkpoint is a short record that helps the next person or AI continue.
+**Read the checkpoint → load relevant instructions → work → verify → save progress → finish.**
 
 This workflow explains `AI-001`, `AI-006`–`AI-011`, `DOC-004`, `TEST-008` and `REL-009` within the project's selected scope; reading it does not enable disabled modules. Efficiency changes how context and evidence are retrieved; it does not waive requirements.
 

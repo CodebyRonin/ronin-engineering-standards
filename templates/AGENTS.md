@@ -1,6 +1,6 @@
 # Project AI entry point
 
-Preserve existing project instructions. Add this small pointer where needed:
+This is a starter entry point for AI tools in a project using RES. Add its pointers to existing project instructions and adjust their locations without replacing the project's own rules.
 
 For RES integration, read RES.md or the designated equivalent. It is the one record of included modules and where to read them. Read the existing governing instructions first, then only enabled parts relevant to the task. Even with full RES adopted, do not load the full library for every task, follow disabled-module links or change scope automatically.
 

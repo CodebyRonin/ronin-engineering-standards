@@ -1,6 +1,6 @@
 # RES — project entry point
 
-Keep this short. This is the only RES selection record; point to existing project rules instead of copying them.
+This template is the project's short starting file for RES. Record included parts and their source once, then link to existing project instructions and update decisions.
 
 At new setup, offer FULL (recommended) or choosing parts, then ask about update frequency. Keep prior choices. FULL is only a proposal until confirmed; it does not require loading all files for every task.
 

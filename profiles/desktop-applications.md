@@ -1,6 +1,6 @@
 # Desktop applications
 
-Use this guidance for software installed on a user's computer.
+This file covers installation, updates, local data and recovery for desktop software. Adapt it to the operating systems and installers your project supports.
 
 - State supported operating systems, processor architectures and installers.
 - Store settings and data in suitable per-user locations. Use the operating system's credential storage for secrets where appropriate.

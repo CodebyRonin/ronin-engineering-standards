@@ -1,6 +1,8 @@
 # Hosted services and SaaS
 
-Use this guidance for hosted products, including software sold as a service (SaaS). A tenant is a customer organization whose data must stay separate from others.
+This file covers customer separation, subscriptions and reliability for hosted software services. Adapt it to your product's account and billing model.
+
+A tenant is a customer organization whose data must stay separate from others.
 
 - Define which tenant or user owns each resource.
 - Keep tenants separate in storage, queries, caches, exports, search and background jobs.

@@ -1,6 +1,8 @@
 # Templates
 
-Use existing records first; copying a template is optional when its purpose is already covered. Copy and complete only the documents relevant to the project/change. A small T1 change can combine plan, review and handoff in one concise record. Keep evidence, approvals and exceptions accessible to reviewers.
+This catalog helps you choose a starting document for the work at hand. Reuse existing project records and copy only templates that fill a real gap.
+
+A small T1 change can combine plan, review and handoff in one concise record. Keep evidence, approvals and exceptions accessible to reviewers.
 
 | Template | Purpose |
 |---|---|

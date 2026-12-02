@@ -1,6 +1,8 @@
 # RES update choices and latest result
 
-Use these fields in PROJECT.md or an existing policy record; create a separate file only if useful. Follow [RES update checks](../workflows/res-updates.md). A filled template is not a registered schedule.
+This template records update preferences, remembered choices and the latest RES update result. Keep it in an existing project record when possible. Filling it in does not create a schedule.
+
+Follow [RES update checks](../workflows/res-updates.md) when completing or using this record.
 
 ## Owner's choice
 

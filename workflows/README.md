@@ -1,6 +1,8 @@
 # Development workflows
 
-A workflow is a sequence for a particular task. These optional procedures apply the project's adopted [standards](../standards/README.md). A workflow link does not enable disabled modules; adapt its steps to selected scope and independent project requirements. Use more detail for higher risk. Keep all applicable mandatory rules. An unverified gate remains unverified; use a valid exception only where permitted.
+This catalog helps you choose the steps for a particular development task. Use the workflow that fits the work and adapt it to the project's [adopted standards](../standards/README.md) and risk.
+
+A workflow link does not enable disabled modules. Preserve independent project requirements and applicable mandatory rules. An unverified gate stays unverified; use an exception only where permitted.
 
 | Workflow | When to use |
 |---|---|
