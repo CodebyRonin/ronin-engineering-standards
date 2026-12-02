@@ -10,6 +10,7 @@ A workflow link does not enable disabled modules. Preserve independent project r
 | [New project](new-project.md) | Setting up a genuinely new project |
 | [RES update checks](res-updates.md) | Weekly checks by default, daily/monthly alternatives or Off, with reviewed upgrades |
 | [AI session](ai-session.md) | Starting, resuming or handing off efficient AI-assisted work |
+| [Agent collaboration](agent-collaboration.md) | Switching AI tools or coordinating concurrent tasks through shared records |
 | [Feature development](feature-development.md) | Changing behavior or adding functionality |
 | [Bug fix](bug-fix.md) | Correcting a defect |
 | [Code review](code-review.md) | Reviewing a proposed change |

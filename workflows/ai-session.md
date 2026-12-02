@@ -16,6 +16,8 @@ This workflow explains `AI-001`, `AI-006`–`AI-011`, `DOC-004`, `TEST-008` and 
 
 ## Choose relevant context
 
+When switching tools or sharing work, follow [agent collaboration](agent-collaboration.md) if the project uses that workflow. Reuse the same checkpoint and authority; add task ownership only where concurrent work needs it.
+
 This table suggests where to start; it does not limit which rules apply. Start with project instructions and enabled applicable controls. Consider affected domains without automatically loading or adopting disabled modules. Expand when investigation reveals another boundary.
 
 | Task | Likely additional sources |

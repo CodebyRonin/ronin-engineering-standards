@@ -63,6 +63,8 @@ In a fresh read-only session, ask the tool to identify actual instruction source
 
 Check the changed setup and required project gates. Record actual results, unavailable checks and acceptance still needed. Do not rerun historical launch acceptance or the full application suite solely because RES was added; honor the project's verification policy.
 
+For projects switching tools or using several agents, offer the optional [collaboration workflow](../workflows/agent-collaboration.md). Reuse their current checkpoint and task list. Test a fresh agent with a bounded assignment and no prior conversation; check decisions, ownership, evidence and next steps. Use the [repeatable trial](../tests/agent-handoff/README.md) for a synthetic practice run. Keep unsupported tools marked NOT VERIFIED; adapters alone do not prove discovery.
+
 ## 5. Configure the selected update mechanism
 
 Follow [update checks](../workflows/res-updates.md). For enabled checks, confirm time, timezone and result destination, then configure and verify a supported scheduler within scope. If unavailable, offer session-start checks or Off. Copying a prompt does not register a job.
@@ -88,6 +90,8 @@ Follow the [update workflow](../workflows/res-updates.md). Compare the clean ado
 Offer a focused comparison and accept-merge, ignore or explicit scoped-overwrite choices where a new update affects project customizations. Reuse saved decisions when the area's inputs and authority are unchanged. Group new decisions into one review rather than asking again about every file.
 
 Apply accepted results with recovery and affected checks. Record per-area source revisions if some updates were ignored; do not advance the shared source or claim a full update inaccurately. Preserve independent project policy and release history. Do not automatically enable new modules.
+
+- **0.4.x → 0.5.0:** optional collaboration guidance makes shared authority, task ownership and fresh-agent handoffs explicit. Reuse existing records and select the workflow only if useful. All 99 numbered rules remain unchanged; existing scope, update preferences, versions and permissions stay intact. Trial results describe only the agents and scenarios actually tested.
 
 - **0.3.x → 0.4.0:** updates now define core ownership, three-way comparison, merge by default and remembered decisions by area. Before the first update, recover the clean baseline and map owned sections from existing setup evidence. Do not invent past approvals. Keep existing schedules and permissions; adopting this workflow does not activate automatic updates.
 

@@ -9,6 +9,7 @@ This is the library's main entry point. It points people and AI to the file they
 | Add RES to a project | Follow [adoption](docs/adoption.md); make the project's short RES.md from [this template](templates/RES.md) |
 | Use RES without installing it | Read the module names in [the catalog](standards/README.md), choose relevant guidance, and read only those sources |
 | Work in a project already using RES | Use that project's RES.md or designated equivalent, not this library's selection |
+| Switch AI tools or coordinate agents | Use the project's shared checkpoint and selected procedure; see [agent collaboration](workflows/agent-collaboration.md) if needed |
 | Customize or remove an integration | [Customization](docs/customization.md) or [removal](docs/removing-res.md), only when requested |
 | Maintain RES itself | Follow [AGENTS.md](AGENTS.md) and [the maintenance contract](docs/maintaining.md) |
 

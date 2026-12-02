@@ -6,7 +6,7 @@ This guide explains how RES's principles, standards and working steps fit togeth
 
 This guide is optional background reading. For an AI setup task, begin with [RES.md](../RES.md); for a routine task, use the project's own instructions.
 
-[The building blocks](#the-building-blocks) · [Project setup](#what-happens-during-setup) · [Versions and launch](#versions-and-launch) · [AI efficiency](#using-ai-without-repeating-everything) · [Updates](#keeping-up-with-res) · [Repository map](#where-to-find-the-details)
+[The building blocks](#the-building-blocks) · [Project setup](#what-happens-during-setup) · [Versions and launch](#versions-and-launch) · [AI efficiency](#using-ai-without-repeating-everything) · [Agent handoffs](#working-across-different-agents) · [Updates](#keeping-up-with-res) · [Repository map](#where-to-find-the-details)
 
 ## The building blocks
 
@@ -103,6 +103,14 @@ Keep selected source files available; RES.md routes each task to enabled materia
 Use one shared instruction source across tools. The [Claude](../templates/CLAUDE.md) and [Copilot](../templates/.github/copilot-instructions.md) adapters help connect to it. Verify that instructions load in the actual workspace; support varies.
 
 The [AI session workflow](../workflows/ai-session.md) gives the working routine. Actual token savings depend on the tool and task; RES does not claim a measured cross-tool reduction.
+
+## Working across different agents
+
+RES supplies reusable guidance; the project's own records hold its accepted decisions and current work. Point each tool to those same records. Keep tool-specific entry files short and check their actual loading behavior.
+
+For a handoff, identify the assignment, relevant evidence, blockers and next action. For concurrent work, assign ownership and integration responsibility before editing overlapping areas. The next agent refreshes the facts it needs; a previous agent's confidence is not evidence of a passing check or release approval.
+
+Use [agent collaboration](../workflows/agent-collaboration.md) when helpful. The [handoff trial](../tests/agent-handoff/README.md) tests a fresh start and changed evidence without using a real project. It cannot establish broad reliability or token savings from a few runs.
 
 ## Keeping up with RES
 

@@ -15,6 +15,9 @@ project already has. Preserve its rules, versions and working practices.
 Keep one short project RES.md for confirmed choices, source paths,
 extensions and exact setup additions.
 
+Connect each AI tool to the same project instructions and checkpoint.
+For shared work, record task ownership and verify a fresh agent can resume.
+
 Read only included parts relevant to the task, even with full RES.
 Use local copies or referenced sources. Add only the setup this project
 needs. Make instructions clear for humans and AI: say when they apply,

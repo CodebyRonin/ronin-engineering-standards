@@ -27,6 +27,9 @@ project already has. Preserve its rules, versions and working practices.
 Keep one short project RES.md for confirmed choices, source paths,
 extensions and exact setup additions.
 
+Connect each AI tool to the same project instructions and checkpoint.
+For shared work, record task ownership and verify a fresh agent can resume.
+
 Read only included parts relevant to the task, even with full RES.
 Use local copies or referenced sources. Add only the setup this project
 needs. Make instructions clear for humans and AI: say when they apply,
@@ -45,13 +48,23 @@ Your AI needs access to this repository and permission to edit your project. If 
 |---|---|
 | Turn an idea into a plan | Clarify the goal, choose a useful first release and spot risks early |
 | Build with fewer surprises | Keep code understandable, protect data and check that changes work |
-| Work well with AI | Save useful progress and give each task only the context it needs |
+| Work across AI tools | Share goals, decisions and progress; give each agent only the context its task needs |
 | Know when to launch | Define required checks, resolve blockers and confirm the result |
 | Keep everyone aligned | Record decisions, responsibilities and who can approve changes |
 
 That last part is **governance**: a clear agreement about how the project is run and who decides.
 
 RES provides guidance and starting documents. Your project still needs real tests and working release controls; copying documents alone does not make it safe or complete.
+
+## Keep different AI agents aligned
+
+When you move between tools such as Claude, Codex or Grok, the next agent needs to know **what was agreed, what actually works and what to do next**. RES helps keep that knowledge in your project instead of only in a chat.
+
+**One shared starting point → a clear task → checked work → a short handoff.**
+
+Use existing project records. Keep accepted decisions, current progress, task ownership and launch boundaries easy to find. Agents working at the same time need separate assignments and someone responsible for combining their changes.
+
+This does not create automatic shared memory or guarantee that a tool follows instructions. Verify each tool's access and try a fresh session. Read the optional [collaboration workflow](workflows/agent-collaboration.md) or [run the handoff trial](tests/agent-handoff/README.md).
 
 ## Why RES exists
 
@@ -101,7 +114,7 @@ You do not need to read the whole repository to begin.
 
 ## Status and licensing
 
-**Draft 0.4.0 · CodeByRonin**
+**Draft 0.5.0 · CodeByRonin**
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 

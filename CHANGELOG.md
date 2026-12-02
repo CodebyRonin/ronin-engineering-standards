@@ -2,6 +2,13 @@
 
 This file records what changed in each RES version and what users need to consider when updating. Add new changes at the top and preserve earlier release entries.
 
+## 0.5.0 — draft
+
+- Add optional guidance for switching AI tools and sharing work: one authority, confirmed assignments, ownership boundaries, current evidence and a concise handoff.
+- Reuse existing project records and short tool adapters. Explain that file-based continuity is not automatic synchronization, locking or proof of instruction loading.
+- Add a repeatable synthetic handoff trial with a no-RES comparison, deliberate evidence drift and honest reporting of provider and measurement limits.
+- Update setup, README, deeper guidance and existing state/handoff templates. Preserve all 99 numbered rules, established project choices, MIT licensing and visibility.
+
 ## 0.4.0 — draft
 
 - Define updates as changes to recorded RES-owned components and exact integration sections. Preserve project-written rules, filled templates, application files and existing settings.
