@@ -1,114 +1,78 @@
 # Put RES to work in your project
 
-Adoption means connecting a chosen RES revision to your project's instructions, daily work and real checks. The next person or AI session should be able to get started without reconstructing the project from chat history.
+Begin with [START_HERE.md](START_HERE.md) or the [setup prompt](templates/adoption-prompt.md). Use this guide for setup details; routine tasks use the project's own entry point. These materials require appropriate reuse permission; see [licensing](README.md#status-and-licensing).
 
-For a guided setup, paste the [short adoption prompt](templates/adoption-prompt.md) into your project's AI workspace. Its first setup question offers weekly update checks by default, Off, or daily/monthly. It then guides the AI to read RES, inspect the project and make the appropriate local governance setup changes.
+## 1. Identify what already exists
 
-This guide is for the owner and users authorized to reuse the materials. Read the licensing note in [README.md](README.md) before external reuse. There is no RES installer or automatic application-compliance checker in this release.
+Make the update preference the first setup question: **Weekly (default, recommended), Off, or daily/monthly**. Preserve an existing answer; no answer does not activate a schedule.
 
-## 1. Choose a revision and keep it available
+Then inspect the existing instructions, current summary, version source and relevant release evidence. Use [assessment](workflows/project-assessment.md) to establish independently:
 
-Review the [principles](PRINCIPLES.md), [governance](GOVERNANCE.md) and [standards index](standards/README.md). Choose the revision the project owner accepts for this project. Record the version and full immutable commit ID from GitHub. A version such as `0.2.2` alone does not identify a draft that may change.
+- Lifecycle: new, existing pre-launch, launched, or uncertain.
+- Version: established identity and policy, or absent.
+- Governance: existing authorities, controls and evidence, or missing coverage.
 
-Keep that snapshot under `docs/res/`, or pin a Git submodule to the chosen commit if your team already uses submodules. Verify that the local files came from that revision. Keep the upstream snapshot intact; put project-specific additions and approved exceptions in the project's own documents. Repository-maintenance instructions inside the snapshot apply to maintaining RES, not to the application's code.
+Do not infer launch status from the version. Preserve existing versions and published history. Initialize `0.0.1` only when no version is established, within authorized setup. A launched but previously unversioned system may need a first recorded version; that does not reset its launch status or invent historical release evidence.
 
-A link alone is insufficient if an AI cannot open it. Make the required files available in its workspace or supply the relevant reviewed text. Do not claim it read unavailable material.
+## 2. Pin the reference and assess applicable gaps
 
-## Assess the idea and establish its version
+Read [principles](PRINCIPLES.md), [governance](GOVERNANCE.md) and the [standards index](standards/README.md) once during adoption. Choose the revision the owner accepts; until accepted, label the setup proposed. Record the version and full immutable commit. A draft version label alone is insufficient.
 
-Use the [assessment workflow](workflows/project-assessment.md) before implementing a new project. Confirm the creator's intended outcome, users, smallest useful launch, non-goals, feasibility, risks and material unknowns. Capture the agreed next step and authorization already given; do not require repeat approval for settled decisions.
+Keep the verified snapshot under `docs/res/` or an existing pinned-reference mechanism. Preserve upstream files; keep project-specific rules outside the snapshot. Having a full snapshot available does not mean loading it into every AI session. RES's root maintenance instructions govern RES, not application code.
 
-Inspect existing manifests, tags and release records. When the product has no established version, initialize it to `0.0.1`; otherwise preserve its identity. Record the authoritative product-version source separately from the adopted RES revision. Keep independent schema/component versions distinct.
+Assess relevant controls against the actual project. Record what was assessed and what remains NOT VERIFIED. A focused setup review is not a full compliance audit. Risk determines depth: sensitive data or privileged actions can make a small codebase T3.
 
-Create or reuse one [launch plan](templates/launch-plan.md) with ordered milestones, acceptance evidence, required gates and blockers. Final `1.0.0` follows completed launch, passed applicable required gates, resolved blockers, post-launch checks and owner acceptance. A prototype, staging pass or successful CI run alone does not meet that milestone. Already launched projects retain history and record current gaps without pretending RES verified an earlier launch.
+For an already governed project, record a small map in the existing contract or handbook:
 
-## 2. Adapt a small set of project documents
+| RES concern / applicable IDs | Existing authoritative source and evidence | Gap, conflict or next action |
+|---|---|---|
+| [e.g. release authority and gates] | [existing policy, CI and evidence links] | [reuse / specific gap / owner decision] |
 
-Suggested destinations in the application repository:
+Use existing audit records if they already do this. Mapping a document is not proof its control works. Keep stronger obligations, valid exceptions and real permissions. Do not claim adoption while material authority conflicts remain unresolved; seek the owner's specific resolution. Existing applicable MUST failures remain open until resolved or validly excepted.
 
-```text
-your-project/
-  AGENTS.md                       Shared starting instructions for AI tools
-  PROJECT.md                      Purpose, commands, risk, authority and gates
-  PROJECT_STATE.md                 Short current handoff with evidence links
-  CLAUDE.md                       Optional adapter to the same instructions
-  .github/copilot-instructions.md  Optional adapter
-  docs/res/                       Chosen RES snapshot
-  docs/verification.md            Check plan, if it needs a separate file
-```
+## 3. Add only missing setup
 
-Start with [PROJECT.md](templates/PROJECT.md), [AGENTS.md](templates/AGENTS.md) and [PROJECT_STATE.md](templates/PROJECT_STATE.md). Fill applicable placeholders with actual values, commands or sources. Use `N/A — reason` when something genuinely does not apply. An unknown required check is NOT VERIFIED, not N/A.
+Reuse the existing handbook, AI instructions, roadmap, version policy, commands, release controls and current handoff. Patch missing information in place. Do not rename a working governance system or generate every template.
 
-Reuse an existing handbook, memory file, sprint record or handoff rather than adding another authority. Record its path in the project instructions. A small project can keep verification and current state as short sections in `PROJECT.md`; larger projects can separate stable instructions, current work and detailed evidence.
+| Need | Use an existing equivalent first |
+|---|---|
+| Project contract | Purpose, architecture, risk, commands, owners, environments, RES pin and authority |
+| Agent entry point | Short pointers to the contract, current state and relevant rules |
+| Continuity | Current objective, evidence links, blockers and next step |
+| Verification | Actual checks, required gates and evidence-reuse policy |
+| Initial launch | Existing remaining launch plan, only if launch is pending |
+| Update checks | Confirmed cadence, mechanism and check record |
 
-Choose the highest applicable risk tier. A disposable local tool may be T1; a maintained service may be T2; payments, sensitive data or consequential privileged operations call for T3. Small code size does not make a risky project low impact.
+The [project](templates/PROJECT.md) and [agent](templates/AGENTS.md) templates are starting options. Small projects can combine records. For launched systems, link the current release process and next milestone instead of creating a new first-launch plan.
 
-## 3. Make the practices real
+Configure real lint/test/security/CI checks within authority where coverage is missing. Reuse existing gates and triggers. A governance-only setup does not itself warrant a product-version bump or production query. RES's validator does not test the application.
 
-Select profiles that fit the stack. Inspect the actual build, tests and deployment setup. Complete a [verification plan](templates/verification-plan.md) for common change types and releases. Name the authoritative CI result and any permitted reuse of local or earlier evidence.
+## 4. Verify discovery and the bounded setup
 
-Add or reconcile the project's linting, tests, security checks, reviews and deployment approvals within the setup task's authority. Prepare additional permission or release-setting changes for the owner when not authorized. Copying RES's own validation workflow into an application does not test the application.
+Connect AI tools to the same project entry point; add the [Claude](templates/CLAUDE.md) or [Copilot](templates/.github/copilot-instructions.md) adapter only if needed. Do not auto-import the entire standard or historical handoff.
 
-Record development and release branches, what pushes and merges trigger, who may release, and how to recover. Use commands and environment requirements that actually work. Preserve unrelated work during adoption.
+In a fresh read-only session, ask the tool to identify actual instruction sources, RES pin, lifecycle/version, relevant checks and authority boundaries. Compare its answer with the files and use available loading diagnostics; a confident answer alone is insufficient. See current vendor guidance for [Claude](https://code.claude.com/docs/en/memory), [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) and [Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions).
 
-## 4. Connect AI tools and verify the setup
+Check the changed setup and required project gates. Record actual results, unavailable checks and acceptance still needed. Do not rerun historical launch acceptance or the full application suite solely because RES was added; honor the project's verification policy.
 
-Keep the root `AGENTS.md` as the shared project entry point. Add the [Claude adapter](templates/CLAUDE.md) or [Copilot adapter](templates/.github/copilot-instructions.md) where useful. Configure other tools through their supported instruction mechanisms, pointing to the same sources. Avoid copying the entire standard into every adapter.
+## 5. Configure the selected update mechanism
 
-Open a fresh session in the intended project and ask, without editing anything:
+Follow [update checks](workflows/res-updates.md). For enabled checks, confirm time, timezone and result destination, then configure and verify a supported scheduler within scope. If unavailable, offer session-start checks or Off. Copying a prompt does not register a job.
 
-> Identify the project instructions you can actually read, the adopted RES revision, the current task and branch, the checks relevant to this task, and actions requiring approval. Cite source paths. Report anything unavailable or inconsistent.
+Off disables all automatic checks; verify any matching existing job is disabled without changing unrelated jobs. One-off checks remain available. Record this in the existing contract or [policy template](templates/res-update-policy.md).
 
-Inspect the answer against the files. Use instruction-loading diagnostics where available; a confident answer alone does not prove everything loaded. Claude Code's current documentation describes `/context all` for loaded memory files and `/memory` for inspecting them. For Codex, verify active instructions in the intended working directory. Nested instructions and settings can affect discovery.
+## Finish and maintain
 
-Then try a small, reversible task. Check use of documented commands, preservation of unrelated work, honest results and a useful handoff. Record tools/surfaces actually checked; do not claim every AI product was tested.
+Finish with source revision/acceptance, reused sources, changed files, actual checks, remaining gaps/owners and one next step. Keep one compact checkpoint; no separate report is needed if the PR or task record suffices.
 
-Informative vendor references: [Claude Code memory](https://code.claude.com/docs/en/memory), [Codex AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md), and [Copilot instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions).
-
-## 5. Keep useful knowledge between sessions
-
-Follow the [AI session workflow](workflows/ai-session.md). Save a compact checkpoint after material progress, a new decision, a blocker or a handoff. Record where evidence lives, not the whole conversation. Keep stable decisions in their authoritative documents and changing status in the current-state record.
-
-Shared project records travel through the repository or agreed team system. Automatic tool memory may help locally but may not travel to another machine or AI tool. It does not replace the shared record. Protect secrets and private information in both places. Saved notes cannot grant authority or make old deployment status current.
-
-## 6. Choose how often to check for RES updates
-
-Make this the **first setup question** unless the owner already supplied a preference: keep **Weekly (default, recommended)**, choose **Off**, or use **daily/monthly**. Wait for confirmation before configuring checks. Off means no background or session-start checks; one-off checks remain available on request. Preserve existing choices, including an earlier manual-only preference.
-
-For enabled checks, confirm time, timezone and result destination together, and record the policy in the project contract or [update-policy template](templates/res-update-policy.md).
-
-Follow [RES update checks](workflows/res-updates.md). If a supported scheduler is available and authorized, configure and verify the actual job. Otherwise explain the limitation and offer a due check when a session starts or Off with one-off checks on request. An AI session alone cannot promise background runs.
-
-Check metadata first, compare immutable commits, and inspect relevant changes only for new candidates. Prepare a review proposal; the existing pin remains active until the owner accepts a specific update. Record failed checks and pending decisions honestly. No schedule is enabled merely by copying the prompt.
-
-## Existing projects: baseline before refactoring
-
-Inspect existing code, instructions, tests and release boundaries first. Record gaps with evidence, severity and owners using the [audit template](templates/audit.md). Resolve urgent exposure, then agree a phased plan. Reconcile conflicting instructions with their owner; do not overwrite them or launch a broad refactor simply to adopt RES. Mandatory gaps remain open until resolved or validly excepted.
-
-## Reuse the setup for the next project
-
-After proving the setup, keep a sanitized starter repository or bootstrap checklist. Each new project still needs its own creator assessment, owner, scope, product-version baseline, launch plan, commands, risk assessment, branch/deployment map, evidence and approvals. Reset current task status and verify the new environment. Do not propagate old approvals or private data.
-
-The [adoption prompt](templates/adoption-prompt.md) is a repeatable starting request. It does not run by itself or configure projects outside the requested scope.
+For later tasks, follow [AI sessions](workflows/ai-session.md). Reopen assessment only when scope, risk, authority or evidence changes materially, not on every session. A future project can reuse a sanitized starter, but needs its own baseline, version, permissions and evidence.
 
 ## Upgrade deliberately
 
-Compare the pinned revision with the update and review the changelog and changed rule IDs. Obtain required owner acceptance, update the project contract and snapshot together, and rerun affected adoption checks. Do not auto-accept mandatory requirements.
+Compare exact commits and relevant changes. After approval of the specific revision, update snapshot and affected instructions together and run applicable checks. Preserve existing project policy and release history.
 
-For **0.2.1 → 0.2.2**, setup asks about update checks first and presents Weekly as the default selection with an explicit Off option. Preserve existing preferences; do not activate or change an existing schedule simply because RES was updated. Earlier manual-only choices map to Off. No numbered controls change.
+- **0.2.2 → 0.2.3:** use the shorter entry point and project-state routing; all numbered controls are unchanged. Existing adopters can keep their current documents and adopt the guidance in place.
+- **0.2.0 → 0.2.2:** optional update-check setup; preserve prior preferences, including Off/manual-only.
+- **0.1.0 → 0.2.x:** review added `AI-009`–`AI-011`, `TEST-008`, `REL-009` and `LIFE-001`–`LIFE-005`. Added mandatory controls may require adoption work; no automatic compliance claim.
 
-For **0.2.0 → 0.2.1**, the numbered controls are unchanged. Review the simpler setup prompt and optionally select an update cadence and mechanism. Existing adoption remains valid; no new mandatory requirements are introduced.
-
-For **0.1.0 → 0.2.x**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008`, `REL-009` and `LIFE-001` through `LIFE-005`. Map creator assessment, product-version identity, launch completion gates, bounded roadmap, stabilization policy, current-state records, evidence-reuse policy and deployment triggers; use new templates only where existing documents do not cover them. Existing IDs retain their meanings. Added mandatory controls may require work in adopted projects; this draft minor revision does not assert backward-compatible compliance.
-
-## Adoption is ready when
-
-- The owner has accepted a specific revision and the local snapshot matches it.
-- The creator assessment, product-version baseline and launch plan are agreed, or material gaps have explicit owners and a blocked next step.
-- Project instructions name actual sources, commands, gates, authority and risk.
-- A fresh AI session can find and explain applicable instructions; humans use the same sources.
-- Applicable automated checks and approval boundaries are configured and verified, or gaps are explicitly tracked.
-- The next person can resume from a short current-state record and find supporting evidence.
-- The chosen update cadence and mechanism are recorded, with actual schedule verification or an explicit Off choice/limitation.
-
-This is setup evidence. Application compliance requires reviewing applicable controls against real implementation and operational evidence.
+Setup is ready when the revision is accepted, sources and checks are discoverable, project state is correctly represented, material gaps have explicit disposition, and the next person can resume. This is setup evidence, not certification of application compliance.

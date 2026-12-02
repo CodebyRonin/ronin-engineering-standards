@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.3 — Draft
+
+- Adds a compact START_HERE reading router and shortens README, adoption guidance and project-agent entry points. Routine tasks load relevant controls and current context rather than repeating setup or importing the full standard.
+- Separates lifecycle, version and governance during assessment. Provides distinct new, existing prelaunch and launched-project paths; preserves release history and established governance, and maps specific gaps in existing records.
+- Avoids a new first-launch checklist for already launched products, unnecessary version bumps and automatic generation of all templates. Existing uncertain evidence remains NOT VERIFIED.
+- Adds task-context routing, reuse of unchanged material still in active context, and metadata-first update guidance that can avoid model calls when supported by the selected scheduler.
+- No measured token-savings claim or automatic scheduler is introduced. No numbered controls or requirement meanings change; all 99 controls are preserved. Existing adopters can apply guidance in place. Visibility and licensing remain unchanged.
+
 ## 0.2.2 — Draft
 
 - Makes update-check preference the first setup question, with Weekly as the default selection and explicit Off, daily and monthly choices. Existing preferences remain valid; silence does not activate a schedule.

@@ -4,8 +4,8 @@ These are practical procedures for applying the [standards](../standards/README.
 
 | Workflow | When to use |
 |---|---|
-| [Project assessment](project-assessment.md) | Aligning an idea with the creator and a feasible launch |
-| [New project](new-project.md) | Starting or adopting a project |
+| [Project assessment](project-assessment.md) | Selecting the new, prelaunch or launched-project baseline path |
+| [New project](new-project.md) | Setting up a genuinely new project |
 | [RES update checks](res-updates.md) | Weekly checks by default, daily/monthly alternatives or Off, with reviewed upgrades |
 | [AI session](ai-session.md) | Starting, resuming or handing off efficient AI-assisted work |
 | [Feature development](feature-development.md) | Changing behavior or adding functionality |

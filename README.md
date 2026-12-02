@@ -7,128 +7,100 @@
 Open your project's workspace in an AI coding tool and paste this:
 
 ```text
-Add Ronin Engineering Standard (RES) to this project:
-https://github.com/CodebyRonin/ronin-engineering-standards
+Add RES to this project: https://github.com/CodebyRonin/ronin-engineering-standards
 
-First ask me: "Keep weekly RES update checks (recommended), turn them off, or choose daily/monthly?" Use weekly as the default selection. If I already gave a preference, use it without asking again. Wait for my answer before configuring checks; silence is not confirmation.
+First ask: "Keep weekly RES update checks (recommended), turn them off, or choose daily/monthly?" Reuse any preference I already gave; wait for confirmation before scheduling.
 
-Read its README, adoption guide and relevant templates from one verified revision. Inspect this project, then create or adapt the governance, AI instructions, shared project memory, launch plan and verification setup it needs. Preserve existing work and use one authoritative set of instructions.
+Read START_HERE.md from one verified RES revision and follow the appropriate setup path. Inspect existing governance, versions and launch status first. Preserve them; add only what is missing. Use relevant rules and existing documents instead of loading or copying the entire repository.
 
-Align the setup with my vision and the project's risk. Pin the selected RES revision, identify any owner acceptance still needed, and make the local setup changes. Ask only for material decisions you cannot infer.
-
-If checks are on, confirm the timing and configure my choice using a supported scheduler if available; otherwise explain the limitation and offer checks when an AI session starts. Off means no automatic checks; I can still request a one-off check. For enabled checks, report updates and prepare recommendations; keep the adopted rules unchanged until I approve an upgrade.
-
-Verify the setup and report what changed, what is actually configured, and any gaps. Do not deploy, publish, change licensing or permissions, or overwrite unrelated work.
+Make the appropriate local setup changes within my authorization. Verify the result and report the pinned revision, any approval still needed, changes, checks and gaps. Do not deploy, publish, alter permissions or licensing, or overwrite unrelated work.
 ```
 
-The AI needs read access to RES and access to edit your project. If it cannot open GitHub, provide a local copy of a verified RES revision. It should report inaccessible sources rather than pretend it read them. The [setup guide](templates/adoption-prompt.md) explains the expected result.
+The first question offers **Weekly by default**, **Off**, or daily/monthly. Off disables automatic checks; one-off checks remain available. Setup verifies the chosen scheduling mechanism. Updates are proposed for review before they change your project's rules.
 
-The first setup question offers **weekly checks by default**, **Off**, or a different cadence (**daily/monthly**). Nothing is scheduled until you confirm. Off disables automatic checks, including session-start checks; you can still request a one-off check. For enabled checks, setup confirms the time and timezone, where results appear, and whether a background schedule is actually active. New RES changes are proposed for review before your project adopts them. See [keeping RES current](workflows/res-updates.md).
+The AI needs read access to RES and permission to edit your project. A verified local copy works if GitHub is unavailable. For the owner and users permitted to reuse RES; see [licensing](#status-and-licensing).
 
-For the owner and users with permission to reuse RES; see [status and licensing](#status-and-licensing).
+**Version 0.2.3 · Draft for owner acceptance · CodeByRonin**
 
-**Version 0.2.2 · Draft for owner acceptance · CodeByRonin**
+## What RES helps you do
 
-RES helps you answer the questions that matter on a software project: What are we building? Where does this code belong? How will we prove it works? What should the AI remember? Who can approve a production release?
+- **Turn the idea into an achievable launch.** Align the creator's vision, useful first outcome, risks and acceptance criteria.
+- **Keep engineering understandable.** Give shared logic one home; avoid unnecessary complexity.
+- **Build in security and reliability.** Protect data, verify behavior and plan recovery.
+- **Make AI work efficiently.** Save useful context, inspect relevant files and reuse valid evidence.
+- **Stay in control.** Make scope, ownership, approvals, gates and unfinished work clear. That is what governance means here.
 
-It brings those answers together so you, another developer, and your AI tools can follow the same way of working. Use it for a small script, a desktop app, a website or a larger service. The amount of planning, testing and review scales with the risk.
+Use RES for a small script, desktop app, website or larger service. Scale the process to risk. Instructions support real tests, CI, permissions and release controls; documents alone do not enforce them.
 
-## What this helps you do
+## Already have a project?
 
-- **Turn the idea into an achievable launch.** Assess the creator's vision, agree the smallest useful outcome, and identify risks and blockers before building.
-- **Keep the code understandable.** Reuse existing functionality, give important logic one home, and avoid unnecessary complexity.
-- **Build in security and reliability.** Protect data, handle failure, and plan how to recover from a bad release.
-- **Make AI work more efficiently.** Save useful project knowledge, read relevant files, and avoid rediscovering the same answers every session.
-- **Test with purpose.** Check affected behavior and required release gates without repeatedly running work that adds no evidence.
-- **Stay in control.** Make ownership, approvals, exceptions and unfinished work visible. That is what “governance” means here.
+RES begins by checking what exists. It does not assume every project starts from zero.
 
-RES provides instructions, templates and review practices. Your project still needs its own working tests, CI checks, permissions and release controls. A document cannot enforce those by itself or guarantee that an AI follows it.
+| Your project | What adoption does |
+|---|---|
+| New and unversioned | Assess the idea and start at `0.0.1` |
+| Existing, not yet launched | Preserve its version, accepted work and plan; fill gaps |
+| Already launched | Preserve release history, production boundaries and current governance; improve the next change |
+| Already governed | Map existing instructions and checks to RES; add missing coverage rather than another governance system |
 
-## What the setup does
+Launch status and version are assessed separately. A version number alone does not prove a launch happened. RES does not reset a mature product to `0.0.1`, invent a new `1.0.0` event, or reopen accepted work without a material reason. Unclear history is recorded as uncertain, not rewritten.
 
-For CodeByRonin projects and other users with permission to reuse the materials, follow these steps. External users should read the licensing note below first.
+For a first launch still ahead, final **`1.0.0` follows completed launch, passed applicable required gates, resolved blockers, post-launch checks and owner acceptance**. Existing releases remain intact.
 
-1. **Choose the version you are adopting.** Keep a local copy of that exact RES revision, usually under `docs/res/`, and record its full commit ID. Everyone then has the same reference even when the upstream standard changes.
-2. **Assess the idea and write the project's instructions.** Use the [project assessment](workflows/project-assessment.md) to agree the creator's vision, launch scope and next step. Start the product at `0.0.1` if no version exists; preserve existing versions. Start with [PROJECT.md](templates/PROJECT.md) for purpose, commands, risk and release rules, and [AGENTS.md](templates/AGENTS.md) for AI instructions. Fill in the blanks. Improve existing documents instead of creating competing copies.
-3. **Give the next session a short starting point.** Use [PROJECT_STATE.md](templates/PROJECT_STATE.md), or your existing handoff, for current work, decisions, evidence and the next step. Keep detailed records elsewhere and link to them.
-4. **Connect instructions to real checks.** Define which tests run during development and which are required before release. Set up the relevant CI and approval controls. Open a fresh AI session and verify that it finds the instructions and uses the documented commands.
-5. **Choose when to check for improvements.** Confirm the default weekly checks, choose daily/monthly, or turn automatic checks off. Record and verify the chosen mechanism; review proposed updates before changing the project's pinned revision.
+## Designed for focused reading
 
-The [adoption guide](ADOPTION.md) walks through the setup and where each file goes. The [copyable setup prompt](templates/adoption-prompt.md) lets an AI help you do it. It is a request for a setup task, not an automatic installer.
+The repository is a reference library, not a prompt to paste in full.
 
-For future projects, turn your completed, sanitized setup into a starter repository you own. Replace its project details, commands, risk assessment and release policy each time. Do not carry over secrets, old task status or past approvals. Cloning RES alone does not configure all your other projects.
+- **Setup once:** use [START_HERE.md](START_HERE.md), choose the correct project path, inspect applicable controls and record gaps.
+- **Daily work:** read the short project entry point, current checkpoint and rules relevant to the task. Skip the setup guide and unrelated modules.
+- **Save useful knowledge:** keep one concise current-state record with links to decisions and evidence; avoid transcripts and duplicate handbooks.
+- **Check updates cheaply:** resolve the upstream commit first. Unchanged means stop; a new candidate gets a relevant diff review.
+- **Verify proportionately:** use focused checks while developing, retain required gates, and reuse evidence only when project policy and unchanged inputs permit it.
 
-## From an idea to a completed launch
+Keep the full pinned standard available locally; loading it all on every task is unnecessary. No rule is waived merely because it was not loaded. Expand reading when the task touches another risk or boundary.
 
-**Understand the vision → assess feasibility and risk → agree the launch scope → build and verify small milestones → stabilize → launch and check the result → publish 1.0.0.**
+These practices reduce avoidable reading and repeated work. Actual token use depends on the tool, project and task; RES has no measured cross-tool token-savings claim.
 
-A new project with no version starts at **`0.0.1`**. It stays in development or an explicitly marked release-candidate state until its initial launch is complete. **Final `1.0.0` means the applicable required launch gates passed, launch blockers are resolved, the actual rollout and post-launch checks are complete, and the owner accepted the result.** A green CI run or a planned launch date is not enough.
+## What setup leaves behind
 
-The [assessment workflow](workflows/project-assessment.md) helps a developer or AI understand the creator's intent and recommend a practical path. The [launch plan](templates/launch-plan.md) records ordered milestones, gates, evidence and remaining work. These can be short sections in existing documents; RES does not require a pile of new paperwork.
+An adapted project entry point, a pinned RES reference, actual commands and authority, and a compact map to the project's existing decisions, current state and checks. Only missing records need new files. A small project may keep most of this in one existing document.
 
-Keep one clear distinction throughout: what works today, what is approved next, and what is only a future idea. Near launch, use **fix → test → owner acceptance → freeze** for accepted areas. Reopen them when evidence or requirements justify it, and keep optional polish on an owned follow-up list.
+Use one shared set of instructions across AI tools. The [Claude](templates/CLAUDE.md) and [Copilot](templates/.github/copilot-instructions.md) adapters point to it. Verify discovery in the actual workspace; tool support varies.
 
-Your product version is separate from the RES version it adopts. RES itself already has a version; this draft update does not reset it. Existing projects keep their release history.
-
-## Use it with Claude, Codex, Copilot or another AI
-
-Keep one shared set of project instructions. Start with the project `AGENTS.md`; add the small [Claude adapter](templates/CLAUDE.md) or [Copilot adapter](templates/.github/copilot-instructions.md) where useful. Point other tools' supported instruction mechanisms at the same documents. Verify discovery in the actual tool and workspace; support varies.
-
-At the start of a session, the AI reads project instructions and current state, then opens the standards and code relevant to the task. At a meaningful handoff, it updates the short state record so the next session can continue. Saved notes guide investigation; current code, Git and deployment evidence establish what is true now.
-
-The [AI session workflow](workflows/ai-session.md) explains the routine:
-
-- Keep a short project summary instead of a growing transcript.
-- Link to authoritative files instead of duplicating rules for every AI tool.
-- Use targeted searches and recent handoffs instead of loading the entire history.
-- Use focused checks during development and a clear final release checklist.
-- Reuse valid evidence only when its inputs still match and project policy permits it.
-- Finish once the authorized task and required checks are complete.
-
-These practices aim to reduce repeated work, token use and CI time. Actual savings depend on the project and tool; measure them before claiming a percentage improvement.
-
-## What a normal change looks like
-
-**Understand the request → inspect the relevant code → make a focused change → verify it → review it → release when authorized → check the result.**
-
-A wording correction may need a diff review and link check. An account-permission change needs authorization tests and review. A database migration needs representative testing and a recovery plan. Your [verification plan](templates/verification-plan.md) records which checks apply and why.
-
-Before a production push, check the exact candidate, current evidence, deployment target, recovery readiness and authority. A push or merge may trigger deployment automatically. Passing tests does not itself authorize that deployment. After release, run required health checks. See the [release workflow](workflows/release.md).
+A normal change is: **understand → inspect → change → verify → review → release when authorized → check the result**. Near launch, protect accepted behavior with **fix → test → owner acceptance → freeze**. A push can trigger deployment; passing CI does not supply release authority.
 
 ## Find what you need
 
-| Document | What it gives you |
+| Document | Purpose |
 |---|---|
-| [Idea assessment](workflows/project-assessment.md) | A practical route from the creator's vision to an agreed launch plan |
-| [Launch plan](templates/launch-plan.md) | Milestones, blockers, evidence and the final 1.0.0 decision |
-| [RES update checks](workflows/res-updates.md) | Weekly by default, daily/monthly alternatives, or Off; reviewed upgrades |
-| [Adoption guide](ADOPTION.md) | Steps for adding RES to a new or existing project |
-| [Principles](PRINCIPLES.md) | The engineering values behind decisions |
-| [Governance](GOVERNANCE.md) | Who decides, how risk changes the process, and how exceptions work |
-| [Standards](standards/README.md) | Specific requirements with stable IDs for review and audits |
-| [Workflows](workflows/README.md) | Practical steps for development, AI sessions, review and release |
-| [Templates](templates/README.md) | Starting documents you adapt to your project |
-| [Profiles](profiles/README.md) | Extra guidance for particular languages and platforms |
-| [Examples](examples/README.md) | Illustrations at different risk levels |
-| [Changelog](CHANGELOG.md) | What to review before upgrading |
+| [Start here](START_HERE.md) | Short agent entry point and project-path selection |
+| [Adoption guide](ADOPTION.md) | Setup details, existing-governance mapping and upgrades |
+| [Assessment](workflows/project-assessment.md) | New ideas or the baseline of an existing project |
+| [AI sessions](workflows/ai-session.md) | Task-specific reading, evidence reuse and handoff |
+| [Update checks](workflows/res-updates.md) | Weekly default, other cadences and Off |
+| [Principles](PRINCIPLES.md) / [Governance](GOVERNANCE.md) | Values, authority, applicability and exceptions |
+| [Standards](standards/README.md) | Canonical requirements with stable IDs |
+| [Workflows](workflows/README.md) / [Templates](templates/README.md) | Procedures and optional starting records |
+| [Profiles](profiles/README.md) / [Examples](examples/README.md) | Technology guidance and illustrations |
+| [Changelog](CHANGELOG.md) | Changes to review before upgrading |
 
-In the standards, **MUST** means required when applicable, **SHOULD** means expected unless you record a good reason, and **MAY** means optional. A rule such as `AI-009` gives a reviewer a precise reference instead of vague feedback.
+**MUST** means required when applicable, **SHOULD** means expected unless a reason for deviation is recorded, and **MAY** means optional. No extra governance applies merely because a template exists.
 
-## Check this standards repository
+## Maintain this repository
 
-Maintaining RES itself? Read the root [AGENTS.md](AGENTS.md). With Python 3.10 or newer, run:
+Read [AGENTS.md](AGENTS.md). With Python 3.10 or newer:
 
 ```sh
 python scripts/validate.py
 python -m unittest discover -s scripts -p 'test_*.py'
 ```
 
-No third-party Python packages are required. [GitHub Actions](https://github.com/CodebyRonin/ronin-engineering-standards/actions/workflows/validate.yml) runs these checks on pull requests and supports manual runs. They check RES structure, rule IDs, version consistency and local Markdown link targets. They do not audit your application's code, certify compliance, or measure AI token savings.
+[CI](https://github.com/CodebyRonin/ronin-engineering-standards/actions/workflows/validate.yml) checks structure, rule IDs, versions and local Markdown paths. It does not assess application compliance, instruction loading or token savings.
 
 ## Status and licensing
 
-RES is a public draft at [CodebyRonin/ronin-engineering-standards](https://github.com/CodebyRonin/ronin-engineering-standards). It is not an accepted normative release. Projects adopt a specific revision deliberately; updates are reviewed, not silently applied.
+RES is a public draft, not an accepted normative release. Adopt an exact revision deliberately; updates are reviewed.
 
-No license has been selected. Public visibility is not a general permission to reuse or redistribute these materials; external reuse needs appropriate permission from CodeByRonin. See [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository). This setup guide does not grant a license.
+No license has been selected. Public visibility does not grant general reuse or redistribution permission. External reuse needs appropriate permission from CodeByRonin; see [GitHub's licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
-Keep credentials, customer data and private project implementation details out of this standards repository.
+Keep credentials, customer data and private implementation details out of RES.

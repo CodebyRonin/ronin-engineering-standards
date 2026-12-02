@@ -1,12 +1,14 @@
 # Project contract
 
-> Complete placeholders before adoption. Use `N/A — reason` when a field genuinely does not apply.
+> Reuse an existing contract or handbook; fill only missing information and link authoritative sections. These fields are an assessment aid, not a requirement to create a new file. Use `N/A — reason` only when the trigger is genuinely absent.
 
 - Project / purpose: [name, users, problem, success criteria]
+- Lifecycle baseline and evidence: [new / initial launch pending / launched / uncertain; independent of version]
+- Existing governance map: [source paths, applicable RES concerns, evidence, gaps/conflicts and owners; reuse existing audit]
 - Creator assessment / agreed vision: [existing brief or assessment path, decisions, feasibility and material unknowns]
 - Product version / authoritative source: [inspect existing identity; 0.0.1 only if absent; separate from RES version]
 - Version policy / artifact mapping: [prelaunch candidates, compatibility increments, immutable releases; independent schema/components]
-- Launch plan / completion gates: [ordered milestones, launch blockers, acceptance and post-launch evidence; final 1.0.0 only after completed launch]
+- Current delivery plan: [pending initial launch: existing launch gates; already launched: existing release process and next milestone; do not recreate launch history]
 - Accountable owner / release authority: [names or roles]
 - RES version and immutable revision: [version + commit SHA; local draft if uncommitted]
 - Local RES directory: [e.g. docs/res/]
@@ -19,7 +21,7 @@
 - Data categories / trust boundaries / applicable obligations: [inventory]
 - Supported runtimes and environments: [local, staging, production or equivalent; versions and parity]
 - Setup and commands: [install, build, lint, type/static analysis, tests, security, run]
-- Authoritative context sources: [entry instructions, handbook/decisions, current-state or handoff path; reuse existing documents]
+- Authoritative context sources and task routing: [short entry point, relevant handbook sections/rule IDs, current handoff, evidence; avoid full-history loading]
 - Session continuity: [who updates the checkpoint, material update triggers, where detailed evidence/history lives]
 - Environment and secret management: [locations and responsible roles; never values]
 - Required gates / review / acceptance: [criteria and responsible approvers]
