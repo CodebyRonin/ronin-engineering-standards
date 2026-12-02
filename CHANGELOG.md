@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.4 — Draft
+
+- Reorganizes README as a plain-language overview with a prominent setup prompt, simple benefit table, clear update choices and a small set of next-reading links.
+- Adds an optional full guide at docs/guide.md for readers who want the concepts, project lifecycle, AI efficiency, update behavior, repository map and maintainer commands explained in more depth.
+- Simplifies and wraps the shared setup prompt for easier reading; preserves its scope and approval boundaries. The agent setup entry point remains START_HERE.md; routine tasks do not need the full guide.
+- Editorial only: all 99 numbered controls are unchanged. No scheduler, permissions, visibility or licensing changes.
+
 ## 0.2.3 — Draft
 
 - Adds a compact START_HERE reading router and shortens README, adoption guidance and project-agent entry points. Routine tasks load relevant controls and current context rather than repeating setup or importing the full standard.
