@@ -38,11 +38,23 @@ Use the platform's current scheduling capabilities. If it needs additional crede
 
 ## Update only RES-owned parts
 
-Use the project's RES.md and setup-additions record to identify the installed core: adopted RES reference files and exact RES-owned integration sections. Update only those items and the RES records needed to describe their state.
+Use the project's RES.md and setup-additions record to identify the installed core: adopted RES reference files and exact RES-owned integration sections. Update only those items and the exact RES metadata fields needed to describe their state, such as source revision and update status. Do not replace whole project records to update those fields.
 
 Keep application code, project-written rules, filled templates, shared instruction files, tests, release gates, credentials and schedule preferences outside the update. A copied template becomes project-owned when filled in. A shared file may contain an owned RES block; that does not make the whole file replaceable.
 
 Do not enable omitted modules or add new modules automatically. Include a rename or deletion only after confirming ownership, local edits and affected references. Treat a local deletion as a change, not permission to recreate a file. If an incoming file would replace an existing project file, stop that item and ask for a specific resolution.
+
+## Protect project records
+
+**RES can update its guidance; the project's records of its work stay with the project.** This protection applies to updates, uninstalling and fresh reinstalls.
+
+Project records include checkpoints such as PROJECT_STATE.md, task and sprint records, handoffs, decision logs, completed audits, test evidence, launch progress, release history, changelogs and feedback notes. They are project-owned once they contain project work, even if an AI created them from a RES template or they sit inside the RES reference folder.
+
+An old installation or checksum list shows where files came from; it does not give permission to replace or delete filled project records. Recheck current content and use before acting. Exclude project-owned records from core merge, overwrite and removal operations; keep uncertain items and report the ownership gap. Blank upstream reference templates may be refreshed, but their filled project copies may not be regenerated from them.
+
+In a shared file, change only the identified RES-owned section or metadata fields. Preserve surrounding project content. Record the update or removal once in the existing change record, adding a dated factual note if needed. Do not reset progress, replace a checkpoint with a blank template, clear unresolved blockers, rewrite earlier findings or relabel old evidence as verified under the new RES version. Substantive changes to those records require a separately authorized project task, not a RES maintenance choice. A backup or permission to overwrite RES core does not extend that scope.
+
+Before applying changes, identify protected records already known to the integration and capture a recoverable baseline. Compare the proposed and actual changes against that boundary. Refresh changed inputs before writing and preserve concurrent project edits; never restore an older backup over new work. Avoid scanning the whole application or creating a duplicate history ledger. If the preservation check fails, stop the affected operation and report the discrepancy instead of claiming completion.
 
 ## Check before loading more
 
@@ -111,10 +123,10 @@ Use one approval for a reviewed batch when possible. Record only customized, cha
 
 ## Apply, verify and record
 
-1. Prepare the update in a separate draft or recoverable patch. Keep active files unchanged while decisions are pending.
+1. Prepare the update in a separate draft or recoverable patch. Keep active files unchanged while decisions are pending. Apply the project-record boundary above before including any file in the patch.
 2. Before writing, recheck affected local content and authorization. If an input changed since review, stop that item and recompute its comparison; do not overwrite new work.
 3. Apply accepted results and their RES records together. Unchanged accepted areas need no repeated approval. New or changed decisions still need the authority described above.
-4. Run checks for the affected instructions, references and dependencies. Reuse valid evidence under project policy. Do not run a full application audit or test suite merely because RES has an update.
+4. Check that project records were retained and only the identified RES metadata or factual change note was edited. Run checks for the affected instructions, references and dependencies. Reuse valid evidence under project policy. Do not run a full application audit or test suite merely because RES has an update.
 5. On failure, leave the previous state active or restore only this update's changes from the recovery record. Preserve newer unrelated edits. If recovery cannot be verified, report the actual partial state and blocker.
 6. Record applied, merged, ignored and blocked areas, actual checks and the next action once. Finish.
 
@@ -134,6 +146,9 @@ A new optional RES revision is not itself a production blocker. Existing project
 | The same ignored update appears next week with no relevant changes | Keep it ignored; no repeat prompt |
 | The owner edits a rule while its update is awaiting approval | Compare again before applying that area |
 | RES deletes a file the project customized | Request a decision; do not silently delete it |
+| An old install list includes a populated checkpoint or completed audit | Preserve it as a project record, regardless of its path or template origin |
+| Incoming RES includes a newer blank PROJECT_STATE.md template | Update the unused reference copy only; keep the project's current checkpoint |
+| RES changes guidance used by an earlier audit | Preserve the audit's original scope and result; a new assessment needs its own evidence |
 | One area is ignored and independent areas are accepted | Keep accurate source revisions and report PARTIAL |
 
 ## Task text for the selected scheduler
@@ -153,6 +168,11 @@ For affected RES-owned areas, compare the last clean source, current local
 content and incoming source. Preserve project customizations. Propose a
 merge by default; offer compare, ignore or explicit scoped overwrite.
 Check dependencies and meaning, not just text conflicts.
+
+Keep project checkpoints, decisions, progress logs and verification history
+outside core merge, overwrite and removal. Template origin or an old install
+manifest does not make a populated project record replaceable. Change only
+identified RES metadata fields in shared files; preserve the rest.
 
 Reuse recorded decisions only when their inputs and authority still match.
 Ask only about new or changed decisions, grouped into one focused review.

@@ -10,6 +10,7 @@ At new setup, offer FULL (recommended) or choosing parts, then ask about update 
 - Scope: [FULL / SELECTED / REFERENCE ONLY; confirmed owner choice and date]
 - Project authority and working rules: [existing file/section]
 - Current task / checkpoint: [existing location]
+- Protected project records: [existing record locations or index; populated records are kept, regardless of origin]
 - Commands, required checks and release authority: [existing location]
 - Collaboration workflow: [optional existing procedure or pinned RES workflow; omit if unused]
 
@@ -38,11 +39,13 @@ For a partial update, record only source exceptions here or link to one existing
 |---|---|---|
 | [rule ID or exact path and section] | [full commit; overrides the shared source for this area] | [merged result hash or path; ignored, customized or blocked] |
 
-Omit this table for a uniform source. Never replace project-owned rules or filled templates during a core update.
+Omit this table for a uniform source. Never replace project-owned rules or filled templates during a core update. Update only the relevant source/status fields in this entry; do not regenerate it from a newer blank template.
 
 ## Setup additions and removal
 
 Record only actual changes. Link the existing diff for detail.
+
+An item added during setup can become project-owned through use. Mark populated records **keep**; an old additions list is not permission to overwrite or remove them. Preserve project history through updates, uninstalling and fresh reinstalls.
 
 | Exact file, section or job | Added / modified / pre-existing | Owned content and original-state reference | Remove / restore / keep |
 |---|---|---|---|

@@ -2,6 +2,8 @@
 
 This template gives the next person or AI a short record of current work, evidence and the next step. Use it only when the project has no equivalent handoff. Keep the summary at the top and link to decisions instead of copying transcripts or creating competing rules.
 
+Once used, this checkpoint belongs to the project. Keep its progress, decisions and evidence through RES updates, uninstalling and fresh reinstalls; do not reset it from a new template. Maintain it through authorized project work.
+
 - Updated at / by: [date, timezone, person or agent]
 - Task and authorized scope: [goal, acceptance criteria, exclusions]
 - Assignment: [task owner, allowed files/area, dependencies; link to existing task list]

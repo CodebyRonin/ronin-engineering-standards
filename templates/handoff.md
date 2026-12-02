@@ -2,6 +2,8 @@
 
 Leave enough information for the next person or AI to continue: what changed, what was checked, what remains, and who acts next. Reuse an existing task record.
 
+A completed handoff is project history. RES updates, uninstalling and fresh reinstalls preserve it; a newer reference template does not replace its contents.
+
 - Task / scope / revision:
 - Task owner / affected area / concurrent work to preserve:
 - Outcome: [implemented / partially implemented / blocked / verified within scope]

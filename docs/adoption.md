@@ -41,6 +41,8 @@ Use existing audit records if they already do this. Mapping a document is not pr
 
 Use one RES.md entry point, or designate one existing equivalent section. The normal AI instruction file points there; do not duplicate selections across adapters. Reuse the existing handbook, AI instructions, roadmap, version policy, commands, release controls and current handoff. Patch missing information in place. Do not rename a working governance system or generate every template.
 
+Treat populated checkpoints, task records, decisions, audits and test history as project-owned, including on a fresh reinstall. Do not replace them with upstream templates or classify them as disposable because RES originally created them. Link their existing locations from RES.md; record only actual integration changes. Follow [project-record protection](../workflows/res-updates.md#protect-project-records).
+
 | Need | Use an existing equivalent first |
 |---|---|
 | RES entry point | Enabled sources, extensions, exact revision and setup/removal record |
@@ -90,6 +92,8 @@ Follow the [update workflow](../workflows/res-updates.md). Compare the clean ado
 Offer a focused comparison and accept-merge, ignore or explicit scoped-overwrite choices where a new update affects project customizations. Reuse saved decisions when the area's inputs and authority are unchanged. Group new decisions into one review rather than asking again about every file.
 
 Apply accepted results with recovery and affected checks. Record per-area source revisions if some updates were ignored; do not advance the shared source or claim a full update inaccurately. Preserve independent project policy and release history. Do not automatically enable new modules.
+
+- **0.5.0 → 0.5.1:** clarify existing preservation requirements for populated project records during updates, uninstalling and fresh reinstalls. Check current ownership rather than treating old install manifests as deletion authority. Reuse records and change only identified RES metadata or a factual maintenance note. This guidance does not itself modify installed projects or prove their records were preserved; all 99 numbered rules remain unchanged.
 
 - **0.4.x → 0.5.0:** optional collaboration guidance makes shared authority, task ownership and fresh-agent handoffs explicit. Reuse existing records and select the workflow only if useful. All 99 numbered rules remain unchanged; existing scope, update preferences, versions and permissions stay intact. Trial results describe only the agents and scenarios actually tested.
 

@@ -2,6 +2,14 @@
 
 This file records what changed in each RES version and what users need to consider when updating. Add new changes at the top and preserve earlier release entries.
 
+## 0.5.1 — draft
+
+- Clarify that checkpoints, task history, decisions, completed audits, test evidence and other populated records are project-owned, regardless of template origin, folder or an old install manifest.
+- Preserve those records through RES updates, uninstalling and fresh reinstalls, including when the optional uninstall assessment is skipped. Core merge/overwrite permission and backups do not authorize replacing project history.
+- Limit maintenance edits in shared records to identified RES metadata and factual change notes. Check the preservation boundary before and after changes; keep concurrent project edits and historical findings intact.
+- Stage and verify a fresh replacement before removing the active RES copy. Reuse filled records instead of regenerating them from new templates.
+- Align the README, setup/removal prompts, ownership and checkpoint templates. This clarifies existing preservation guidance; all 99 numbered rules, MIT licensing and repository visibility remain unchanged. No installed project is modified by this library update.
+
 ## 0.5.0 — draft
 
 - Add optional guidance for switching AI tools and sharing work: one authority, confirmed assignments, ownership boundaries, current evidence and a concise handoff.
