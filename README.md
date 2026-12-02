@@ -2,7 +2,9 @@
 
 **A shared playbook for turning software ideas into well-run projects.**
 
-RES helps you, your developers and your AI tools agree on **what to build, how to check it, and when it is ready to launch**. Use it whether you are learning, building on your own, or working with a team.
+RES helps you, your developers and your AI tools agree on **what to build, how to check it, and when it is ready to launch**, based on a shared [set of standards](standards/README.md). Use it whether you are learning, building on your own, or working with a team.
+
+Adapt the standards to your project's needs at any time. Keep changes clear and concise: **what changes, why, and how to check the result.** See [how to customize RES](docs/customization.md#adapt-the-standards-at-any-time).
 
 [Get started](#get-started) · [How it helps](#how-res-helps) · [Read the full guide](docs/guide.md)
 
@@ -85,7 +87,7 @@ You do not need to read the whole repository to begin.
 
 ## Status and licensing
 
-**Draft 0.3.1 · CodeByRonin**
+**Draft 0.3.2 · CodeByRonin**
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 

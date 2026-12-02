@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2 — draft
+
+- Link the README introduction directly to the standards catalog and explain that projects can adapt standards at any time.
+- Add a concise customization sequence: choose, explain, confirm, update and verify. Reuse existing project authority and records, distinguish local rules, and keep changes readable for people and AI.
+- Clarify existing customization guidance without changing numbered rules, licensing, visibility or setup defaults.
+
 ## 0.3.1 — draft
 
 - Review all 78 repository files for clarity. Simplify instruction text across the foundation, standards, workflows, profiles, templates and guides. Explain technical terms where needed and use short action sequences with explicit conditions.

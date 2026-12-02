@@ -20,6 +20,20 @@ A selected rule keeps its meaning. Omitted rules are outside RES scope, not auto
 
 Keep exact source paths and the revision they came from for selected copies. Leave project additions outside upstream files. Existing full snapshots can stay without enabling everything; trimming them is a deliberate owned-file change.
 
+## Adapt the standards at any time
+
+Your project's needs can change. You can add, remove or adapt standards at any stage, using the project's existing decision authority.
+
+**Choose → explain → confirm → update → verify.**
+
+1. **Choose** the rule or part to change and the project need it should serve.
+2. **Explain** the change briefly: when it applies, what to do, why it helps and how to check the result. Note important effects on other rules or safeguards.
+3. **Confirm** it under the project's existing authority. Reuse approval already given for that exact change; an AI cannot approve its own exception or silently change the agreed scope.
+4. **Update** the existing project-owned rule and RES.md references together. Give new or changed local rules their own IDs, as described below. Keep one current instruction instead of competing copies.
+5. **Verify** affected instructions, links and checks. Record the actual result and any remaining gaps in the existing change record.
+
+Keep the record as short as the change allows. Use plain language and explain necessary technical terms. Preserve independent obligations and report custom rules as project policy; do not describe a changed rule as unchanged RES compliance.
+
 ## Extend without duplicating
 
 Add project profiles, tool entry files or controls when useful. Put them in existing project-owned sources and list their paths in RES.md. Give new or changed controls distinct IDs, such as TEAM-001, and link their RES origin where useful.
