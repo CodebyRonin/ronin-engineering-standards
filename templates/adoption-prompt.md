@@ -17,6 +17,10 @@ Inspect existing instructions, working tree, architecture, test commands and dep
 
 If the RES revision is not selected, propose one and obtain owner acceptance before recording adoption. Keep the chosen snapshot available locally, normally in docs/res/, and record its full commit ID. A link or version label is not proof of files actually read.
 
+Before implementation, assess the creator's vision, users, problem, constraints, feasibility, risks, smallest useful launch, non-goals and observable success. Reuse an existing assessment; confirm only material unresolved decisions. Separate current truth, authorized work and future ideas. Preserve the creator's intent and record recommendations honestly.
+
+Inspect product versions in manifests, tags and release history. Initialize to 0.0.1 only if none is established; do not reset existing versions. Keep product and RES versions separate. Create or reuse an ordered launch plan with required gates, evidence, blockers, owners and optional follow-ups. Reserve final 1.0.0 for a completed launch with applicable required gates passed, blockers resolved, post-launch checks complete and owner acceptance. Use a 0.x or explicitly marked prerelease candidate beforehand. Protect accepted behavior during stabilization and reopen it only for a material reason.
+
 Adapt the project contract and shared AGENTS.md. Add small tool adapters only where useful. Establish one concise current-state/handoff record, reusing an existing file when suitable. Save decisions and evidence links so later sessions can resume without reading the full history. Never copy secrets, private production data or old approvals.
 
 Propose the risk tier, profiles, real commands, required checks and approval boundaries. Fill verified details; ask only for consequential missing decisions. Create a verification plan with focused development checks and required release gates. Define when earlier evidence can be reused and what invalidates it. Check what a push or merge triggers before performing one.
@@ -25,5 +29,5 @@ Implement setup changes within the authorized scope. Prepare additional required
 
 Verify setup using available instruction-loading diagnostics and a read-only orientation. Report the tool/surface actually checked. Use real project checks; RES's validator does not test this application.
 
-Finish with: changes, adopted revision or pending acceptance, risk tier, commands/gates, current-state location, actual verification, open gaps and next step. Stop when the authorized setup is complete.
+Finish with: changes, adopted revision or pending acceptance, creator decisions and launch scope, product version, risk tier, commands/gates, current-state location, actual verification, open gaps and next step. Stop when the authorized setup is complete.
 ```

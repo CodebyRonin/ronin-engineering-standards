@@ -4,6 +4,7 @@ Only numbered rules in these modules are normative. Read [governance](../GOVERNA
 
 | Module | Prefix | Rules |
 |---|---|---:|
+| [Project assessment, versioning and launch](project-lifecycle.md) | `LIFE` | 5 |
 | [Architecture and design](architecture.md) | `ARCH` | 7 |
 | [Code quality](code-quality.md) | `CODE` | 7 |
 | [Security engineering](security.md) | `SEC` | 9 |
@@ -19,4 +20,4 @@ Only numbered rules in these modules are normative. Read [governance](../GOVERNA
 | [Documentation and maintainability](documentation.md) | `DOC` | 4 |
 | [AI-assisted development and accountability](ai-assisted-development.md) | `AI` | 11 |
 
-**Total: 94 controls.**
+**Total: 99 controls.**

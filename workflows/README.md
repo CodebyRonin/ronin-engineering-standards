@@ -4,6 +4,7 @@ These are practical procedures for applying the [standards](../standards/README.
 
 | Workflow | When to use |
 |---|---|
+| [Project assessment](project-assessment.md) | Aligning an idea with the creator and a feasible launch |
 | [New project](new-project.md) | Starting or adopting a project |
 | [AI session](ai-session.md) | Starting, resuming or handing off efficient AI-assisted work |
 | [Feature development](feature-development.md) | Changing behavior or adding functionality |

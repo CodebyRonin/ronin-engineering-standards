@@ -12,6 +12,14 @@ Keep that snapshot under `docs/res/`, or pin a Git submodule to the chosen commi
 
 A link alone is insufficient if an AI cannot open it. Make the required files available in its workspace or supply the relevant reviewed text. Do not claim it read unavailable material.
 
+## Assess the idea and establish its version
+
+Use the [assessment workflow](workflows/project-assessment.md) before implementing a new project. Confirm the creator's intended outcome, users, smallest useful launch, non-goals, feasibility, risks and material unknowns. Capture the agreed next step and authorization already given; do not require repeat approval for settled decisions.
+
+Inspect existing manifests, tags and release records. When the product has no established version, initialize it to `0.0.1`; otherwise preserve its identity. Record the authoritative product-version source separately from the adopted RES revision. Keep independent schema/component versions distinct.
+
+Create or reuse one [launch plan](templates/launch-plan.md) with ordered milestones, acceptance evidence, required gates and blockers. Final `1.0.0` follows completed launch, passed applicable required gates, resolved blockers, post-launch checks and owner acceptance. A prototype, staging pass or successful CI run alone does not meet that milestone. Already launched projects retain history and record current gaps without pretending RES verified an earlier launch.
+
 ## 2. Adapt a small set of project documents
 
 Suggested destinations in the application repository:
@@ -67,7 +75,7 @@ Inspect existing code, instructions, tests and release boundaries first. Record 
 
 ## Reuse the setup for the next project
 
-After proving the setup, keep a sanitized starter repository or bootstrap checklist. Each new project still needs its own owner, scope, commands, risk assessment, branch/deployment map, evidence and approvals. Reset current task status and verify the new environment. Do not propagate old approvals or private data.
+After proving the setup, keep a sanitized starter repository or bootstrap checklist. Each new project still needs its own creator assessment, owner, scope, product-version baseline, launch plan, commands, risk assessment, branch/deployment map, evidence and approvals. Reset current task status and verify the new environment. Do not propagate old approvals or private data.
 
 The [adoption prompt](templates/adoption-prompt.md) is a repeatable starting request. It does not run by itself or configure projects outside the requested scope.
 
@@ -75,11 +83,12 @@ The [adoption prompt](templates/adoption-prompt.md) is a repeatable starting req
 
 Compare the pinned revision with the update and review the changelog and changed rule IDs. Obtain required owner acceptance, update the project contract and snapshot together, and rerun affected adoption checks. Do not auto-accept mandatory requirements.
 
-For **0.1.0 → 0.2.0**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008` and `REL-009`. Map current-state records, evidence-reuse policy and deployment triggers; use new templates only where existing documents do not cover them. Existing IDs retain their meanings. Added mandatory controls may require work in adopted projects; this draft minor revision does not assert backward-compatible compliance.
+For **0.1.0 → 0.2.0**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008`, `REL-009` and `LIFE-001` through `LIFE-005`. Map creator assessment, product-version identity, launch completion gates, bounded roadmap, stabilization policy, current-state records, evidence-reuse policy and deployment triggers; use new templates only where existing documents do not cover them. Existing IDs retain their meanings. Added mandatory controls may require work in adopted projects; this draft minor revision does not assert backward-compatible compliance.
 
 ## Adoption is ready when
 
 - The owner has accepted a specific revision and the local snapshot matches it.
+- The creator assessment, product-version baseline and launch plan are agreed, or material gaps have explicit owners and a blocked next step.
 - Project instructions name actual sources, commands, gates, authority and risk.
 - A fresh AI session can find and explain applicable instructions; humans use the same sources.
 - Applicable automated checks and approval boundaries are configured and verified, or gaps are explicitly tracked.

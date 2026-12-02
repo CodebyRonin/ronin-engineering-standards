@@ -27,3 +27,7 @@ This project adopts Ronin Engineering Standard (RES) at [version and immutable c
 ## Project-specific notes
 
 [Add concrete directory conventions, protected paths, commands and constraints without duplicating or weakening RES.]
+
+## Project lifecycle
+
+Before new-project implementation, use the project assessment and launch plan to align the creator's vision, scope, risk and acceptance. Inspect existing versions; initialize to `0.0.1` only if none exists. Preserve established versions and keep product and RES identities separate. Reserve final `1.0.0` for completed initial launch with passed applicable required gates, resolved blockers, post-launch checks and owner acceptance. During stabilization, protect accepted behavior and keep optional work in the follow-up list. Follow `LIFE-001` through `LIFE-005` in the adopted standard.

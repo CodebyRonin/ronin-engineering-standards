@@ -12,7 +12,7 @@ It brings those answers together so you, another developer, and your AI tools ca
 
 ## What this helps you do
 
-- **Start with a clear goal.** Write down the problem, success criteria and boundaries before building.
+- **Turn the idea into an achievable launch.** Assess the creator's vision, agree the smallest useful outcome, and identify risks and blockers before building.
 - **Keep the code understandable.** Reuse existing functionality, give important logic one home, and avoid unnecessary complexity.
 - **Build in security and reliability.** Protect data, handle failure, and plan how to recover from a bad release.
 - **Make AI work more efficiently.** Save useful project knowledge, read relevant files, and avoid rediscovering the same answers every session.
@@ -26,13 +26,25 @@ RES provides instructions, templates and review practices. Your project still ne
 For CodeByRonin projects and other users with permission to reuse the materials, follow these steps. External users should read the licensing note below first.
 
 1. **Choose the version you are adopting.** Keep a local copy of that exact RES revision, usually under `docs/res/`, and record its full commit ID. Everyone then has the same reference even when the upstream standard changes.
-2. **Write the project's instructions.** Start with [PROJECT.md](templates/PROJECT.md) for purpose, commands, risk and release rules, and [AGENTS.md](templates/AGENTS.md) for AI instructions. Fill in the blanks. Improve existing documents instead of creating competing copies.
+2. **Assess the idea and write the project's instructions.** Use the [project assessment](workflows/project-assessment.md) to agree the creator's vision, launch scope and next step. Start the product at `0.0.1` if no version exists; preserve existing versions. Start with [PROJECT.md](templates/PROJECT.md) for purpose, commands, risk and release rules, and [AGENTS.md](templates/AGENTS.md) for AI instructions. Fill in the blanks. Improve existing documents instead of creating competing copies.
 3. **Give the next session a short starting point.** Use [PROJECT_STATE.md](templates/PROJECT_STATE.md), or your existing handoff, for current work, decisions, evidence and the next step. Keep detailed records elsewhere and link to them.
 4. **Connect instructions to real checks.** Define which tests run during development and which are required before release. Set up the relevant CI and approval controls. Open a fresh AI session and verify that it finds the instructions and uses the documented commands.
 
 The [adoption guide](ADOPTION.md) walks through the setup and where each file goes. The [copyable setup prompt](templates/adoption-prompt.md) lets an AI help you do it. It is a request for a setup task, not an automatic installer.
 
 For future projects, turn your completed, sanitized setup into a starter repository you own. Replace its project details, commands, risk assessment and release policy each time. Do not carry over secrets, old task status or past approvals. Cloning RES alone does not configure all your other projects.
+
+## From an idea to a completed launch
+
+**Understand the vision → assess feasibility and risk → agree the launch scope → build and verify small milestones → stabilize → launch and check the result → publish 1.0.0.**
+
+A new project with no version starts at **`0.0.1`**. It stays in development or an explicitly marked release-candidate state until its initial launch is complete. **Final `1.0.0` means the applicable required launch gates passed, launch blockers are resolved, the actual rollout and post-launch checks are complete, and the owner accepted the result.** A green CI run or a planned launch date is not enough.
+
+The [assessment workflow](workflows/project-assessment.md) helps a developer or AI understand the creator's intent and recommend a practical path. The [launch plan](templates/launch-plan.md) records ordered milestones, gates, evidence and remaining work. These can be short sections in existing documents; RES does not require a pile of new paperwork.
+
+Keep one clear distinction throughout: what works today, what is approved next, and what is only a future idea. Near launch, use **fix → test → owner acceptance → freeze** for accepted areas. Reopen them when evidence or requirements justify it, and keep optional polish on an owned follow-up list.
+
+Your product version is separate from the RES version it adopts. RES itself already has a version; this draft update does not reset it. Existing projects keep their release history.
 
 ## Use it with Claude, Codex, Copilot or another AI
 
@@ -63,6 +75,8 @@ Before a production push, check the exact candidate, current evidence, deploymen
 
 | Document | What it gives you |
 |---|---|
+| [Idea assessment](workflows/project-assessment.md) | A practical route from the creator's vision to an agreed launch plan |
+| [Launch plan](templates/launch-plan.md) | Milestones, blockers, evidence and the final 1.0.0 decision |
 | [Adoption guide](ADOPTION.md) | Steps for adding RES to a new or existing project |
 | [Principles](PRINCIPLES.md) | The engineering values behind decisions |
 | [Governance](GOVERNANCE.md) | Who decides, how risk changes the process, and how exceptions work |

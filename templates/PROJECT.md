@@ -3,6 +3,10 @@
 > Complete placeholders before adoption. Use `N/A — reason` when a field genuinely does not apply.
 
 - Project / purpose: [name, users, problem, success criteria]
+- Creator assessment / agreed vision: [existing brief or assessment path, decisions, feasibility and material unknowns]
+- Product version / authoritative source: [inspect existing identity; 0.0.1 only if absent; separate from RES version]
+- Version policy / artifact mapping: [prelaunch candidates, compatibility increments, immutable releases; independent schema/components]
+- Launch plan / completion gates: [ordered milestones, launch blockers, acceptance and post-launch evidence; final 1.0.0 only after completed launch]
 - Accountable owner / release authority: [names or roles]
 - RES version and immutable revision: [version + commit SHA; local draft if uncommitted]
 - Local RES directory: [e.g. docs/res/]

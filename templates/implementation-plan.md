@@ -2,6 +2,8 @@
 
 - Task / owner / revision / risk tier:
 - Problem / observed current behavior:
+- Governing creator outcome / authorized milestone / decision link:
+- Accepted behavior to preserve / material reason for reopening it, if any:
 - Requirements / acceptance criteria:
 - In scope / out of scope:
 - Existing implementation and reusable components:
