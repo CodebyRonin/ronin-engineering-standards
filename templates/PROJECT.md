@@ -10,6 +10,8 @@
 - Accountable owner / release authority: [names or roles]
 - RES version and immutable revision: [version + commit SHA; local draft if uncommitted]
 - Local RES directory: [e.g. docs/res/]
+- RES update checks: [daily / weekly / monthly / manual; time/timezone, source/ref, mechanism and policy/record path; see res-update-policy template]
+- Update-check verification and owner: [job reference or session/manual mode, actual tested status, result destination, specific-revision approval authority]
 - Risk tier and rationale: [T1/T2/T3]
 - Adopted profiles / project-specific controls: [paths and requirements]
 - Scope / non-goals: [boundaries]
