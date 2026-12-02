@@ -1,6 +1,6 @@
 # Canonical standards
 
-Only numbered rules in these modules are normative. Read [governance](../GOVERNANCE.md) for requirement levels, applicability, exceptions and audit states. Each rule includes a suggested evidence source; use an equivalent when appropriate. Stable IDs are not reused.
+Only numbered rules in these modules are normative. Read [governance](../foundation/governance.md) for requirement levels, applicability, exceptions and audit states. Each rule includes a suggested evidence source; use an equivalent when appropriate. Stable IDs are not reused. This table is also the selection catalog; reading it does not load or enable every module. The project's RES.md declares selected or full scope.
 
 | Module | Prefix | Rules |
 |---|---|---:|

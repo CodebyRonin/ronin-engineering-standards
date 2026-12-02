@@ -6,7 +6,7 @@ Use these fields in PROJECT.md or an existing policy record; create a separate f
 
 - Source repository: https://github.com/CodebyRonin/ronin-engineering-standards
 - Upstream ref/channel to check: [e.g. main; currently draft, not an accepted release]
-- Adopted RES version / full commit / local snapshot:
+- RES entry point: [revision and selections stay there; do not duplicate]
 - First setup question: [Weekly (default, recommended) / Off / daily or monthly; preserve an existing preference]
 - Confirmed cadence: [weekly / daily / monthly / off; no answer means NOT CONFIGURED, not automatic weekly activation]
 - Local time / timezone:

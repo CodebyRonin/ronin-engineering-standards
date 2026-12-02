@@ -1,6 +1,6 @@
 # Launch plan and readiness record
 
-Use only when an initial launch is still ahead and no equivalent record exists. Already launched projects retain their release history and current release process; adoption does not require this new checklist.
+Use when selected under the project's scope, an initial launch is still ahead and no equivalent record exists. Already launched projects retain their release history and current release process; adoption does not require this new checklist.
 
 Use one authoritative plan; link existing roadmap, acceptance and release records instead of copying them. Scale detail to risk. This template implements [project lifecycle controls](../standards/project-lifecycle.md) alongside [release controls](../standards/ci-cd-and-deployment.md).
 

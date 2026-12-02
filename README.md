@@ -15,23 +15,22 @@ Help this project use RES:
 https://github.com/CodebyRonin/ronin-engineering-standards
 
 First ask whether I want weekly update checks (recommended), Off, or
-daily/monthly. Keep any choice I already made. Wait for confirmation before
-scheduling.
+daily/monthly. Keep any choice I already made; wait before scheduling.
 
-Read START_HERE.md from one verified RES revision and follow the setup path
-that fits this project. Look at its current rules, version and launch
-status. Keep what already works and add only what is missing. Read relevant
-files instead of loading the whole repository.
+Start at RES.md from one verified source revision. Help me choose the
+parts that fit this project. Keep one small project RES.md for confirmed
+selections, source paths, extensions and exact setup additions. Read only
+enabled parts relevant to the task; preserve existing rules and versions.
 
-Make only the local setup changes I have authorized. Check the result and
-tell me what changed, which RES revision is used, and what still needs my
-approval.
+Use selected local copies if installing RES, or referenced sources if
+using it without installation. Make only authorized setup changes.
+Verify what works and report the source revision, changes and gaps.
 
 Do not deploy, publish, change permissions or licensing, or overwrite
 unrelated work.
 ```
 
-Your AI needs access to this repository and permission to edit your project. If it cannot open GitHub, you can provide a verified local copy. Prefer to set things up yourself? Follow the [setup guide](ADOPTION.md).
+Your AI needs access to this repository and permission to edit your project. If it cannot open GitHub, you can provide a verified local copy. Prefer to set things up yourself? Follow the [setup guide](docs/adoption.md).
 
 ## How RES helps
 
@@ -55,6 +54,14 @@ For a new idea, RES helps define a practical path to launch. For an existing pro
 
 You do not need to start over or fill out every template. Small projects can keep their instructions in a few short sections.
 
+## Choose the parts that fit
+
+One small **RES.md** file lists your chosen parts and points to existing project rules. The setup directs your AI to start there and read only enabled parts relevant to its task. Add your own practices as the project grows.
+
+Use RES [inside a project or as a separate reference](docs/customization.md). It is also [removable](docs/removing-res.md): the uninstall prompt offers a risk assessment, skipping that assessment, or cancellation. Setup records its additions so removal can preserve project work.
+
+Choosing a few modules does not claim you follow the full standard. [See the organized library and how RES maintains itself](docs/maintaining.md).
+
 ## Stay current, on your terms
 
 The first setup question offers **Weekly checks by default**, **Off**, or daily/monthly.
@@ -64,16 +71,16 @@ Your choice is confirmed before a schedule is created. Off means no automatic ch
 ## Go deeper when you need to
 
 - **[Read the full guide](docs/guide.md)** — how the pieces fit together, versions, launch rules and efficient AI use.
-- **[Set up a project](ADOPTION.md)** — practical instructions for developers and project owners.
-- **[Explore the principles](PRINCIPLES.md)** — the reasoning behind RES.
+- **[Set up a project](docs/adoption.md)** — practical instructions for developers and project owners.
+- **[Explore the principles](foundation/principles.md)** — the reasoning behind RES.
 - **[Browse the standards](standards/README.md)** — the detailed requirements.
-- **[AI entry point](START_HERE.md)** — a short route to the right setup instructions.
+- **[RES entry point](RES.md)** — a short route to the right setup instructions.
 
 You do not need to read the whole repository to begin.
 
 ## Status and licensing
 
-**Draft 0.2.4 · CodeByRonin**
+**Draft 0.3.0 · CodeByRonin**
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 

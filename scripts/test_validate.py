@@ -46,7 +46,7 @@ class ValidationTests(unittest.TestCase):
         self.assert_error('malformed or missing rule heading')
 
     def test_broken_link(self):
-        self.change('README.md', '(PRINCIPLES.md)', '(missing.md)')
+        self.change('README.md', '(foundation/principles.md)', '(missing.md)')
         self.assert_error('invalid local link missing.md')
 
     def test_invalid_version(self):
@@ -65,8 +65,8 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(errors, [])
 
     def test_missing_required_file(self):
-        (self.root / 'GOVERNANCE.md').unlink()
-        self.assert_error('Missing required file: GOVERNANCE.md')
+        (self.root / 'foundation/governance.md').unlink()
+        self.assert_error('Missing required file: foundation/governance.md')
 
     def test_unindexed_module(self):
         (self.root / 'standards/extra.md').write_text('# Extra\n', encoding='utf-8')

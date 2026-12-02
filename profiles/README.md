@@ -1,6 +1,6 @@
 # Optional profiles
 
-These profiles are advisory starting points, not independent mandatory standards. Adopt only what the project needs and translate chosen guidance into concrete project controls. Confirm current framework/runtime requirements using authoritative documentation.
+These profiles are advisory starting points, not independent mandatory standards. Adopt only what the project needs and translate chosen guidance into concrete project controls. Register local extensions in the RES entry point, use distinct project IDs and preserve adopted requirements. See [customization](../docs/customization.md). Confirm current framework/runtime requirements using authoritative documentation.
 
 - [WordPress](wordpress.md)
 - [PHP](php.md)

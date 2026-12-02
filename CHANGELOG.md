@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — Draft
+
+- Establishes RES.md as the library router and a compact project RES.md as the single selected-module, source-path and extension record. Disabled parts are not automatically loaded; setup keeps selected local sources or uses reference-only guidance without installation.
+- Makes adoption scope explicit: selected modules/rules, full standard or reference-only. Updates governance/applicability policy and adds adaptability with a clear exit to the principles; all 99 control IDs and rule bodies are preserved.
+- Organizes root entry/metadata files and purpose-specific foundation, standards, workflows, profiles, templates, examples, docs, scripts and .github folders. Moves principles/governance to foundation and adoption to docs; RES.md replaces START_HERE.md.
+- Adds customization, removal and maintenance guides plus the project entry template. Removal first offers a focused risk assessment, skipping the assessment, or cancellation; cancellation before removal makes no changes. Exact additions/ownership records support reversible removal while preserving shared project content.
+- Migration from 0.2.x: retain existing commitments until deliberately changed; record scope once, update moved source paths, and map installed additions before trimming/removing them. Do not reinterpret full adoption or enable new modules silently.
+- No license, visibility, scheduler or permissions changes. Routing remains an instruction/file-layout convention, not a runtime access-control guarantee. Actual AI loading and uninstallation must be verified in their environment.
+
+
 ## 0.2.4 — Draft
 
 - Reorganizes README as a plain-language overview with a prominent setup prompt, simple benefit table, clear update choices and a small set of next-reading links.
