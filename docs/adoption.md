@@ -1,0 +1,86 @@
+# Put RES to work in your project
+
+Begin with [RES.md](../RES.md) or the [setup prompt](../templates/adoption-prompt.md). Use this guide for setup details; routine tasks use the project's own entry point. These materials require appropriate reuse permission; see [licensing](../README.md#status-and-licensing).
+
+## 1. Identify what already exists
+
+Make the update preference the first setup question: **Weekly (default, recommended), Off, or daily/monthly**. Preserve an existing answer; no answer does not activate a schedule.
+
+Then inspect the existing instructions, current summary, version source and relevant release evidence. Use [assessment](../workflows/project-assessment.md) to establish independently:
+
+- Lifecycle: new, existing pre-launch, launched, or uncertain.
+- Version: established identity and policy, or absent.
+- Governance: existing authorities, controls and evidence, or missing coverage.
+
+Do not infer launch status from the version. Preserve existing versions and published history. If LIFE is adopted, initialize `0.0.1` only when no version is established, within authorized setup. Otherwise retain the project's chosen version policy. A launched but previously unversioned system may need a first recorded version under its chosen policy; that does not reset its launch status or invent historical release evidence.
+
+## 2. Choose parts and one entry point
+
+Read [principles](../foundation/principles.md), scope choices in [governance](../foundation/governance.md) and the [module catalog](../standards/README.md). Recommend a small relevant set. The owner chooses selected modules/rules, full scope or reference-only use. Record the selection and accepted version/full commit once in the project's [RES.md](../templates/RES.md), or one equivalent existing section. Until confirmed, label it proposed.
+
+For an installation, keep verified copies of selected modules and needed references under `docs/res/` or an existing pinned-reference mechanism. Preserve their paths and provenance; do not vendor the whole library by default. Existing full snapshots can remain without enabling every module. Keep local extensions outside upstream files. RES's maintenance AGENTS.md governs the source library, not application code.
+
+For reference-only use, read chosen sources at the recorded revision without copying files or changing the project. Keep the selection in the current task, or one entry file in a separate guidance workspace if ongoing continuity is wanted. No installation or scheduler is required.
+
+Assess applicable controls within the selected scope. Record excluded parts as OUT OF SCOPE, not PASS or N/A, and preserve independent project obligations. Record what was assessed and what remains NOT VERIFIED. A focused setup review is not a full compliance audit. Risk determines depth: sensitive data or privileged actions can make a small codebase T3.
+
+For an already governed project, record a small map in the existing contract or handbook:
+
+| RES concern / applicable IDs | Existing authoritative source and evidence | Gap, conflict or next action |
+|---|---|---|
+| [e.g. release authority and gates] | [existing policy, CI and evidence links] | [reuse / specific gap / owner decision] |
+
+Use existing audit records if they already do this. Mapping a document is not proof its control works. Keep stronger obligations, valid exceptions and real permissions. Do not claim adoption while material authority conflicts remain unresolved; seek the owner's specific resolution. Existing applicable MUST failures remain open until resolved or validly excepted.
+
+## 3. Add only missing setup
+
+Use one RES.md entry point, or designate one existing equivalent section. The normal AI instruction file points there; do not duplicate selections across adapters. Reuse the existing handbook, AI instructions, roadmap, version policy, commands, release controls and current handoff. Patch missing information in place. Do not rename a working governance system or generate every template.
+
+| Need | Use an existing equivalent first |
+|---|---|
+| RES entry point | Enabled sources, extensions, exact revision and setup/removal record |
+| Project contract | Purpose, architecture, risk, commands, owners, environments, RES entry-point reference and authority |
+| Agent entry point | Short pointers to the contract, current state and relevant rules |
+| Continuity | Current objective, evidence links, blockers and next step |
+| Verification | Actual checks, required gates and evidence-reuse policy |
+| Initial launch | Existing remaining launch plan, only if launch is pending |
+| Update checks | Confirmed cadence, mechanism and check record |
+
+The [project](../templates/PROJECT.md) and [agent](../templates/AGENTS.md) templates are starting options. Small projects can combine records. For launched systems, link the current release process and next milestone instead of creating a new first-launch plan.
+
+Configure real lint/test/security/CI checks within authority where coverage is missing. Reuse existing gates and triggers. A governance-only setup does not itself warrant a product-version bump or production query. RES's validator does not test the application.
+
+## 4. Verify discovery and the bounded setup
+
+Connect AI tools to the same RES entry point and existing project authority; add the [Claude](../templates/CLAUDE.md) or [Copilot](../templates/.github/copilot-instructions.md) adapter only if needed. Do not auto-import the entire standard or historical handoff.
+
+In a fresh read-only session, ask the tool to identify actual instruction sources, enabled selection, RES pin, lifecycle/version, relevant checks and authority boundaries. Compare its answer with the files and use available loading diagnostics; a confident answer alone is insufficient. For a sample task, inspect available loading evidence and check that disabled modules were not fetched or automatically imported. See current vendor guidance for [Claude](https://code.claude.com/docs/en/memory), [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) and [Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions).
+
+Check the changed setup and required project gates. Record actual results, unavailable checks and acceptance still needed. Do not rerun historical launch acceptance or the full application suite solely because RES was added; honor the project's verification policy.
+
+## 5. Configure the selected update mechanism
+
+Follow [update checks](../workflows/res-updates.md). For enabled checks, confirm time, timezone and result destination, then configure and verify a supported scheduler within scope. If unavailable, offer session-start checks or Off. Copying a prompt does not register a job.
+
+Off disables all automatic checks; verify any matching existing job is disabled without changing unrelated jobs. One-off checks remain available. Keep the selected preference in the RES entry point; a separate [policy record](../templates/res-update-policy.md) is optional for schedule detail. Do not duplicate the source revision or module list.
+
+## Extensions and a clean exit
+
+Use [customization](customization.md) for project profiles and distinct local rule IDs. Record exact setup-added files, merged sections and matching external jobs in the RES entry point, with ownership and recovery references. [Removal](removing-res.md) uses that record and first offers assessment, skipping assessment or cancellation. Keep existing project assets intact.
+
+## Finish and maintain
+
+Finish with source revision/acceptance, reused sources, changed files, actual checks, remaining gaps/owners and one next step. Keep one compact checkpoint; no separate report is needed if the PR or task record suffices.
+
+For later tasks, follow [AI sessions](../workflows/ai-session.md). Reopen assessment only when scope, risk, authority or evidence changes materially, not on every session. A future project can reuse a sanitized starter, but needs its own baseline, version, permissions and evidence.
+
+## Upgrade deliberately
+
+Compare exact commits and changes relevant to enabled parts and their dependencies; do not automatically enable newly added upstream modules. After approval of the specific revision, update snapshot and affected instructions together and run applicable checks. Preserve existing project policy and release history.
+
+- **0.2.x → 0.3.0:** governance now explicitly distinguishes selected, full and reference-only scope. Existing commitments stay unchanged until deliberately revised. Record them once; map existing additions before trimming/removal. Foundation and adoption files moved into purpose-specific folders, and RES.md replaces START_HERE.md; update source paths with the approved revision. All 99 rule bodies/IDs remain intact, but applicability policy changed.
+- **0.2.2 → 0.2.3:** use the shorter entry point and project-state routing; all numbered controls are unchanged. Existing adopters can keep their current documents and adopt the guidance in place.
+- **0.2.0 → 0.2.2:** optional update-check setup; preserve prior preferences, including Off/manual-only.
+- **0.1.0 → 0.2.x:** review added `AI-009`–`AI-011`, `TEST-008`, `REL-009` and `LIFE-001`–`LIFE-005`. Added mandatory controls may require adoption work; no automatic compliance claim.
+
+Setup is ready when the revision is accepted, sources and checks are discoverable, project state is correctly represented, material gaps have explicit disposition, and the next person can resume. This is setup evidence, not certification of application compliance.

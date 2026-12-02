@@ -1,18 +1,18 @@
 # Efficient AI sessions
 
-Apply `AI-001`, `AI-006`–`AI-011`, `DOC-004`, `TEST-008` and `REL-009`. Efficiency changes how context and evidence are retrieved; it does not waive requirements.
+This workflow explains `AI-001`, `AI-006`–`AI-011`, `DOC-004`, `TEST-008` and `REL-009` within the project's selected scope; reading it does not enable disabled modules. Efficiency changes how context and evidence are retrieved; it does not waive requirements.
 
 ## Routine startup
 
-1. Read the project's short instruction entry point and current checkpoint. Identify scope, branch, existing work, source revision and approval boundaries.
-2. Read the relevant contract sections, pinned controls and affected code. Skip README, adoption guides, unused profiles and old handoffs unless this task changes setup or needs their evidence.
+1. Read normal project authority, its single RES entry point and current checkpoint. REMOVING/REMOVED stops RES-specific loading and automatic checks. Identify scope, branch, existing work, source revision and approval boundaries.
+2. Read relevant project sections, enabled pinned controls and affected code. Do not fetch disabled modules. Report missing coverage/dependencies and propose a scope change rather than enabling it automatically. Skip README, adoption guides, unused profiles and old handoffs unless this task changes setup or needs their evidence.
 3. Reuse unchanged text already in active context. After context loss or a new session, reread the relevant sources; a saved summary is an index, not a replacement for mandatory controls. Do not fetch upstream merely to reread an unchanged local snapshot.
 4. Verify volatile facts needed for the action. Refresh candidate, target, checks and authority before consequential work; do not query every environment for a local edit.
 5. Follow update policy. Off means no automatic checks; an enabled session-start check runs only when due, and does not duplicate a background job.
 
 ## Choose relevant context
 
-This routing aid is not an applicability whitelist. Start with project instructions and applicable AI/documentation/review controls; add domains affected by the task. Expand when investigation reveals another boundary.
+This routing aid is not an applicability whitelist. Start with project instructions and enabled applicable controls. Consider affected domains without automatically loading or adopting disabled modules. Expand when investigation reveals another boundary.
 
 | Task | Likely additional sources |
 |---|---|
@@ -23,7 +23,7 @@ This routing aid is not an applicability whitelist. Start with project instructi
 | Deploy, migration or infrastructure | Release, data, operations, security, recovery and live authority |
 | RES adoption or upgrade | Start-here/adoption guidance, changed rules and existing governance map |
 
-Store project-specific paths and rule references in the existing contract so later tasks do not rediscover them. Keep task-relevant rule text in context; links alone do not prove it was read.
+Store selected paths and rule references only in the project's RES entry point so later tasks do not rediscover them. Keep task-relevant rule text in context; links alone do not prove it was read.
 
 ## Keep overhead bounded
 

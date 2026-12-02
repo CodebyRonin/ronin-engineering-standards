@@ -16,9 +16,10 @@ The goal is working, trustworthy software that solves an actual problem. Process
 10. **Automate wisely.** Automate repeatable safe work; retain meaningful human oversight for consequential decisions. Uncertain results must not become silent approvals.
 11. **Accountability and traceability.** Make decisions, ownership, exceptions, changes, evidence and unresolved risks discoverable.
 12. **Progress over perfection.** Ship coherent, verified increments. Defer nonessential refinements explicitly; never disguise incomplete or unsafe work as complete.
+13. **Adaptability and a clear exit.** Let projects choose useful parts, extend them deliberately and remove integration cleanly. Keep one small entry point and explicit boundaries. Structure should support creativity without unnecessary machinery.
 
 ## Decision hierarchy
 
-Respect applicable law, organizational obligations, tool/platform safety constraints and actual permissions. Within those boundaries, resolve conflicts in this order: the adopted RES version's mandatory controls; valid owner-approved exceptions to those controls; stricter project obligations and requirements; applicable recommended practices; implementation preferences. An exception modifies only the explicitly identified control and scope. If mandatory requirements conflict, do not improvise authority; seek resolution. A project owner cannot authorize illegal conduct or bypass access restrictions.
+Respect applicable law, organizational obligations, tool/platform safety constraints and actual permissions. Within those boundaries, resolve conflicts in this order: mandatory controls within the explicitly adopted RES scope; valid owner-approved exceptions to those controls; stricter project obligations and requirements; applicable recommended practices; implementation preferences. An exception modifies only the explicitly identified control and scope. If mandatory requirements conflict, do not improvise authority; seek resolution. A project owner cannot authorize illegal conduct or bypass access restrictions.
 
-All normative, auditable requirements are maintained in [standards/](standards/README.md). The constitution guides interpretation but does not introduce an alternate set of rule IDs.
+All normative, auditable requirements are maintained in [standards/](../standards/README.md). The constitution guides interpretation but does not introduce an alternate set of rule IDs.

@@ -1,6 +1,6 @@
 # Assess the project's current state
 
-Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) proportionately. An existing product needs a baseline and gap review; it does not need its idea or first launch recreated.
+Use this workflow when LIFE is adopted or the project requests this assessment guidance. Apply [LIFE-001 through LIFE-005](../standards/project-lifecycle.md) within that scope; linked procedures do not automatically enable other modules. An existing product needs a baseline and gap review; it does not need its idea or first launch recreated.
 
 ## Establish three independent facts
 

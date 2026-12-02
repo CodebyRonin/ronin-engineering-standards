@@ -4,7 +4,7 @@
 
 **Ronin Engineering Standard (RES) is a shared way of working for people and AI building software.** It connects the creator's goal to practical engineering decisions, useful checks and clear responsibility.
 
-This guide is optional background reading. For an AI setup task, begin with [START_HERE.md](../START_HERE.md); for a routine task, use the project's own instructions.
+This guide is optional background reading. For an AI setup task, begin with [RES.md](../RES.md); for a routine task, use the project's own instructions.
 
 [The building blocks](#the-building-blocks) · [Project setup](#what-happens-during-setup) · [Versions and launch](#versions-and-launch) · [AI efficiency](#using-ai-without-repeating-everything) · [Updates](#keeping-up-with-res) · [Repository map](#where-to-find-the-details)
 
@@ -14,12 +14,12 @@ Think of RES as a reference library with four useful layers:
 
 | Layer | What it answers | Where to read |
 |---|---|---|
-| Principles | What makes a good engineering decision? | [Principles](../PRINCIPLES.md) |
-| Governance | Who decides, what is required, and how are exceptions handled? | [Governance](../GOVERNANCE.md) |
+| Principles | What makes a good engineering decision? | [Principles](../foundation/principles.md) |
+| Governance | Who decides, what is required, and how are exceptions handled? | [Governance](../foundation/governance.md) |
 | Standards | What does this kind of work need to satisfy? | [Standards](../standards/README.md) |
 | Workflows and templates | How do we put that into practice? | [Workflows](../workflows/README.md), [templates](../templates/README.md) |
 
-The numbered standards are the authoritative requirements. Guides explain them; templates help record them. A template's existence does not require every project to create another file.
+The numbered standards are authoritative within the project's adopted scope. Guides explain them; templates help record them. A template's existence does not require every project to create another file.
 
 In the standards:
 
@@ -27,7 +27,9 @@ In the standards:
 - **SHOULD** is expected; a deviation needs a recorded reason.
 - **MAY** is optional.
 
-Each rule has a stable label, such as `AI-009`, so a developer or reviewer can point to a specific requirement. Applicable requirements still matter even when they are not loaded into the current AI conversation.
+Choose selected modules/rules, full-standard adoption or reference-only use. Record the choice once in the project's RES.md. [Customization](customization.md) explains extensions and routing; [governance](../foundation/governance.md) defines accurate scope claims. Disabled modules are not automatically loaded or treated as passed.
+
+Each rule has a stable label, such as `AI-009`, so a developer or reviewer can point to a specific requirement. In-scope applicable requirements still matter even when not loaded into the current conversation. Independent project obligations remain in force.
 
 ## What happens during setup
 
@@ -40,7 +42,7 @@ The [setup prompt](../templates/adoption-prompt.md) asks about update frequency 
 
 A small project might keep its purpose, commands and approvals in one document plus a short current-work note. A larger team may already have a handbook, decision records and release checklists. RES can use either arrangement.
 
-The outcome is a working set of references, not a pile of newly generated documents. Actual setup steps are in [ADOPTION.md](../ADOPTION.md).
+The outcome is a working set of references, not a pile of newly generated documents. Actual setup steps are in [the adoption guide](adoption.md).
 
 ### Existing projects keep their history
 
@@ -48,7 +50,7 @@ Assessment separates three questions: **Has it launched? Does it have a version?
 
 | Situation | RES's approach |
 |---|---|
-| New and unversioned | Assess the idea and initialize `0.0.1` within setup authority |
+| New and unversioned | Assess the idea; initialize `0.0.1` when LIFE is adopted and setup permits it |
 | Existing, launch still ahead | Preserve versions, accepted work and the current plan; address gaps |
 | Already launched | Preserve releases and operating rules; assess current risks and the next change |
 | Already governed | Map existing policies and evidence to RES, then fill missing coverage |
@@ -62,7 +64,7 @@ RES adoption does not reset established versions or require an already launched 
 
 The **product's version** and the **RES version it uses** are separate. Updating documentation about RES does not automatically require a product release.
 
-For a new project with no established version, the starting point is `0.0.1`. For a first launch still ahead, final `1.0.0` follows:
+When the LIFE module is adopted, a new project with no established version starts at `0.0.1`. For a first launch still ahead under that module, final `1.0.0` follows:
 
 - Completed delivery to the intended environment or audience.
 - Passed applicable required launch checks and resolved launch blockers.
@@ -96,7 +98,7 @@ RES aims to reduce avoidable reading and repeated work:
 - Run focused checks while developing, then the required final checks.
 - Finish when the authorized task and applicable checks are complete.
 
-Keep the full adopted standard available, but do not automatically paste it into every prompt. Saved notes help an agent resume; they are not proof that old deployment state or approval is still current.
+Keep selected source files available; RES.md routes each task to enabled material. Do not automatically paste the library into every prompt. Saved notes help an agent resume; they are not proof that old deployment state or approval is still current.
 
 Use one shared instruction source across tools. The [Claude](../templates/CLAUDE.md) and [Copilot](../templates/.github/copilot-instructions.md) adapters help connect to it. Verify that instructions load in the actual workspace; support varies.
 
@@ -115,11 +117,17 @@ Off disables both automatic methods. One-off checks remain available on request.
 
 An update check compares the upstream revision before reading a large amount of content. A new revision gets a relevant change review. Existing project rules remain in place until a specific upgrade is approved. Read [update checks](../workflows/res-updates.md) for failures, scheduling limitations and review behavior.
 
+## Adapt it, extend it or leave
+
+Use one [project RES.md](../templates/RES.md) for selection, source pointers and setup-addition ownership. Installed projects keep selected local sources; reference-only users can work directly from the library. Adapters point to that same record.
+
+[Customization](customization.md) covers local extensions. [Removal](removing-res.md) offers an optional risk assessment, skipping it, or cancelling before changes. Useful project knowledge and safeguards stay unless separately in scope. RES itself uses a [maintenance contract](maintaining.md), without claiming that structural checks prove full conformance.
+
 ## Where to find the details
 
 | Need | Start here |
 |---|---|
-| Add RES to a project | [Setup prompt](../templates/adoption-prompt.md), [adoption guide](../ADOPTION.md) |
+| Add RES to a project | [Setup prompt](../templates/adoption-prompt.md), [adoption guide](adoption.md) |
 | Assess an idea or existing product | [Project assessment](../workflows/project-assessment.md) |
 | Set the project's working rules | [Project contract](../templates/PROJECT.md), [agent entry point](../templates/AGENTS.md) |
 | Preserve progress between sessions | [Current-state template](../templates/PROJECT_STATE.md), [AI sessions](../workflows/ai-session.md) |

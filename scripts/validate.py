@@ -13,7 +13,9 @@ INDEX = re.compile(r'^\| \[[^\]]+\]\(([^)]+)\) \| `([A-Z]+)` \| (\d+) \|$', re.M
 LINK = re.compile(r'(?<!!)\[[^\]\n]+\]\(([^\s)]+)\)')
 VERSION = re.compile(r'(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)')
 REQUIRED = (
-    'README.md', 'PRINCIPLES.md', 'GOVERNANCE.md', 'ADOPTION.md', 'AGENTS.md',
+    'README.md', 'foundation/principles.md', 'foundation/governance.md',
+    'docs/adoption.md', 'AGENTS.md', 'RES.md', 'templates/RES.md',
+    'docs/customization.md', 'docs/removing-res.md', 'docs/maintaining.md',
     'CLAUDE.md', 'CHANGELOG.md', 'VERSION', 'CONTRIBUTING.md',
     'standards/README.md', 'workflows/README.md', 'profiles/README.md',
     'templates/README.md', 'templates/PROJECT.md', 'templates/AGENTS.md',

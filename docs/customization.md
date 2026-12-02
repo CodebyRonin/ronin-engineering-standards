@@ -1,0 +1,41 @@
+# Choose, extend and reuse RES
+
+[Back to the overview](../README.md)
+
+Use one small **RES.md** as the integration's entry point. It lists enabled parts and points to existing project rules. The AI reads that file, then only relevant enabled sources.
+
+## Installed or reference-only
+
+**Installed in a project:** use [the RES.md template](../templates/RES.md), add a small pointer from the project's normal AI instructions, and keep unchanged copies of selected modules and needed references at one recorded commit. Do not vendor the whole library by default.
+
+**Reference-only:** keep RES wherever it is useful or read a selected source remotely. Record the task's selected sources and revision; no copied files, scheduler or persistent project changes are required. If continuity is useful, save one small entry file in the chosen workspace.
+
+An already governed project may use one equivalent section instead of a new RES.md. Name its location in the AI entry point. Never keep competing selection lists.
+
+## Select useful parts
+
+Use the [catalog](../standards/README.md) to see module names without loading their contents. Recommend a small relevant set, then record the owner's confirmed choice: selected modules/rules, the full standard, or reference-only use. Existing commitments remain until deliberately changed.
+
+A selected rule keeps its meaning. Omitted rules are outside RES scope, not automatically passed or N/A. Check necessary dependencies and independent project obligations; report gaps instead of silently enabling other modules. See [governance](../foundation/governance.md#choose-the-adoption-scope).
+
+Keep exact source paths and provenance for selected copies. Leave project additions outside upstream files. Existing full snapshots can stay without enabling everything; trimming them is a deliberate owned-file change.
+
+## Extend without duplicating
+
+Add project profiles, adapters or controls when useful. Put them in existing project-owned sources and list their paths in RES.md. Give new or changed controls distinct IDs, such as TEAM-001, and link their RES origin where useful.
+
+Do not silently change an adopted rule's meaning under its original ID. Use the applicable exception process or declare the custom policy and its differences. Preserve independent obligations and disclose conflicts.
+
+Adapters point to the same entry file; they do not copy the whole standard. No particular stack, file naming scheme for the rest of the project, service, or full set of templates is required.
+
+## Verify the routing
+
+Read normal project authority, then the integration entry file. REMOVING/REMOVED stops RES-specific loading. Otherwise select relevant enabled rows and read their exact sources or rule sections. Do not traverse disabled modules from cross-links. Propose missing coverage before changing scope.
+
+Ask the actual AI tool to identify enabled parts and sources used for a sample task. Inspect available context/tool diagnostics; a written answer alone does not prove it avoided extra loading. This is an instruction and file-layout convention, not a runtime access-control mechanism.
+
+## Record the exit path
+
+As setup changes files, instruction sections or external jobs, record their exact location, ownership and baseline in RES.md's additions table. Keep detailed evidence in the existing diff. Do not store secrets.
+
+Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working. Reuse and distribution rights are separate; [licensing](../README.md#status-and-licensing) is unchanged.

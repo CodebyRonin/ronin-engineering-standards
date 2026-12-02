@@ -8,6 +8,7 @@ Use existing records first; copying a template is optional when its purpose is a
 | [RES update policy](res-update-policy.md) | Cadence, verified scheduling mechanism and compact check status |
 | [Project assessment](project-assessment.md) | New-project assessment or existing-project baseline and gaps |
 | [Launch plan](launch-plan.md) | Ordered milestones, gates, blockers and the final 1.0.0 decision |
+| [RES.md](RES.md) | Single module selection, source router and setup/removal record |
 | [PROJECT.md](PROJECT.md) | Project adoption contract |
 | [PROJECT_STATE.md](PROJECT_STATE.md) | Compact current checkpoint when no equivalent already exists |
 | [Verification plan](verification-plan.md) | Actual checks, evidence reuse, invalidation and completion |
