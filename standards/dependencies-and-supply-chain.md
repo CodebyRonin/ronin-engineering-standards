@@ -1,22 +1,24 @@
 # Dependencies and supply chain
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when adding or maintaining packages, runtimes and build tools. These outside components form the software supply chain.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## SUP-001 — MUST — Dependency review
 
-Before introducing a dependency, review necessity, license compatibility, maintenance, security, trust and operational cost.
+Before adding a dependency, review why it is needed, whether its license fits the project, who maintains it, its security and trustworthiness, and its running and maintenance costs.
 
 **Evidence:** Dependency decision and lockfile diff.
 
 ## SUP-002 — MUST — Reproducible inputs
 
-Pin or lock dependencies and build tool versions where supported; protect integrity and use approved registries or sources.
+Where supported, pin or lock dependency and build-tool versions so builds use known inputs. Check input integrity and use approved package sources.
 
 **Evidence:** Manifest, lockfile and reproducibility evidence.
 
 ## SUP-003 — MUST — Vulnerability checks
 
-Use appropriate dependency vulnerability checks for supported ecosystems; triage findings by exploitability, environment and severity. Distinguish runtime from development-only exposure without ignoring either.
+Run suitable dependency vulnerability checks for the supported tools and languages. Assess findings by whether they can be exploited, where the dependency runs and the severity. Distinguish production exposure from development-only exposure without ignoring either.
 
 **Evidence:** Audit output and triage.
 
@@ -28,6 +30,6 @@ Remove unused dependencies and unsupported runtime versions deliberately; priori
 
 ## SUP-005 — MUST — CI supply chain
 
-Use trusted automation dependencies with immutable references where feasible, minimal workflow permissions, and protected handling of untrusted contributions.
+Use trusted dependencies in automation. Where feasible, identify exact versions with references that cannot change. Give workflows only the permissions they need and safely handle contributions from untrusted sources.
 
 **Evidence:** Workflow and runner review.

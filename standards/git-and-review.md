@@ -1,28 +1,30 @@
 # Version control and review
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when saving, reviewing or publishing code changes. A revision is a particular saved version; a diff shows what changed.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## GIT-001 — MUST — Protect work
 
-Inspect repository status and current revision; never discard another contributor’s uncommitted work, rewrite shared history or delete protected refs without explicit authorization.
+Check the repository's current revision and unsaved or uncommitted changes before editing. Do not discard another contributor's work, rewrite shared history, or delete protected branches or tags without explicit authorization.
 
 **Evidence:** Status, branch and diff evidence.
 
 ## GIT-002 — MUST — Traceable change
 
-Keep changes reviewable and attributable to scope; record material changes, test evidence, risks, and relevant issues in commits or change records.
+Keep changes small enough to review and connected to their stated task. Record significant changes, test evidence, risks and relevant issues in commits or change records.
 
 **Evidence:** Commit/PR history.
 
 ## GIT-003 — MUST — Review before release
 
-For T2/T3 changes, use a documented review process and protect release branches or use equivalent controls; T3 consequential changes require independent review.
+For T2 or T3 changes, use a documented review process. Protect release branches or apply equivalent controls. Consequential T3 changes require a reviewer independent of the implementation.
 
 **Evidence:** Review records and protection or equivalent evidence.
 
 ## GIT-004 — MUST — Resolve findings
 
-Resolve blocking review findings and reassess evidence after material changes to the reviewed revision; no false reviewer approval.
+Resolve review findings that block release. Recheck evidence after significant changes to the reviewed revision. Never claim a reviewer approved something they did not approve.
 
 **Evidence:** Resolved review and final revision checks.
 

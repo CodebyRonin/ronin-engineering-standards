@@ -1,34 +1,36 @@
 # Testing and verification
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when checking a change. Verification means gathering evidence that the intended behavior works and important failure cases are handled.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## TEST-001 — MUST — Acceptance evidence
 
-Verify changed behavior against acceptance criteria with actual executed checks; if required checks cannot run, report NOT VERIFIED and keep affected gates blocked unless a valid exception applies.
+Run actual checks against the conditions for accepting the changed behavior. If a required check cannot run, report NOT VERIFIED and keep the affected gate blocked unless a valid exception applies.
 
 **Evidence:** Commands, environment, revision, results and limitations.
 
 ## TEST-002 — MUST — Regression protection
 
-Add or update regression coverage for material behavior changes and bug fixes when automatable; otherwise document a reproducible manual test and why automation is unsuitable.
+For significant behavior changes and bug fixes, add or update automated tests that catch regressions when automation is suitable. Otherwise document a repeatable manual test and explain why automation is unsuitable.
 
 **Evidence:** New tests or manual procedure with result.
 
 ## TEST-003 — MUST — Meaningful assertions
 
-Test observable outcomes and relevant failure, boundary and authorization paths; do not alter assertions, mocks, fixtures or exclusions merely to hide defects.
+Check observable outcomes and relevant failure cases, limits and permission checks. Do not change expected results, simulated dependencies, test data or exclusions merely to hide defects.
 
 **Evidence:** Test diff and execution.
 
 ## TEST-004 — SHOULD — Layered tests
 
-Use fast focused tests for logic, integration tests at real boundaries, and targeted end-to-end tests for critical journeys; avoid redundant suites with little extra confidence.
+Use fast focused tests for logic, integration tests where components meet, and selected end-to-end tests for critical user journeys. Avoid duplicate suites that add little confidence.
 
 **Evidence:** Test strategy and coverage rationale.
 
 ## TEST-005 — MUST — Representative environment
 
-For T2/T3 releases, verify material runtime, database and integration behavior in a representative nonproduction environment or an approved equivalent.
+For T2 or T3 releases, check important runtime, database and integration behavior in a nonproduction environment that represents the real system, or in an approved equivalent.
 
 **Evidence:** Environment parity inventory and acceptance evidence.
 
@@ -40,12 +42,18 @@ Do not test against production, real payment methods or sensitive live data with
 
 ## TEST-007 — SHOULD — Deterministic tests
 
-Control time, randomness and external dependencies where appropriate; investigate flaky tests rather than retrying until green.
+Control time, randomness and outside dependencies where appropriate so tests give repeatable results. Investigate intermittent failures instead of retrying until a run passes.
 
 **Evidence:** Failure analysis and test design.
 
 ## TEST-008 — MUST — Traceable evidence reuse
 
-When reusing verification evidence instead of executing a check again, establish that project policy permits reuse and that it covers the candidate's relevant code, dependencies, test logic, configuration, environment and required freshness. Record the original revision or artifact, check, environment, time, outcome, evidence source and applicability rationale. Rerun affected checks when inputs change, findings invalidate the result or coverage is uncertain; otherwise report NOT VERIFIED. Required candidate and release gates remain mandatory unless approved policy explicitly accepts traceably equivalent evidence. A cached result or skipped job alone is not a pass.
+Before using an earlier check result instead of running it again:
+
+1. Confirm project policy allows reuse and the result covers the candidate's relevant code, dependencies, tests, configuration and environment. Check that it is recent enough under that policy.
+2. Record the original revision or build, check, environment, time, outcome, evidence link and why the result applies to this candidate.
+3. Rerun affected checks when inputs change, findings invalidate the result or coverage is uncertain. If those checks are not run, report NOT VERIFIED.
+
+Required checks for the final candidate and release still apply unless approved policy explicitly accepts evidence shown to be equivalent. A cached result or skipped job alone is not a pass.
 
 **Evidence:** Verification plan and candidate-to-evidence comparison with invalidation decisions.

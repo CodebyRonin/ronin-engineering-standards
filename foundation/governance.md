@@ -1,55 +1,101 @@
-# Governance and applicability
+# How RES rules and decisions work
+
+Governance means agreeing how a project is run and who can make decisions. This file explains which RES rules a project follows, how to check them, and what happens when a rule cannot be met.
 
 ## Choose the adoption scope
 
-RES is modular. Installing files does not adopt every rule. Record the owner's commitment once in the project's RES.md, using [the template](../templates/RES.md):
+**Scope** means the parts of RES the project agrees to follow. At first setup, ask:
 
-| Choice | Commitment and description |
+> Use full RES as provided (recommended), or choose only certain parts?
+
+Full RES is the default proposal. Wait for the owner's choice; silence does not adopt it. Preserve an existing choice unless the owner changes it. Record the choice once in the project's [RES.md](../templates/RES.md).
+
+| Choice | What it means |
 |---|---|
-| Selected modules or rules | List enabled module paths or exact IDs at the pinned revision. Say "uses RES with the listed scope"; do not claim full-standard conformance. |
-| Full standard | All canonical modules are in scope; each rule applies when its conditions are met. |
-| Reference only | Borrow or adapt ideas under project policy; describe this as RES-inspired, not RES-conformant. |
+| Full standard — default proposal | All standard modules are included. Each rule applies when its conditions are met. Read only what the current task needs. |
+| Selected modules or rules | Include only the listed files or exact rule IDs at the chosen revision. Describe this as “uses RES with the listed scope,” not following the full standard. |
+| Reference only | Use or adapt ideas under project policy. Describe the result as RES-inspired; it makes no commitment to follow RES rules. |
 
-Selected scope is the starting proposal for a new modular setup. Recommend a small suitable set based on project risks; the owner confirms it. Preserve any existing commitment until deliberately changed. Unresolved selections remain proposed.
+A **module** is one topic file, such as testing or security. A **pinned revision** is the exact saved commit the project uses. Copying files does not itself adopt their rules. Unconfirmed choices remain proposed.
 
-Disabled modules are outside RES scope, not automatically loaded or marked N/A. N/A means an in-scope rule's trigger is absent. Omitted scope does not erase legal, contractual, organizational or independently adopted project obligations. Explain material coverage risks without silently enabling modules.
+If the owner chooses parts, use the [catalog](../standards/README.md) to suggest a suitable set and explain important gaps. Do not enable omitted modules or load them automatically. Choosing full RES does not mean reading the whole library for every task or creating every template.
 
-If an enabled rule requires a behavior or dependency, satisfy it through the adopted scope and project controls, add necessary scope with approval, or record a permitted exception. A missing prerequisite cannot be counted as passing. Linking a workflow does not automatically adopt every rule it mentions.
+An omitted rule is **OUT OF SCOPE**. An included rule is **N/A** only when its triggering situation does not exist. For example, no payment integration may make payment-specific checks N/A; lack of time or evidence does not.
+
+Choosing fewer RES rules does not remove legal, contractual, organizational or independently adopted project obligations. If a chosen rule needs another safeguard, meet that need through existing project controls, request an approved scope change, or use a permitted exception. A missing prerequisite cannot pass. A workflow link does not automatically adopt all rules it mentions.
 
 ## Requirement levels
 
-- **MUST:** mandatory when in the adopted scope and applicable. A nonconformity blocks the affected release or action unless a permitted, valid, written exception exists.
-- **SHOULD:** expected when in the adopted scope and applicable. A deviation needs a proportionate recorded reason; it is not automatically a release blocker unless a project control makes it one.
-- **MAY:** an allowed option, not a requirement. Do not treat non-use as a violation.
+| Label | What to do |
+|---|---|
+| **MUST** | Meet the rule when it is in scope and its conditions apply. A failure blocks the affected release or action unless a valid, permitted written exception exists. |
+| **SHOULD** | Follow it when in scope and applicable. Record a reason if you take another approach. It blocks a release only if project policy makes it a blocker. |
+| **MAY** | Use it if useful. It is optional; not using it is not a violation. |
 
-Only the headings in `standards/` with stable rule IDs are canonical controls. Workflows and templates implement them, not replace them. Profiles and extensions are advisory until adopted as project requirements; they cannot silently weaken an in-scope mandatory control. A project may impose stricter controls. Within the adopted scope, a rule is not applicable only when its triggering condition is absent; document material N/A judgments. Lack of time, tools or evidence is not N/A.
+Only numbered headings in `standards/` are the official RES rules, also called **controls**. Workflows and templates help apply them. Profiles and extensions are advice until the project adopts them as requirements. They cannot silently weaken an included MUST rule. Projects may set stricter requirements.
+
+Record important N/A decisions and why the triggering situation is absent.
+
+When a rule uses judgment words such as “significant,” “appropriate” or “consequential,” use the project's recorded risk, acceptance and release criteria. Identify the affected users, data or operations. If a missing criterion could change whether an action is allowed or a required check passes, raise that decision with the responsible owner; do not silently invent a threshold.
 
 ## Risk tiers
 
-| Tier | Typical impact | Delivery expectations |
-|---|---|---|
-| T1 — Lightweight | Local disposable utility, limited data and no external trust boundary | Minimal project contract, targeted checks, basic rollback and concise evidence |
-| T2 — Operational | Maintained internal tool, public site or hosted service | Document architecture, tests, change review, CI or equivalent gates, representative acceptance and recovery plan |
-| T3 — High impact | Payments, sensitive data, privileged access, irreversible actions or critical business operations | Explicit risk assessment, threat modeling, appropriate independent review, production-like acceptance, tested recovery and owner release approval |
+A **risk tier** describes how much harm a failure could cause. Use it to choose the depth of planning, testing and review.
 
-Select the highest applicable tier. Reassess if scope, exposure, permissions or data change. A small application with sensitive data is not T1 merely because it has few lines. Tiers adjust implementation and evidence burden, not the applicability of mandatory controls within the selected scope. Existing projects may adopt a phased baseline, but open applicable MUST failures are not conformant. Do not delay action on critical exposure simply because a baseline exists.
+| Tier | Typical project | Expected approach |
+|---|---|---|
+| T1 — Lightweight | A disposable local tool, limited data, no boundary to an outside system | Short project agreement, focused checks, basic recovery and concise evidence |
+| T2 — Operational | A maintained internal tool, public website or hosted service | Document design, tests, review, automated or equivalent release checks, realistic acceptance checks and recovery |
+| T3 — High impact | Payments, sensitive data, privileged access, irreversible actions or critical operations | Explicit risk assessment, analysis of possible attacks, appropriate independent review, realistic acceptance checks, tested recovery and owner release approval |
+
+Choose the highest applicable tier. A small app handling sensitive data can be T3. Reassess when scope, exposure, permissions or data change.
+
+Tiers change how much work and evidence are needed; they do not switch off applicable MUST rules. Existing projects can improve in stages, but open MUST failures still prevent a claim of conformance. Address critical exposure promptly.
 
 ## Exceptions and authority
 
-Record the exact rule ID, scope, reason, owner, risks, compensating controls, approver, approval date, expiry or review date, and closure plan in [the exception template](../templates/exception.md). An AI cannot self-approve exceptions. No implicit approval through silence or elapsed time. Exceptions may not override laws, actual permissions, non-waivable security boundaries, or truthfulness of evidence. Expired exceptions become open findings. Approval does not turn a waived requirement into a pass.
+An **exception** is a documented, approved departure from a specific rule. Use [the exception record](../templates/exception.md) to capture:
+
+- Exact rule and affected scope.
+- Reason, risks and alternative safeguards.
+- Responsible owner, approver, approval date and evidence.
+- Expiry or review date, and a plan to resolve the issue.
+
+An AI cannot approve its own exception. Silence or elapsed time is not approval. Exceptions cannot override law, actual permissions, security boundaries that cannot be waived, or honest reporting. An expired exception becomes an open finding. An exception is not a passing result.
 
 ## Audit states
 
-Use PASS (sufficient evidence), FAIL (observed violation), NOT VERIFIED (insufficient evidence), N/A (trigger absent, justified), or EXCEPTION (valid documented waiver). MAY controls are optional and not scored. Within an explicit adoption and audit scope, a conformant claim requires all applicable MUST controls to pass or have valid scoped exceptions disclosed, no unresolved blockers, and SHOULD deviations documented. Report exceptions explicitly; do not hide them under pass counts. A blocked or unverified applicable MUST cannot be reported as passing. Report omitted modules or rules as OUT OF SCOPE outside scored results, not PASS or N/A. Only a full-standard assessment supports a full-standard claim. Reference-only and modified derivatives carry no such claim. See [audit template](../templates/audit.md).
+An **audit** checks stated requirements against evidence. Record what was actually checked:
+
+| State | Meaning |
+|---|---|
+| PASS | Sufficient evidence shows the rule was met |
+| FAIL | Evidence shows a violation |
+| NOT VERIFIED | There is not enough evidence |
+| N/A | The rule's triggering situation is absent, with a reason |
+| EXCEPTION | A valid, documented waiver covers this rule and scope |
+| OUT OF SCOPE | The rule or module was not adopted; exclude it from scored results |
+
+MAY rules are optional and not scored. To claim conformance within a stated scope, every applicable MUST needs a pass or a disclosed valid exception, no blockers may remain, and SHOULD departures need recorded reasons. Never count a blocked or unverified MUST as passing. Keep exceptions separate from pass counts.
+
+Only an assessment of the full standard can support a full-standard claim. Selected scope supports only that stated scope. Reference-only use and modified versions of the rules make no such claim. Use the [audit template](../templates/audit.md) if a review record is needed.
 
 ## Extend, change scope or leave
 
-Use [customization](../docs/customization.md) for local profiles, adapters and controls. Keep upstream meanings and IDs intact; give changed or new local controls a project namespace and record their relationship to RES. A modified derivative is custom policy, not an unchanged RES control.
+Use [customization](../docs/customization.md) to add local guidance, tool entry files or rules. Keep original RES IDs and meanings intact. Give new or changed local rules their own prefix, such as TEAM-001, and explain their relationship to RES.
 
-Owners may expand or reduce scope, use RES only as reference, or withdraw integration. Record the changed commitment, consequences and authority; an agent cannot drop a failing rule to manufacture a pass. Historical findings remain facts. Scope changes do not themselves authorize removing application tests, security controls or independent obligations.
+Owners can change scope, switch to reference-only use or remove integration. Record the decision, authority and consequences. An agent cannot drop a failing rule to manufacture a pass. Earlier findings remain facts. Changing scope does not itself authorize removing application tests, security controls or independent obligations.
 
-Use [removal guidance](../docs/removing-res.md) to disable integration, remove owned additions and preserve project work. It offers an optional assessment or cancellation. No subscription or permanent installation is required. Reuse and distribution rights remain separate; these mechanics grant no license.
+[Removal](../docs/removing-res.md) offers assessment first, skipping assessment, or cancellation. Preserve useful project work. No permanent installation is required. Reuse and distribution rights are separate; these instructions do not grant a license.
 
 ## Owner acceptance and evolution
 
-The repository owner approves normative revisions, scope changes, licensing, publication and any material exceptions. Use pull requests with rationale, impact, changed rule IDs and validation. Keep rule IDs stable; retire rather than reuse. Adopt semantic versioning: while 0.x is draft, minor revisions may change obligations; patches should clarify without creating new obligations. At 1.0+, major versions change incompatible obligations, minor versions add backward-compatible guidance/controls, and patches fix non-normative errors. If a new mandatory requirement makes existing compliant projects nonconformant, treat it as incompatible. Record migration notes for obligation changes. Projects pin a revision; updating is deliberate, never silent.
+The repository owner approves changes to requirements, scope, licensing, publication and material exceptions. Propose changes through pull requests, explaining why, affected rule IDs, compatibility impact and checks. Keep IDs stable; never reuse a retired ID.
+
+Use semantic versioning:
+
+- **During 0.x drafts:** minor releases can change obligations. Patches clarify without creating new obligations.
+- **From 1.0 onward:** major releases change incompatible obligations; minor releases add compatible guidance or controls; patches fix errors without changing requirements.
+- A new mandatory rule that makes previously compliant projects noncompliant is an incompatible change.
+
+Explain how to adopt obligation changes. Projects keep an exact revision and deliberately approve upgrades; never update their rules silently.

@@ -1,5 +1,12 @@
 # PHP
 
-Declare the supported PHP versions and extensions actually used. Use Composer lockfiles for applications, appropriate static analysis and tests, and dependency auditing. Separate runtime and dev-only dependencies. Use typed interfaces and strict types where consistent with project conventions. Test on deployed runtimes, not speculative matrices. Ensure web and CLI PHP runtimes are inventoried when they differ.
+Use this guidance for projects built with PHP.
 
-Apply relevant [canonical standards](../standards/README.md) and document project-specific tool versions, commands and gates in the [project contract](../templates/PROJECT.md).
+- Record the PHP versions and extensions the project actually supports.
+- Use Composer lockfiles for applications, suitable static analysis, tests and dependency vulnerability checks. Static analysis checks code without running it.
+- Distinguish runtime dependencies from development-only dependencies.
+- Use typed interfaces and strict types where they fit project conventions.
+- Test deployed runtimes instead of adding speculative version combinations.
+- Record both web and command-line PHP versions if they differ.
+
+Apply the relevant adopted [standards](../standards/README.md). Record project-specific versions, commands and required checks in the existing [project agreement](../templates/PROJECT.md).

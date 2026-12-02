@@ -4,7 +4,7 @@ Use when selected under the project's scope, an initial launch is still ahead an
 
 Use one authoritative plan; link existing roadmap, acceptance and release records instead of copying them. Scale detail to risk. This template implements [project lifecycle controls](../standards/project-lifecycle.md) alongside [release controls](../standards/ci-cd-and-deployment.md).
 
-## Launch contract
+## Agreed launch outcome
 
 - Creator vision / assessment:
 - Accountable launch authority:
@@ -13,9 +13,9 @@ Use one authoritative plan; link existing roadmap, acceptance and release record
 - Current product version / authoritative source:
 - Adopted RES version and commit (separate from product version):
 - Intended environment or audience / supported platforms:
-- Candidate identity / planned final promotion and artifact mapping:
+- Exact candidate / how it becomes the final published release:
 - Blocker criteria / relevant risk thresholds:
-- Stabilization boundary / accepted areas:
+- Accepted areas to keep stable / reasons to reopen them:
 - Definition of launch complete, including post-launch checks:
 - Confirmation of scope and gates / owner / date:
 
@@ -27,7 +27,7 @@ Use one authoritative plan; link existing roadmap, acceptance and release record
 
 A milestone is not automatically a version number. Proposals do not authorize implementation.
 
-## Gate register
+## Required checks and approvals
 
 Record PASS, FAIL, NOT VERIFIED, justified N/A, or EXCEPTION with a scoped waiver link. A required gate remains blocking until passed or its triggering condition is genuinely absent. EXCEPTION is disclosed separately and is not evidence of passing a still-required launch gate.
 
@@ -53,13 +53,13 @@ Record scope or gate changes with owner, reason, risk and date; do not remove a 
 ## Launch result and final 1.0.0 decision
 
 - Authorized rollout decision / scope / source:
-- Actual delivered candidate, artifact, environment or audience and date:
+- Actual delivered candidate, build output, environment or audience and date:
 - Post-launch checks / results / observation period required by this project:
 - All applicable required gates passed; all launch blockers resolved: [evidence or NOT VERIFIED]
 - Owner acceptance of completed launch / date:
-- Final artifact/version mapping and affected packaging checks:
+- Final build output/version mapping and affected packaging checks:
 - Decision: HOLD / READY FOR FINAL 1.0.0 PUBLICATION / PUBLISHED:
 - Final immutable tag/release and publication evidence (only after completion):
 - Remaining optional work and owners:
 
-Before completion, keep a 0.x or explicitly marked prerelease identity. Failed rollout or incomplete verification means HOLD, followed by recovery or a bounded corrective task. Never rewrite a published version or tag.
+Before completion, keep a 0.x or explicitly marked prerelease identity. Failed rollout or incomplete verification means HOLD, followed by recovery or a focused corrective task. Never rewrite a published version or tag.

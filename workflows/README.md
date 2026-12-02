@@ -1,6 +1,6 @@
 # Development workflows
 
-These are optional procedures for applying the project's selected [standards](../standards/README.md). A workflow link does not enable disabled modules; adapt its steps to selected scope and independent project requirements. Adjust depth to the risk tier without omitting applicable mandatory controls. An unverified gate remains unverified; use a valid exception only where permitted.
+A workflow is a sequence for a particular task. These optional procedures apply the project's adopted [standards](../standards/README.md). A workflow link does not enable disabled modules; adapt its steps to selected scope and independent project requirements. Use more detail for higher risk. Keep all applicable mandatory rules. An unverified gate remains unverified; use a valid exception only where permitted.
 
 | Workflow | When to use |
 |---|---|

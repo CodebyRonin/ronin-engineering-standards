@@ -1,1 +1,3 @@
-Follow the root `AGENTS.md` for RES repository maintenance. Read `GOVERNANCE.md` and relevant files under `standards/` before making changes. Keep rule IDs stable, update the changelog for material revisions and report actual validation results. Do not claim application compliance from document validation alone.
+Follow the root [AGENTS.md](../AGENTS.md) for maintaining RES. Read [governance](../foundation/governance.md) and the relevant [standards](../standards/README.md) before changes.
+
+Keep instructions clear for people and AI. Preserve rule IDs, update the changelog for significant changes and report actual validation results. Document checks do not prove an application follows RES.

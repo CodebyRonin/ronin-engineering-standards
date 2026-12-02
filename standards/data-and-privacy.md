@@ -1,16 +1,18 @@
 # Data and privacy
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when collecting, storing, changing or sharing data. Protect both its privacy and its correctness.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## DATA-001 — MUST — Data minimization
 
-Identify sensitive and personal data, purpose and access; collect only necessary information and keep test data synthetic or appropriately sanitized.
+Identify personal and sensitive data, why it is needed and who can access it. Collect only what is necessary. Use invented or appropriately cleaned test data.
 
-**Evidence:** Data inventory and test data provenance.
+**Evidence:** Data inventory and where test data came from.
 
 ## DATA-002 — MUST — Disclosure boundaries
 
-Prevent unauthorized data exposure through APIs, exports, search indexes, logs, caches, metadata, backups and public projections; test private-field exclusions.
+Prevent unauthorized disclosure through APIs, exports, search indexes, logs, caches, metadata, backups and public views. Test that private fields are excluded where required.
 
 **Evidence:** Field allowlists and privacy regression tests.
 
@@ -22,30 +24,30 @@ Define retention, deletion, correction and export obligations for stored persona
 
 ## DATA-004 — MUST — Protect persistence
 
-Use appropriate access restrictions and encryption for sensitive stored data, including backups, with controlled key access.
+Restrict access to sensitive stored data and backups. Use encryption appropriate to the risk and control who can access its keys.
 
 **Evidence:** Storage and key management review.
 
 ## DATA-005 — MUST — State integrity
 
-Use appropriate transactional or concurrency controls, uniqueness constraints, safe retries and idempotency for operations whose duplication or partial failure could corrupt important state.
+For operations where duplicates or partial failure could corrupt important data, use appropriate transactions, coordination between simultaneous operations, uniqueness constraints and safe retries. Make repeat attempts safe through idempotency where needed: repeating the same operation must not create an extra effect.
 
 **Evidence:** Concurrency, retry and failure tests.
 
 ## DATA-006 — MUST — Schema evolution
 
-Version material schema changes; test upgrades against representative data; plan for compatibility, backup, rollback or safe forward recovery; prohibit unapproved destructive migration.
+Version significant changes to the data structure. Test upgrades with representative data. Plan compatibility, backups, and either rollback or safe forward recovery. Do not make destructive migrations without approval.
 
 **Evidence:** Migration test and recovery plan.
 
 ## DATA-007 — SHOULD — Efficient storage
 
-Choose explicit data types, indexes and query patterns based on measured access patterns; avoid unbounded scans or unjustified persistence duplication.
+Choose data types, indexes and queries based on measured usage. Avoid scans with no useful limit and copies of stored data without a justified purpose.
 
 **Evidence:** Query plan or performance evidence.
 
 ## DATA-008 — MUST — Recovery
 
-For durable data with meaningful loss impact, define recovery objectives, backup responsibility and restore verification appropriate to risk; T3 recovery must be exercised before relevant release.
+For stored data whose loss would matter, define acceptable recovery time and data loss, who owns backups, and how restoration is checked. Match verification to risk. For T3, exercise recovery before the relevant release.
 
 **Evidence:** Backup status and restore evidence.

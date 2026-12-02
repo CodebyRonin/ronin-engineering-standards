@@ -1,46 +1,48 @@
 # Security engineering
 
-Apply these controls when their conditions are met. Evidence examples are guidance, not separate requirements.
+Use this file when work affects access, inputs, credentials or exposure to attacks. Authentication checks who someone is; authorization checks what they may do.
+
+Follow these rules when adopted and applicable. MUST means required; SHOULD means expected, with a recorded reason for a different approach. [Governance](../foundation/governance.md) explains scope and exceptions. **Evidence** suggests how to show a rule was met; equivalent evidence is allowed.
 
 ## SEC-001 — MUST — Secrets
 
-Never commit credentials or expose secrets in prompts, logs, artifacts, URLs or client bundles. Use appropriate secret storage, scoped credentials and rotation; revoke exposed secrets and assess impact.
+Never commit credentials or expose secrets in prompts, logs, generated files, URLs or code sent to browsers. Use suitable secret storage, limited permissions and credential rotation. Revoke exposed secrets and assess the impact.
 
 **Evidence:** Secret scan and configuration review.
 
 ## SEC-002 — MUST — Authorization
 
-Enforce authentication where needed and server-side or trusted-boundary authorization for every protected operation and object; deny by default and test cross-user or cross-tenant access.
+Authenticate users where needed. For every protected action and object, check permissions on the server or another trusted boundary. Deny access by default. Test that one user or customer organization cannot access another's protected resources.
 
 **Evidence:** Negative authorization tests and route/service review.
 
 ## SEC-003 — MUST — Untrusted input
 
-Validate input types, sizes and allowed values at trust boundaries; use parameterized queries and context-appropriate output encoding; prevent injection and unsafe file/path handling.
+Where input crosses a trust boundary, check its type, size and allowed values. Use parameterized database queries and output encoding suited to where the value is displayed or used. Prevent injection and unsafe file or path handling.
 
 **Evidence:** Boundary tests and review.
 
 ## SEC-004 — MUST — Least privilege
 
-Grant users, services, CI and AI integrations only permissions required for their task; isolate production credentials and environments.
+Give users, services, automated checks and AI integrations only the permissions their task needs. Keep production credentials and environments isolated.
 
 **Evidence:** IAM/role and workflow review.
 
 ## SEC-005 — MUST — Transport and identity
 
-Use authenticated encrypted transport for sensitive remote traffic; validate certificates; use established password hashing, session management and cryptographic libraries instead of custom cryptography.
+For sensitive network traffic, use encrypted connections that verify the remote identity and validate certificates. Use established password hashing, session management and cryptographic libraries instead of inventing cryptography.
 
 **Evidence:** Configuration review and authentication checks.
 
 ## SEC-006 — MUST — Abuse controls
 
-For exposed endpoints, assess and apply appropriate request limits, CSRF defenses, replay protections, upload restrictions and abuse monitoring based on threat model.
+For exposed endpoints (interfaces reachable by callers), assess likely attacks and apply suitable request limits, defenses against forged browser requests (CSRF), replay protection, upload restrictions and abuse monitoring.
 
 **Evidence:** Threat review and negative tests.
 
 ## SEC-007 — MUST — Vulnerability response
 
-Assess material security findings before release; block exploitable critical/high risks unless a lawful, specifically authorized time-bounded exception with compensating controls is valid.
+Assess significant security findings before release. Block exploitable critical or high risks unless a lawful, specifically authorized exception is valid, has an expiry, and includes alternative safeguards.
 
 **Evidence:** Scan results, triage and exception evidence.
 
@@ -52,6 +54,6 @@ Never bypass authorization, validation, security checks, required approvals or a
 
 ## SEC-009 — SHOULD — Independent review
 
-Have a reviewer not responsible for the implementation assess material security changes; use dedicated security expertise when risk warrants.
+Have someone other than the implementer review significant security changes. Use specialist security expertise when the risk calls for it.
 
 **Evidence:** Review record and resolved findings.
