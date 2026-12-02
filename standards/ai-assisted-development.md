@@ -49,3 +49,21 @@ Use targeted inspection and relevant rule modules; avoid repetitive reports, gra
 Escalate conflicts, material uncertainty, suspected security incidents and missing authorization; continue safe independent work when possible without fabricating resolution.
 
 **Evidence:** Escalation or blocker record.
+
+## AI-009 — SHOULD — Durable session continuity
+
+For work spanning sessions or contributors, maintain a concise shared checkpoint in the project's existing handoff or current-state record. Capture the authorized objective, last observed revision, material decisions, evidence links, blockers and next step. Read the current summary and relevant linked detail on resumption; avoid full transcripts, duplicate governance and automatic loading of all historical records. Save material progress, not every trivial action.
+
+**Evidence:** Current checkpoint with source pointers and bounded startup reading.
+
+## AI-010 — MUST — Revalidate saved context
+
+When saved notes or earlier results inform a consequential action, verify the material volatile facts against current authoritative sources, including candidate revision, affected environment, check status and authorization scope. Label stale or unavailable observations and do not treat memory as proof of current state or new permission. Keep credentials and sensitive data out of shared context records.
+
+**Evidence:** Dated source checks, scoped authority and disclosed unresolved facts.
+
+## AI-011 — SHOULD — Bounded effort and completion
+
+Use a task-appropriate plan, completion criteria and limits for costly scans, retries or delegated work. Expand investigation only to resolve a concrete uncertainty or risk. When the authorized outcome and required gates are satisfied, finish without unrelated refactors, duplicate reports or unnecessary reruns. Preserve valid existing authorization rather than repeatedly seeking the same unchanged permission; reassess material changes to its scope or conditions.
+
+**Evidence:** Scoped work record, rationale for additional work and concise completion report.
