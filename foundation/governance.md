@@ -98,4 +98,4 @@ Use semantic versioning:
 - **From 1.0 onward:** major releases change incompatible obligations; minor releases add compatible guidance or controls; patches fix errors without changing requirements.
 - A new mandatory rule that makes previously compliant projects noncompliant is an incompatible change.
 
-Explain how to adopt obligation changes. Projects keep an exact revision and deliberately approve upgrades; never update their rules silently.
+Explain how to adopt obligation changes. Projects record exact source revisions and deliberately accept changed areas. Preserve local customizations through a merge by default; replacing them requires explicit permission for the reviewed area. Reuse valid decisions for unchanged areas, and revisit only decisions affected by new content, dependencies or authority. Partial updates need accurate per-area sources rather than a false claim that everything uses the newest revision. Follow the [update workflow](../workflows/res-updates.md); never update rules silently or treat a saved decision as permission for different changes.

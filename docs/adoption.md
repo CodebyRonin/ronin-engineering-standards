@@ -5,6 +5,7 @@ Begin with [RES.md](../RES.md) or the [setup prompt](../templates/adoption-promp
 ## 1. Identify what already exists
 
 Ask two setup questions, in this order:
+
 1. **Use full RES as provided (recommended), or choose only certain parts?**
 2. **Use weekly update checks (recommended), turn them Off, or choose daily/monthly?**
 
@@ -22,7 +23,7 @@ Do not infer launch status from the version. Preserve existing versions and publ
 
 Read [principles](../foundation/principles.md), scope choices in [governance](../foundation/governance.md) and the [module catalog](../standards/README.md). Explain that a module is one topic file. Offer full RES as the default proposal; if the owner chooses parts, recommend a suitable set and explain important gaps. Reference-only use is also available. Record the selection and accepted version/full commit once in the project's [RES.md](../templates/RES.md), or one equivalent existing section. Until confirmed, label it proposed. Full scope includes all standard modules, but each task reads only applicable material.
 
-For an installation, keep verified copies of adopted modules and needed references under `docs/res/` or an existing pinned-reference mechanism. Preserve their paths and the revision they came from; full scope keeps all standard modules available, while selected scope needs only its chosen modules. Workflows, profiles and templates are included only as needed. Keeping a file available does not mean automatically reading it. Existing full snapshots can remain without enabling every module. Keep local extensions outside upstream files. Include the RES LICENSE file with copied RES materials, for example at `docs/res/LICENSE`. Keep its copyright and permission notice; do not replace the consuming project's own license. Record this addition for later removal. RES's maintenance AGENTS.md governs the source library, not application code.
+For an installation, keep verified copies of adopted modules and needed references under `docs/res/` or an existing pinned-reference mechanism. Preserve their paths and the revision they came from; full scope keeps all standard modules available, while selected scope needs only its chosen modules. Workflows, profiles and templates are included only as needed. Keeping a file available does not mean automatically reading it. Existing full snapshots can remain without enabling every module. Keep local extensions outside upstream files. Include the RES LICENSE file with copied RES materials, for example at `docs/res/LICENSE`. Keep its copyright and permission notice; do not replace the consuming project's own license. Record this addition for later removal. Keep a recoverable clean source baseline and identify exact RES-owned files or sections so later updates can compare them with project changes. RES's maintenance AGENTS.md governs the source library, not application code.
 
 For reference-only use, read chosen sources at the recorded revision without copying files or changing the project. Keep the selection in the current task, or one entry file in a separate guidance workspace if ongoing continuity is wanted. No installation or scheduler is required.
 
@@ -80,7 +81,15 @@ For later tasks, follow [AI sessions](../workflows/ai-session.md). Reopen assess
 
 ## Upgrade deliberately
 
-Compare exact commits and changes relevant to enabled parts and their dependencies; do not automatically enable newly added upstream modules. After approval of the specific revision, update snapshot and affected instructions together and run applicable checks. Preserve existing project policy and release history.
+**Update → check user changes → compare, ignore or accept → verify → updated RES.**
+
+Follow the [update workflow](../workflows/res-updates.md). Compare the clean adopted source, current project content and incoming source for affected RES-owned areas. Merge is the default; keep project rules, filled templates and unrelated application files outside the update.
+
+Offer a focused comparison and accept-merge, ignore or explicit scoped-overwrite choices where a new update affects project customizations. Reuse saved decisions when the area's inputs and authority are unchanged. Group new decisions into one review rather than asking again about every file.
+
+Apply accepted results with recovery and affected checks. Record per-area source revisions if some updates were ignored; do not advance the shared source or claim a full update inaccurately. Preserve independent project policy and release history. Do not automatically enable new modules.
+
+- **0.3.x → 0.4.0:** updates now define core ownership, three-way comparison, merge by default and remembered decisions by area. Before the first update, recover the clean baseline and map owned sections from existing setup evidence. Do not invent past approvals. Keep existing schedules and permissions; adopting this workflow does not activate automatic updates.
 
 - **0.3.0 → 0.3.1:** new setup offers full RES first, with choosing parts equally available, then asks about update frequency. Existing selections and schedules stay unchanged. Instruction wording is simplified; all 99 rule IDs, levels and intended obligations remain unchanged.
 - **0.2.x → 0.3.0:** governance now explicitly distinguishes selected, full and reference-only scope. Existing commitments stay unchanged until deliberately revised. Record them once; map existing additions before trimming/removal. Foundation and adoption files moved into purpose-specific folders, and RES.md replaces START_HERE.md; update source paths with the approved revision. All 99 rule bodies/IDs remain intact, but applicability policy changed.

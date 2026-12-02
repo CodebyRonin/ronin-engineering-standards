@@ -44,6 +44,14 @@ Do not silently change an adopted rule's meaning under its original ID. Use the 
 
 Tool entry files point to the same entry file; they do not copy the whole standard. No particular stack, file naming scheme for the rest of the project, service, or full set of templates is required.
 
+## Keep customizations through updates
+
+Core updates compare the original RES source, your current version and the proposed update. **Merge is the default.** New changes affecting your customizations get one focused choice: compare, accept the merge, ignore the change, or explicitly overwrite that area.
+
+Accepted and ignored decisions are remembered until relevant content, dependencies or authority change. Your filled templates and project-owned rules are preserved. Keep the clean source and local additions distinguishable; modified rules remain identified as project policy.
+
+See [the update workflow](../workflows/res-updates.md) for exact choices and partial-update records. An updater must check current local edits before writing; it cannot rely only on the last saved decision.
+
 ## Verify the routing
 
 Read normal project authority, then the integration entry file. REMOVING/REMOVED stops RES-specific loading. Otherwise select relevant enabled rows and read their exact sources or rule sections. Do not traverse disabled modules from cross-links. Propose missing coverage before changing scope.

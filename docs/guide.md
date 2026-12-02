@@ -115,7 +115,11 @@ For enabled checks, setup records the time, timezone and where results appear, t
 
 Off disables both automatic methods. One-off checks remain available on request.
 
-An update check compares the upstream revision before reading a large amount of content. A new revision gets a relevant change review. Existing project rules remain in place until a specific upgrade is approved. Read [update checks](../workflows/res-updates.md) for failures, scheduling limitations and review behavior.
+An update check compares source metadata and relevant local fingerprints before reading detailed content. Updates target RES-owned components and merge by default, preserving project customizations.
+
+For changed areas, compare the clean source, current project version and incoming update. Review only new decisions: accept the merge, ignore the change, or explicitly overwrite the named area. Saved decisions remain valid while their content, dependencies and authority remain unchanged. A new repository commit alone does not require approval again.
+
+A scheduled check prepares a proposal; it does not apply it. An authorized update verifies affected changes and records per-area sources if only part was accepted. Read [update checks](../workflows/res-updates.md) for the exact process.
 
 ## Adapt it, extend it or leave
 

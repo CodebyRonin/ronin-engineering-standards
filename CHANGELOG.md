@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 — draft
+
+- Define updates as changes to recorded RES-owned components and exact integration sections. Preserve project-written rules, filled templates, application files and existing settings.
+- Compare the clean adopted source, current project content and incoming source. Propose a merge by default; show comparison, accept-merge, ignore and explicit scoped-overwrite choices.
+- Remember accepted and ignored decisions per area. Revalidate content, dependencies and authority; ask only about affected new decisions, grouped into one review. Overwrite permission never extends to different edits.
+- Add recovery, concurrent-edit checks and honest partial-update source records. Scheduled checks remain proposals, not automatic adoption.
+- Align governance, setup, customization, AI sessions and update templates. This changes update governance; existing installations need a verified baseline and decision record. All 99 numbered rules remain unchanged. MIT licensing and repository visibility are unchanged.
+
 ## 0.3.2 — draft
 
 - Link the README introduction directly to the standards catalog and explain that projects can adapt standards at any time.
