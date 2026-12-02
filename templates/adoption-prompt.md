@@ -15,6 +15,9 @@ project already has. Preserve its rules, versions and working practices.
 Keep one short project RES.md for confirmed choices, source paths,
 extensions and exact setup additions.
 
+Keep populated project records through updates, uninstalling and reinstalls.
+Never replace progress, decisions or test history with new templates.
+
 Connect each AI tool to the same project instructions and checkpoint.
 For shared work, record task ownership and verify a fresh agent can resume.
 

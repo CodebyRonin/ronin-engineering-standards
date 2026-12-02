@@ -4,6 +4,8 @@ This catalog helps you choose a starting document for the work at hand. Reuse ex
 
 A small T1 change can combine plan, review and handoff in one concise record. Keep evidence, approvals and exceptions accessible to reviewers.
 
+Once a template contains project work, it is a project record. RES updates, uninstalling and fresh reinstalls must preserve it; refresh blank reference templates separately. See [project-record protection](../workflows/res-updates.md#protect-project-records).
+
 | Template | Purpose |
 |---|---|
 | [Adoption prompt](adoption-prompt.md) | Short AI request to inspect RES and adapt project governance |

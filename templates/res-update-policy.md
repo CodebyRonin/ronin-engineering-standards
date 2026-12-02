@@ -22,6 +22,7 @@ Follow [RES update checks](../workflows/res-updates.md) when completing or using
 - Update decision authority: [who accepts changed areas; reuse valid existing approval]
 - Default update action: [MERGE; preserve project customizations; overwrite requires an explicit choice for the shown area]
 - Core ownership and clean source baseline: [link to RES.md and setup record; do not duplicate the inventory]
+- Protected project records / preservation evidence: [link to the existing index and relevant diff; exclude populated records from core replacement]
 - Review and recovery record: [existing comparison, patch or PR; exact inputs and authorized scope]
 - Schedule verification: [registered configuration read back, read-only trial result, evidence]
 - Scheduling state: [NOT CONFIGURED / CONFIGURED, RUN NOT VERIFIED / VERIFIED / OFF, VERIFIED / PAUSED / BLOCKED]
@@ -55,4 +56,4 @@ Link per-area source overrides from RES.md when only part of an update is applie
 - Actual verification / recovery result: [or NOT VERIFIED; do not imply a check-only task applied anything]
 - Next action / owner:
 
-Keep this record compact. Link earlier run evidence instead of duplicating history. Retain the last successful timestamp when a later attempt fails; a failed lookup does not establish that the project is current. PARTIAL means source revisions differ across areas; do not label the whole installation updated to the candidate. CURRENT describes source freshness, not compliance or absence of project customizations.
+Keep this record compact. Update its relevant fields without regenerating the filled record from a new template. Link earlier run evidence instead of duplicating history. Retain the last successful timestamp when a later attempt fails; a failed lookup does not establish that the project is current. PARTIAL means source revisions differ across areas; do not label the whole installation updated to the candidate. CURRENT describes source freshness, not compliance or absence of project customizations.

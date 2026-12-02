@@ -27,6 +27,9 @@ project already has. Preserve its rules, versions and working practices.
 Keep one short project RES.md for confirmed choices, source paths,
 extensions and exact setup additions.
 
+Keep populated project records through updates, uninstalling and reinstalls.
+Never replace progress, decisions or test history with new templates.
+
 Connect each AI tool to the same project instructions and checkpoint.
 For shared work, record task ownership and verify a fresh agent can resume.
 
@@ -102,6 +105,8 @@ Your choice is confirmed before a schedule is created. Off means no automatic ch
 
 Updates target RES-owned parts and **merge by default**, preserving your customizations. Compare the proposal, accept the merge, ignore a change, or explicitly overwrite the named area. Unchanged accepted or ignored decisions are remembered; only affected areas need review again. [How updates work](workflows/res-updates.md).
 
+**Your project's history stays yours.** Updates, uninstalling and fresh reinstalls preserve progress records, decisions, completed audits and test evidence—even when RES created their templates. Only identified RES details may change in shared files; new templates do not replace existing records. [What stays protected](workflows/res-updates.md#protect-project-records).
+
 ## Go deeper when you need to
 
 - **[Read the full guide](docs/guide.md)** — how the pieces fit together, versions, launch rules and efficient AI use.
@@ -114,7 +119,7 @@ You do not need to read the whole repository to begin.
 
 ## Status and licensing
 
-**Draft 0.5.0 · CodeByRonin**
+**Draft 0.5.1 · CodeByRonin**
 
 RES is being developed and reviewed. Each project chooses a specific saved version; updates are deliberate.
 
