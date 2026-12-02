@@ -6,7 +6,7 @@ These are practical procedures for applying the [standards](../standards/README.
 |---|---|
 | [Project assessment](project-assessment.md) | Aligning an idea with the creator and a feasible launch |
 | [New project](new-project.md) | Starting or adopting a project |
-| [RES update checks](res-updates.md) | Checking daily, weekly, monthly or manually and reviewing upgrades |
+| [RES update checks](res-updates.md) | Weekly checks by default, daily/monthly alternatives or Off, with reviewed upgrades |
 | [AI session](ai-session.md) | Starting, resuming or handing off efficient AI-assisted work |
 | [Feature development](feature-development.md) | Changing behavior or adding functionality |
 | [Bug fix](bug-fix.md) | Correcting a defect |

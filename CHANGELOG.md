@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2 — Draft
+
+- Makes update-check preference the first setup question, with Weekly as the default selection and explicit Off, daily and monthly choices. Existing preferences remain valid; silence does not activate a schedule.
+- Defines Off consistently across setup, policy, scheduler task and AI sessions: no automatic background or session-start checks, with one-off checks available on request.
+- Documents verification when disabling an existing matching job; preserves unrelated schedules. Earlier manual-only preferences map to Off without enabling checks.
+- No numbered control changes, automatic schedule installation, visibility change or licensing change.
+
 ## 0.2.1 — Draft
 
 - Leads README with a short copyable prompt authorizing appropriate local project-governance setup after reading a verified RES revision.

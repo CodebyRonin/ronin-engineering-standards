@@ -7,10 +7,11 @@ Use these fields in PROJECT.md or an existing policy record; create a separate f
 - Source repository: https://github.com/CodebyRonin/ronin-engineering-standards
 - Upstream ref/channel to check: [e.g. main; currently draft, not an accepted release]
 - Adopted RES version / full commit / local snapshot:
-- Cadence: [daily / weekly / monthly / manual; undecided means NOT CONFIGURED]
+- First setup question: [Weekly (default, recommended) / Off / daily or monthly; preserve an existing preference]
+- Confirmed cadence: [weekly / daily / monthly / off; no answer means NOT CONFIGURED, not automatic weekly activation]
 - Local time / timezone:
 - Weekly day or monthly date / short-month fallback, if applicable:
-- Mechanism: [background scheduler / due check at session start / manual]
+- Mechanism: [background scheduler / due check at session start / off]
 - Scheduler/tool and project/workspace:
 - Existing job reference / enabled state: [or N/A with reason]
 - Result destination and who reviews: [existing report, task or approved PR destination]
@@ -18,10 +19,10 @@ Use these fields in PROJECT.md or an existing policy record; create a separate f
 - Owner decision and scope / date:
 - Candidate adoption authority: [who approves a specific revision]
 - Schedule verification: [registered configuration read back, read-only trial result, evidence]
-- Scheduling state: [NOT CONFIGURED / CONFIGURED, RUN NOT VERIFIED / VERIFIED / PAUSED / BLOCKED]
+- Scheduling state: [NOT CONFIGURED / CONFIGURED, RUN NOT VERIFIED / VERIFIED / OFF, VERIFIED / PAUSED / BLOCKED]
 - Remaining setup action or limitation:
 
-A session-start check cannot run while no session is active. Manual means no background schedule. Keep a reusable task prompt with the scheduler, using the workflow's task text and the actual project/policy paths.
+A session-start check cannot run while no session is active. Off means no background or session-start checks; one-off checks remain available on request. Verify that any previously configured matching job is disabled before reporting OFF, VERIFIED. Map an existing manual-only preference to Off. Keep a reusable task prompt with the scheduler, using the workflow's task text and the actual project/policy paths.
 
 ## Latest check
 
@@ -32,7 +33,7 @@ A session-start check cannot run while no session is active. Manual means no bac
 - Result: [CURRENT / UPDATE AVAILABLE / REVIEW PENDING / DEFERRED / CHECK FAILED / NOT VERIFIED]
 - Last reported candidate / proposal link / owner decision:
 - Relevant impact, changed rules or remaining uncertainty:
-- Next scheduled or session-due time:
+- Next scheduled or session-due time: [none when Off]
 - Next action / owner:
 
 Keep this record compact. Link earlier run evidence instead of duplicating history. Retain the last successful timestamp when a later attempt fails; a failed lookup does not establish that the project is current.

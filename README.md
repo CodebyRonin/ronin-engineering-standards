@@ -10,22 +10,24 @@ Open your project's workspace in an AI coding tool and paste this:
 Add Ronin Engineering Standard (RES) to this project:
 https://github.com/CodebyRonin/ronin-engineering-standards
 
+First ask me: "Keep weekly RES update checks (recommended), turn them off, or choose daily/monthly?" Use weekly as the default selection. If I already gave a preference, use it without asking again. Wait for my answer before configuring checks; silence is not confirmation.
+
 Read its README, adoption guide and relevant templates from one verified revision. Inspect this project, then create or adapt the governance, AI instructions, shared project memory, launch plan and verification setup it needs. Preserve existing work and use one authoritative set of instructions.
 
 Align the setup with my vision and the project's risk. Pin the selected RES revision, identify any owner acceptance still needed, and make the local setup changes. Ask only for material decisions you cannot infer.
 
-Ask me how often to check for RES updates: daily, weekly, monthly or manually. Configure my choice using a supported scheduler if available; otherwise explain the limitation and offer checks when an AI session starts. Check for updates and prepare recommendations; keep the adopted rules unchanged until I approve an upgrade.
+If checks are on, confirm the timing and configure my choice using a supported scheduler if available; otherwise explain the limitation and offer checks when an AI session starts. Off means no automatic checks; I can still request a one-off check. For enabled checks, report updates and prepare recommendations; keep the adopted rules unchanged until I approve an upgrade.
 
 Verify the setup and report what changed, what is actually configured, and any gaps. Do not deploy, publish, change licensing or permissions, or overwrite unrelated work.
 ```
 
 The AI needs read access to RES and access to edit your project. If it cannot open GitHub, provide a local copy of a verified RES revision. It should report inaccessible sources rather than pretend it read them. The [setup guide](templates/adoption-prompt.md) explains the expected result.
 
-You can choose **daily, weekly or monthly** update checks, or **manual** checks. Setup confirms the time and timezone, where results appear, and whether a background schedule is actually active. Weekly is a useful starting choice; nothing is scheduled until you choose. New RES changes are proposed for review before your project adopts them. See [keeping RES current](workflows/res-updates.md).
+The first setup question offers **weekly checks by default**, **Off**, or a different cadence (**daily/monthly**). Nothing is scheduled until you confirm. Off disables automatic checks, including session-start checks; you can still request a one-off check. For enabled checks, setup confirms the time and timezone, where results appear, and whether a background schedule is actually active. New RES changes are proposed for review before your project adopts them. See [keeping RES current](workflows/res-updates.md).
 
 For the owner and users with permission to reuse RES; see [status and licensing](#status-and-licensing).
 
-**Version 0.2.1 · Draft for owner acceptance · CodeByRonin**
+**Version 0.2.2 · Draft for owner acceptance · CodeByRonin**
 
 RES helps you answer the questions that matter on a software project: What are we building? Where does this code belong? How will we prove it works? What should the AI remember? Who can approve a production release?
 
@@ -50,7 +52,7 @@ For CodeByRonin projects and other users with permission to reuse the materials,
 2. **Assess the idea and write the project's instructions.** Use the [project assessment](workflows/project-assessment.md) to agree the creator's vision, launch scope and next step. Start the product at `0.0.1` if no version exists; preserve existing versions. Start with [PROJECT.md](templates/PROJECT.md) for purpose, commands, risk and release rules, and [AGENTS.md](templates/AGENTS.md) for AI instructions. Fill in the blanks. Improve existing documents instead of creating competing copies.
 3. **Give the next session a short starting point.** Use [PROJECT_STATE.md](templates/PROJECT_STATE.md), or your existing handoff, for current work, decisions, evidence and the next step. Keep detailed records elsewhere and link to them.
 4. **Connect instructions to real checks.** Define which tests run during development and which are required before release. Set up the relevant CI and approval controls. Open a fresh AI session and verify that it finds the instructions and uses the documented commands.
-5. **Choose when to check for improvements.** Select daily, weekly, monthly or manual RES checks. Record and verify the chosen mechanism; review proposed updates before changing the project's pinned revision.
+5. **Choose when to check for improvements.** Confirm the default weekly checks, choose daily/monthly, or turn automatic checks off. Record and verify the chosen mechanism; review proposed updates before changing the project's pinned revision.
 
 The [adoption guide](ADOPTION.md) walks through the setup and where each file goes. The [copyable setup prompt](templates/adoption-prompt.md) lets an AI help you do it. It is a request for a setup task, not an automatic installer.
 
@@ -99,7 +101,7 @@ Before a production push, check the exact candidate, current evidence, deploymen
 |---|---|
 | [Idea assessment](workflows/project-assessment.md) | A practical route from the creator's vision to an agreed launch plan |
 | [Launch plan](templates/launch-plan.md) | Milestones, blockers, evidence and the final 1.0.0 decision |
-| [RES update checks](workflows/res-updates.md) | Daily, weekly, monthly or manual checks with reviewed upgrades |
+| [RES update checks](workflows/res-updates.md) | Weekly by default, daily/monthly alternatives, or Off; reviewed upgrades |
 | [Adoption guide](ADOPTION.md) | Steps for adding RES to a new or existing project |
 | [Principles](PRINCIPLES.md) | The engineering values behind decisions |
 | [Governance](GOVERNANCE.md) | Who decides, how risk changes the process, and how exceptions work |
