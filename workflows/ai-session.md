@@ -7,7 +7,8 @@ Use this routine when a person or coding agent starts, resumes or hands off proj
 1. Read project instructions and the contract. Identify the authorized task, workspace, branch, stop points and relevant standards. Check the current diff so existing work is not mistaken for your changes.
 2. Read the current checkpoint or newest handoff. Open linked decisions and relevant code as needed. Use targeted searches; avoid loading long transcripts, all historical handoffs or every module by default.
 3. Verify facts needed for the task. Before consequential actions, refresh branch/revision, checks, deployment target and authority from actual sources. Do not query every service or production environment for a routine local edit.
-4. State a short plan and completion criteria when warranted. Reuse established commands and solved environment notes after checking that they still apply.
+4. Follow the project's [RES update policy](res-updates.md), if configured. Run a due check at session start only when that mechanism is selected; do not duplicate an existing background job. Check metadata before loading changes and leave active governance unchanged pending an approved upgrade.
+5. State a short plan and completion criteria when warranted. Reuse established commands and solved environment notes after checking that they still apply.
 
 ## Keep three kinds of information distinct
 

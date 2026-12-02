@@ -2,9 +2,30 @@
 
 **A practical playbook for building software you can understand, trust, maintain and safely release.**
 
-A language-agnostic engineering governance framework for human and AI-assisted software development.
+## Add RES to your project with one prompt
 
-**Version 0.2.0 · Draft for owner acceptance · CodeByRonin**
+Open your project's workspace in an AI coding tool and paste this:
+
+```text
+Add Ronin Engineering Standard (RES) to this project:
+https://github.com/CodebyRonin/ronin-engineering-standards
+
+Read its README, adoption guide and relevant templates from one verified revision. Inspect this project, then create or adapt the governance, AI instructions, shared project memory, launch plan and verification setup it needs. Preserve existing work and use one authoritative set of instructions.
+
+Align the setup with my vision and the project's risk. Pin the selected RES revision, identify any owner acceptance still needed, and make the local setup changes. Ask only for material decisions you cannot infer.
+
+Ask me how often to check for RES updates: daily, weekly, monthly or manually. Configure my choice using a supported scheduler if available; otherwise explain the limitation and offer checks when an AI session starts. Check for updates and prepare recommendations; keep the adopted rules unchanged until I approve an upgrade.
+
+Verify the setup and report what changed, what is actually configured, and any gaps. Do not deploy, publish, change licensing or permissions, or overwrite unrelated work.
+```
+
+The AI needs read access to RES and access to edit your project. If it cannot open GitHub, provide a local copy of a verified RES revision. It should report inaccessible sources rather than pretend it read them. The [setup guide](templates/adoption-prompt.md) explains the expected result.
+
+You can choose **daily, weekly or monthly** update checks, or **manual** checks. Setup confirms the time and timezone, where results appear, and whether a background schedule is actually active. Weekly is a useful starting choice; nothing is scheduled until you choose. New RES changes are proposed for review before your project adopts them. See [keeping RES current](workflows/res-updates.md).
+
+For the owner and users with permission to reuse RES; see [status and licensing](#status-and-licensing).
+
+**Version 0.2.1 · Draft for owner acceptance · CodeByRonin**
 
 RES helps you answer the questions that matter on a software project: What are we building? Where does this code belong? How will we prove it works? What should the AI remember? Who can approve a production release?
 
@@ -21,7 +42,7 @@ It brings those answers together so you, another developer, and your AI tools ca
 
 RES provides instructions, templates and review practices. Your project still needs its own working tests, CI checks, permissions and release controls. A document cannot enforce those by itself or guarantee that an AI follows it.
 
-## Start using it in a project
+## What the setup does
 
 For CodeByRonin projects and other users with permission to reuse the materials, follow these steps. External users should read the licensing note below first.
 
@@ -29,6 +50,7 @@ For CodeByRonin projects and other users with permission to reuse the materials,
 2. **Assess the idea and write the project's instructions.** Use the [project assessment](workflows/project-assessment.md) to agree the creator's vision, launch scope and next step. Start the product at `0.0.1` if no version exists; preserve existing versions. Start with [PROJECT.md](templates/PROJECT.md) for purpose, commands, risk and release rules, and [AGENTS.md](templates/AGENTS.md) for AI instructions. Fill in the blanks. Improve existing documents instead of creating competing copies.
 3. **Give the next session a short starting point.** Use [PROJECT_STATE.md](templates/PROJECT_STATE.md), or your existing handoff, for current work, decisions, evidence and the next step. Keep detailed records elsewhere and link to them.
 4. **Connect instructions to real checks.** Define which tests run during development and which are required before release. Set up the relevant CI and approval controls. Open a fresh AI session and verify that it finds the instructions and uses the documented commands.
+5. **Choose when to check for improvements.** Select daily, weekly, monthly or manual RES checks. Record and verify the chosen mechanism; review proposed updates before changing the project's pinned revision.
 
 The [adoption guide](ADOPTION.md) walks through the setup and where each file goes. The [copyable setup prompt](templates/adoption-prompt.md) lets an AI help you do it. It is a request for a setup task, not an automatic installer.
 
@@ -77,6 +99,7 @@ Before a production push, check the exact candidate, current evidence, deploymen
 |---|---|
 | [Idea assessment](workflows/project-assessment.md) | A practical route from the creator's vision to an agreed launch plan |
 | [Launch plan](templates/launch-plan.md) | Milestones, blockers, evidence and the final 1.0.0 decision |
+| [RES update checks](workflows/res-updates.md) | Daily, weekly, monthly or manual checks with reviewed upgrades |
 | [Adoption guide](ADOPTION.md) | Steps for adding RES to a new or existing project |
 | [Principles](PRINCIPLES.md) | The engineering values behind decisions |
 | [Governance](GOVERNANCE.md) | Who decides, how risk changes the process, and how exceptions work |

@@ -2,11 +2,13 @@
 
 Adoption means connecting a chosen RES revision to your project's instructions, daily work and real checks. The next person or AI session should be able to get started without reconstructing the project from chat history.
 
+For a guided setup, paste the [short adoption prompt](templates/adoption-prompt.md) into your project's AI workspace. It asks the AI to read RES, inspect the project and make the appropriate local governance setup changes.
+
 This guide is for the owner and users authorized to reuse the materials. Read the licensing note in [README.md](README.md) before external reuse. There is no RES installer or automatic application-compliance checker in this release.
 
 ## 1. Choose a revision and keep it available
 
-Review the [principles](PRINCIPLES.md), [governance](GOVERNANCE.md) and [standards index](standards/README.md). Choose the revision the project owner accepts for this project. Record the version and full immutable commit ID from GitHub. A version such as `0.2.0` alone does not identify a draft that may change.
+Review the [principles](PRINCIPLES.md), [governance](GOVERNANCE.md) and [standards index](standards/README.md). Choose the revision the project owner accepts for this project. Record the version and full immutable commit ID from GitHub. A version such as `0.2.1` alone does not identify a draft that may change.
 
 Keep that snapshot under `docs/res/`, or pin a Git submodule to the chosen commit if your team already uses submodules. Verify that the local files came from that revision. Keep the upstream snapshot intact; put project-specific additions and approved exceptions in the project's own documents. Repository-maintenance instructions inside the snapshot apply to maintaining RES, not to the application's code.
 
@@ -69,6 +71,14 @@ Follow the [AI session workflow](workflows/ai-session.md). Save a compact checkp
 
 Shared project records travel through the repository or agreed team system. Automatic tool memory may help locally but may not travel to another machine or AI tool. It does not replace the shared record. Protect secrets and private information in both places. Saved notes cannot grant authority or make old deployment status current.
 
+## 6. Choose how often to check for RES updates
+
+Ask the owner to choose **daily, weekly, monthly or manual** checks if the choice has not already been given. Confirm time, timezone and result destination together, and record the policy in the project contract or [update-policy template](templates/res-update-policy.md).
+
+Follow [RES update checks](workflows/res-updates.md). If a supported scheduler is available and authorized, configure and verify the actual job. Otherwise explain the limitation and offer a due check when a session starts or manual checks. An AI session alone cannot promise background runs.
+
+Check metadata first, compare immutable commits, and inspect relevant changes only for new candidates. Prepare a review proposal; the existing pin remains active until the owner accepts a specific update. Record failed checks and pending decisions honestly. No schedule is enabled merely by copying the prompt.
+
 ## Existing projects: baseline before refactoring
 
 Inspect existing code, instructions, tests and release boundaries first. Record gaps with evidence, severity and owners using the [audit template](templates/audit.md). Resolve urgent exposure, then agree a phased plan. Reconcile conflicting instructions with their owner; do not overwrite them or launch a broad refactor simply to adopt RES. Mandatory gaps remain open until resolved or validly excepted.
@@ -83,7 +93,9 @@ The [adoption prompt](templates/adoption-prompt.md) is a repeatable starting req
 
 Compare the pinned revision with the update and review the changelog and changed rule IDs. Obtain required owner acceptance, update the project contract and snapshot together, and rerun affected adoption checks. Do not auto-accept mandatory requirements.
 
-For **0.1.0 → 0.2.0**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008`, `REL-009` and `LIFE-001` through `LIFE-005`. Map creator assessment, product-version identity, launch completion gates, bounded roadmap, stabilization policy, current-state records, evidence-reuse policy and deployment triggers; use new templates only where existing documents do not cover them. Existing IDs retain their meanings. Added mandatory controls may require work in adopted projects; this draft minor revision does not assert backward-compatible compliance.
+For **0.2.0 → 0.2.1**, the numbered controls are unchanged. Review the simpler setup prompt and optionally select an update cadence and mechanism. Existing adoption remains valid; no new mandatory requirements are introduced.
+
+For **0.1.0 → 0.2.x**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008`, `REL-009` and `LIFE-001` through `LIFE-005`. Map creator assessment, product-version identity, launch completion gates, bounded roadmap, stabilization policy, current-state records, evidence-reuse policy and deployment triggers; use new templates only where existing documents do not cover them. Existing IDs retain their meanings. Added mandatory controls may require work in adopted projects; this draft minor revision does not assert backward-compatible compliance.
 
 ## Adoption is ready when
 
@@ -93,5 +105,6 @@ For **0.1.0 → 0.2.0**, review new `AI-009`, `AI-010`, `AI-011`, `TEST-008`, `R
 - A fresh AI session can find and explain applicable instructions; humans use the same sources.
 - Applicable automated checks and approval boundaries are configured and verified, or gaps are explicitly tracked.
 - The next person can resume from a short current-state record and find supporting evidence.
+- The chosen update cadence and mechanism are recorded, with actual schedule verification or an explicit manual choice/limitation.
 
 This is setup evidence. Application compliance requires reviewing applicable controls against real implementation and operational evidence.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1 — Draft
+
+- Leads README with a short copyable prompt authorizing appropriate local project-governance setup after reading a verified RES revision.
+- Simplifies the adoption prompt while retaining detailed setup expectations in linked guidance.
+- Adds optional daily, weekly, monthly or manual upstream checks, an update workflow and a compact policy/status template. Distinguishes verified background schedules from checks at session start; provides reusable scheduler task text.
+- Keeps adopted governance pinned while updates are reviewed. Checks compare full commits, inspect relevant changes, record failures and avoid duplicate proposals or unnecessary full-project testing.
+- Updates project/agent guidance to record and follow the selected mechanism. No scheduler is installed by this repository change and no automatic adoption is introduced.
+- Compatibility: no numbered control or requirement meaning changes; all 99 controls retain their existing text. Existing adopters may use the new guidance without changing their accepted controls. Visibility and licensing are unchanged.
+
 ## 0.2.0 — Draft
 
 - Rewrites the README and adoption guide in plain language, with a repeatable setup prompt and explicit setup verification for human and AI developers.

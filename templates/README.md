@@ -4,7 +4,8 @@ Copy and complete only the artifacts relevant to the project/change. A small T1 
 
 | Template | Purpose |
 |---|---|
-| [Adoption prompt](adoption-prompt.md) | Copyable AI request to set up a new or existing project |
+| [Adoption prompt](adoption-prompt.md) | Short AI request to inspect RES and adapt project governance |
+| [RES update policy](res-update-policy.md) | Cadence, verified scheduling mechanism and compact check status |
 | [Project assessment](project-assessment.md) | Creator vision, feasibility, launch scope and next-step decisions |
 | [Launch plan](launch-plan.md) | Ordered milestones, gates, blockers and the final 1.0.0 decision |
 | [PROJECT.md](PROJECT.md) | Project adoption contract |
