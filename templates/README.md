@@ -4,7 +4,10 @@ Copy and complete only the artifacts relevant to the project/change. A small T1 
 
 | Template | Purpose |
 |---|---|
+| [Adoption prompt](adoption-prompt.md) | Copyable AI request to set up a new or existing project |
 | [PROJECT.md](PROJECT.md) | Project adoption contract |
+| [PROJECT_STATE.md](PROJECT_STATE.md) | Compact current checkpoint when no equivalent already exists |
+| [Verification plan](verification-plan.md) | Actual checks, evidence reuse, invalidation and completion |
 | [AGENTS.md](AGENTS.md) | Consuming project's agent instructions |
 | [CLAUDE.md](CLAUDE.md) | Optional Claude entry point |
 | [Copilot instructions](.github/copilot-instructions.md) | Optional Copilot adapter |

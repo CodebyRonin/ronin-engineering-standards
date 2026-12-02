@@ -18,6 +18,8 @@ REQUIRED = (
     'standards/README.md', 'workflows/README.md', 'profiles/README.md',
     'templates/README.md', 'templates/PROJECT.md', 'templates/AGENTS.md',
     'templates/audit.md', 'templates/exception.md', 'examples/README.md',
+    'templates/PROJECT_STATE.md', 'templates/verification-plan.md',
+    'templates/adoption-prompt.md', 'workflows/ai-session.md',
 )
 
 

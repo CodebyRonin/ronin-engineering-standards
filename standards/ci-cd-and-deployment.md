@@ -49,3 +49,9 @@ Choose production-parity matrices and risk-based jobs; use safe caching and chan
 Serialize conflicting deployments/migrations or use appropriate coordination; prevent untrusted code from receiving privileged production credentials.
 
 **Evidence:** Workflow concurrency and permission checks.
+
+## REL-009 — MUST — Verify automatic release effects
+
+Before a push, merge or workflow invocation that may affect a shared environment, inspect the applicable triggers, selected branch or revision, destination and resulting operations. Confirm authority covers those effects, including automatic staging or production deployment; repository write access and passing CI do not supply release authority. If effects or authorization are unclear, pause that action while continuing safe independent work.
+
+**Evidence:** Branch/workflow trigger map, selected candidate and target, and scoped release authority.

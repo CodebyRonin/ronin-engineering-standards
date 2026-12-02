@@ -1,3 +1,5 @@
 # Claude Code project entry point
 
-Read the root `AGENTS.md` and `PROJECT.md`, then the adopted local RES revision and relevant standards referenced there. Follow the same project controls and approval boundaries. Do not maintain a separate copy of normative rules here. If required instructions are unavailable, report that limitation before making claims of compliance.
+@AGENTS.md
+
+Use the root AGENTS.md as the shared project instructions. It identifies PROJECT.md, the adopted RES revision, current-state record and verification policy. Read relevant linked sources as needed; do not duplicate rules or full history here. Verify this adapter loads in the actual Claude Code session. Report inaccessible essential instructions.

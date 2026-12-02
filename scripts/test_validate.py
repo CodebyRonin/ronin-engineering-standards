@@ -50,12 +50,19 @@ class ValidationTests(unittest.TestCase):
         self.assert_error('invalid local link missing.md')
 
     def test_invalid_version(self):
-        self.change('VERSION', '0.1.0', 'draft')
+        self.change('VERSION', (self.root / 'VERSION').read_text(encoding='utf-8').strip(), 'draft')
         self.assert_error('Invalid VERSION')
 
     def test_missing_changelog_version(self):
-        self.change('VERSION', '0.1.0', '0.1.1')
+        self.change('VERSION', (self.root / 'VERSION').read_text(encoding='utf-8').strip(), '999999.0.0')
         self.assert_error('CHANGELOG.md has no entry')
+
+    def test_matching_future_version(self):
+        current = (self.root / 'VERSION').read_text(encoding='utf-8').strip()
+        self.change('VERSION', current, '999999.0.0')
+        self.change('CHANGELOG.md', f'## {current}', '## 999999.0.0')
+        errors, _ = validate(self.root)
+        self.assertEqual(errors, [])
 
     def test_missing_required_file(self):
         (self.root / 'GOVERNANCE.md').unlink()

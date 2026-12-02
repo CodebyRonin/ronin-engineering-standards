@@ -43,3 +43,9 @@ Do not test against production, real payment methods or sensitive live data with
 Control time, randomness and external dependencies where appropriate; investigate flaky tests rather than retrying until green.
 
 **Evidence:** Failure analysis and test design.
+
+## TEST-008 — MUST — Traceable evidence reuse
+
+When reusing verification evidence instead of executing a check again, establish that project policy permits reuse and that it covers the candidate's relevant code, dependencies, test logic, configuration, environment and required freshness. Record the original revision or artifact, check, environment, time, outcome, evidence source and applicability rationale. Rerun affected checks when inputs change, findings invalidate the result or coverage is uncertain; otherwise report NOT VERIFIED. Required candidate and release gates remain mandatory unless approved policy explicitly accepts traceably equivalent evidence. A cached result or skipped job alone is not a pass.
+
+**Evidence:** Verification plan and candidate-to-evidence comparison with invalidation decisions.
