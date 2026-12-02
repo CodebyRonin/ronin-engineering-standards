@@ -4,29 +4,35 @@ Use this after adoption or as part of setup. It implements the deliberate-upgrad
 
 ## Choose a cadence and mechanism
 
-Ask the owner to choose a cadence, unless the task already specifies one:
+Make the update preference the **first setup question**, unless the owner already specified it:
+
+> Keep weekly RES update checks (recommended), turn them off, or choose daily/monthly?
+
+Present Weekly as the default selection. Wait for an answer before configuring checks; a preselected option or silence is not confirmation. Preserve an existing choice and do not repeatedly ask someone who selected Off.
 
 | Choice | When to check |
 |---|---|
+| Weekly — default, recommended | Once per week on the agreed day and time after confirmation |
+| Off | No automatic checks; one-off checks only when requested |
 | Daily | Once per day at the agreed time |
-| Weekly | Once per week on the agreed day and time |
 | Monthly | Once per calendar month on the agreed date and time |
-| Manual | Only when requested; no background job |
 
-Record timezone and result destination. For a monthly date that some months lack, agree an explicit fallback such as that month's last day. Weekly is a starting suggestion, not automatic consent.
+For enabled checks, record timezone and result destination. For a monthly date that some months lack, agree an explicit fallback such as that month's last day. An earlier manual-only preference means Off; this guidance does not change existing project settings.
 
 Record the choice in `PROJECT.md` or an existing policy record using [this template](../templates/res-update-policy.md). Keep one configuration and one small status record rather than duplicating them across AI adapters.
 
-There are two execution mechanisms:
+When Off is selected, skip automatic checks and record no next-due time. If switching off an existing setup, identify the project's matching update job, pause or remove it within the owner's requested scope, disable session-start checks, and verify the result. Preserve unrelated jobs. Report a blocked disable action rather than claiming checks are off. One-off checks remain available on explicit request.
+
+For enabled checks, there are two execution mechanisms:
 
 - **Background schedule:** configure a supported scheduler in the project's actual AI tool, CI or automation service within the requested authority. Inspect existing jobs first. Register the selected recurrence, timezone, working directory and result destination. Verify it by reading back the registered job and running one authorized read-only check. Record the job reference, enabled state and verification separately from the next scheduled run. Reading documentation or writing a workflow file alone does not demonstrate an active schedule.
-- **Check when a session starts:** if no background scheduler is available, explain that limitation and obtain the owner's choice of this fallback or manual checks. On a new AI session, compare the saved next-due time with the current time; run one check when overdue. It cannot run while no session is active. Do not present it as a background daily, weekly or monthly service.
+- **Check when a session starts:** if no background scheduler is available, explain that limitation and obtain the owner's choice of this fallback or Off. On a new AI session, compare the saved next-due time with the current time; run one check when overdue. It cannot run while no session is active. Do not present it as a background daily, weekly or monthly service.
 
 Use the platform's current scheduling capabilities. If it needs additional credentials, permissions, payment or a shared-repository change outside scope, prepare the concrete setup and report the missing step. Do not invent a capability or silently substitute another cadence. Scheduled services may be delayed or paused; an expected time is not evidence that a check ran.
 
 ## Make the check small and useful
 
-1. Read the project's adopted RES full commit, selected upstream source/ref and update policy. The canonical source is `https://github.com/CodebyRonin/ronin-engineering-standards`. The current draft can be checked against `main`; record that this is draft guidance. Do not silently switch to a fork or another update channel.
+1. Check the recorded preference first. If Off and this is not an explicitly requested one-off check, stop without contacting upstream; an old scheduled invocation does not override Off. Otherwise read the project's adopted RES full commit, selected upstream source/ref and update policy. The canonical source is `https://github.com/CodebyRonin/ronin-engineering-standards`. The current draft can be checked against `main`; record that this is draft guidance. Do not silently switch to a fork or another update channel.
 2. Fetch only enough metadata to resolve the selected upstream ref to a full commit. Compare the commit with the adopted revision and the last checked/reported candidate. A draft may change without its VERSION changing, so compare commits, not just version labels.
 3. If upstream equals the adopted revision, record CURRENT with the checked ref, commit and time. If it is a candidate already reviewed or awaiting review, report that state and avoid re-reading the whole repository, opening duplicate PRs or repeatedly requesting the same decision.
 4. For a new candidate, inspect the changelog, changed rules, relevant templates and migration notes at that exact commit. Assess applicability against the project's current instructions. Summarize changed IDs/obligations, useful guidance, conflicts, required work and evidence to rerun. A changed commit does not necessarily change governance.
@@ -46,7 +52,7 @@ After acceptance, follow [Upgrade deliberately](../ADOPTION.md#upgrade-deliberat
 Adapt the project and policy locations before registering this task. The cadence belongs in the scheduler configuration; writing it in a prompt alone does not schedule anything.
 
 ```text
-Check this project's adopted RES revision for upstream updates using its recorded RES update policy. Read the project's actual instructions, policy and last check first.
+Check this project's adopted RES revision for upstream updates using its recorded RES update policy. Read the project's actual instructions, policy and last check first. If checks are Off, stop without an upstream lookup unless the owner explicitly requested this one-off check.
 
 Resolve the configured trusted upstream ref to a full commit. Compare it with the adopted revision and last reported candidate. If unchanged, record a short status and stop. For a new candidate, inspect only the changelog, relevant changed rules/templates and migration notes at that exact commit.
 

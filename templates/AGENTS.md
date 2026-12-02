@@ -6,7 +6,7 @@ This project adopts Ronin Engineering Standard (RES) at [version and immutable c
 
 - Read the adopted constitution, governance, relevant numbered standards and project-specific controls. Inspect current status, existing implementation, tests and relevant docs. If essential context is unavailable, report the blocker and do not claim compliance.
 - Read the latest current-state/handoff entry identified in `PROJECT.md`, then open relevant source files and decisions. Do not load the full historical log by default. Verify volatile facts before consequential actions; a saved note does not establish current authority or deployment state.
-- Follow the recorded RES update policy. For session-start checks, run one bounded check only when due; report access failures. A link or saved preference is not a background schedule. Propose changes without modifying the adopted rules or pin until the specific upgrade is approved.
+- Follow the recorded RES update policy. Off disables automatic checks; run a one-off check only when requested. Preserve existing choices. For enabled session-start checks, run one bounded check only when due; report access failures. A link or saved preference is not a background schedule. Propose changes without modifying the adopted rules or pin until the specific upgrade is approved.
 - Verify requested scope and target environment. For consequential work, state acceptance criteria, plan, impact, verification and rollback/recovery approach.
 - Follow applicable MUST requirements. Document justified SHOULD deviations and obtain valid approval for any permitted MUST exception; no self-approval. Escalate material conflicts or missing authority.
 
