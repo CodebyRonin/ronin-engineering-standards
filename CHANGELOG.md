@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.2 — draft
+
+- Link the README introduction directly to the standards catalog and explain that projects can adapt standards at any time.
+- Add a concise customization sequence: choose, explain, confirm, update and verify. Reuse existing project authority and records, distinguish local rules, and keep changes readable for people and AI.
+- Make the purpose explicit: prevent careless AI-generated code and rushed, unreviewed projects. Welcome community ideas, suggestions, clearer wording and practical examples in the README and contribution guide.
+- Add the owner-selected MIT License for RES standards, documentation, templates and supporting code. Update reuse and contribution guidance, preserve notices in copied material, and leave consuming projects' own licenses unchanged.
+- Keep all 99 numbered rules, repository visibility and setup defaults unchanged.
+
 ## 0.3.1 — draft
 
 - Review all 78 repository files for clarity. Simplify instruction text across the foundation, standards, workflows, profiles, templates and guides. Explain technical terms where needed and use short action sequences with explicit conditions.

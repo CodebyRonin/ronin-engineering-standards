@@ -147,4 +147,4 @@ python -m unittest discover -s scripts -p 'test_*.py'
 
 [GitHub Actions](https://github.com/CodebyRonin/ronin-engineering-standards/actions/workflows/validate.yml) checks repository structure, rule IDs, version consistency and local Markdown paths. These checks do not certify an application's compliance, prove every AI tool loads instructions, or measure token savings.
 
-RES remains a draft for owner acceptance. See the [status and licensing note](../README.md#status-and-licensing) before external reuse.
+RES remains a draft for owner acceptance and is available under the [MIT License](../LICENSE). Keep its notice with copied RES material; see [status and licensing](../README.md#status-and-licensing).

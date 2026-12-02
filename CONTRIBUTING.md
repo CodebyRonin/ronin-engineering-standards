@@ -1,6 +1,12 @@
 # Contributing
 
-CodeByRonin maintains this draft. Start with [governance](foundation/governance.md) and the [maintenance guide](docs/maintaining.md).
+**Ideas, suggestions and constructive feedback are welcome.** RES is built in public to help people avoid careless AI-generated code and rushed, unreviewed projects. It should grow through practical experience.
+
+You can help by reporting unclear instructions, suggesting a missing practice, simplifying unnecessary process, or sharing an example of what worked. You do not need to write code or be an expert.
+
+[Open an issue](https://github.com/CodebyRonin/ronin-engineering-standards/issues/new) with the problem or idea, why it matters and a useful example if you have one. Keep private project information out of public reports.
+
+CodeByRonin maintains this draft. For a proposed change, use [governance](foundation/governance.md) and the [maintenance guide](docs/maintaining.md). RES uses the [MIT License](LICENSE). Submit contributions for inclusion under MIT, and share only work you have the right to contribute. Contributors keep ownership of their work.
 
 For a focused issue or pull request:
 1. Explain the problem and the result you want.

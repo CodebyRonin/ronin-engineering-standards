@@ -2,6 +2,8 @@
 
 [Back to the overview](../README.md)
 
+RES's [MIT License](../LICENSE) allows reuse and adaptation, including commercial use. Keep its copyright and license notice with copies or substantial portions.
+
 Use one small **RES.md** as the integration's entry point. It lists enabled parts and points to existing project rules. The AI reads that file, then only relevant enabled sources.
 
 ## Installed or reference-only
@@ -19,6 +21,20 @@ Use the [catalog](../standards/README.md) to see module names without loading th
 A selected rule keeps its meaning. Omitted rules are outside RES scope, not automatically passed or N/A. Check necessary dependencies and independent project obligations; report gaps instead of silently enabling other modules. See [governance](../foundation/governance.md#choose-the-adoption-scope).
 
 Keep exact source paths and the revision they came from for selected copies. Leave project additions outside upstream files. Existing full snapshots can stay without enabling everything; trimming them is a deliberate owned-file change.
+
+## Adapt the standards at any time
+
+Your project's needs can change. You can add, remove or adapt standards at any stage, using the project's existing decision authority.
+
+**Choose → explain → confirm → update → verify.**
+
+1. **Choose** the rule or part to change and the project need it should serve.
+2. **Explain** the change briefly: when it applies, what to do, why it helps and how to check the result. Note important effects on other rules or safeguards.
+3. **Confirm** it under the project's existing authority. Reuse approval already given for that exact change; an AI cannot approve its own exception or silently change the agreed scope.
+4. **Update** the existing project-owned rule and RES.md references together. Give new or changed local rules their own IDs, as described below. Keep one current instruction instead of competing copies.
+5. **Verify** affected instructions, links and checks. Record the actual result and any remaining gaps in the existing change record.
+
+Keep the record as short as the change allows. Use plain language and explain necessary technical terms. Preserve independent obligations and report custom rules as project policy; do not describe a changed rule as unchanged RES compliance.
 
 ## Extend without duplicating
 
@@ -38,4 +54,4 @@ Ask the actual AI tool to identify enabled parts and sources used for a sample t
 
 As setup changes files, instruction sections or external jobs, record their exact location, ownership and baseline in RES.md's additions table. Keep detailed evidence in the existing diff. Do not store secrets.
 
-Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working. Reuse and distribution rights are separate; [licensing](../README.md#status-and-licensing) is unchanged.
+Users can disable selected parts or [remove RES](removing-res.md). The removal prompt offers an optional assessment of what the AI needs to keep working. Retain the MIT notice for any RES material kept in the project.
