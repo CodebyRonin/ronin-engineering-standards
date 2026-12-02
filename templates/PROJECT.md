@@ -1,6 +1,6 @@
 # Project contract
 
-> Complete placeholders before adoption. Use `N/A � reason` when a field genuinely does not apply.
+> Complete placeholders before adoption. Use `N/A — reason` when a field genuinely does not apply.
 
 - Project / purpose: [name, users, problem, success criteria]
 - Accountable owner / release authority: [names or roles]

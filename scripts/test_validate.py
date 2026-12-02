@@ -42,7 +42,7 @@ class ValidationTests(unittest.TestCase):
         self.assert_error('missing evidence guidance')
 
     def test_malformed_heading(self):
-        self.change('standards/security.md', 'SEC-001 � MUST', 'SEC-001 � REQUIRED')
+        self.change('standards/security.md', 'SEC-001 — MUST', 'SEC-001 — REQUIRED')
         self.assert_error('malformed or missing rule heading')
 
     def test_broken_link(self):

@@ -1,4 +1,4 @@
-# ADR � [number and title]
+# ADR — [number and title]
 
 - Status: Proposed / Accepted / Superseded / Rejected
 - Date / decision owner / approval evidence:

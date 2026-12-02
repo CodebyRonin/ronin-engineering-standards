@@ -2,7 +2,7 @@
 
 A language-agnostic engineering governance framework for human and AI-assisted software development.
 
-**Version 0.1.0 � Draft for owner acceptance � CodeByRonin**
+**Version 0.1.0 · Draft for owner acceptance · CodeByRonin**
 
 Build useful software responsibly, deliberately and with evidence. RES is a language-independent development standard for humans and AI agents. It governs how work is designed, implemented, verified, shipped and maintained; it is not an application runtime, a certification or a substitute for engineering judgment.
 

@@ -12,9 +12,9 @@ Only the headings in `standards/` with stable rule IDs are canonical controls. W
 
 | Tier | Typical impact | Delivery expectations |
 |---|---|---|
-| T1 � Lightweight | Local disposable utility, limited data and no external trust boundary | Minimal project contract, targeted checks, basic rollback and concise evidence |
-| T2 � Operational | Maintained internal tool, public site or hosted service | Document architecture, tests, change review, CI or equivalent gates, representative acceptance and recovery plan |
-| T3 � High impact | Payments, sensitive data, privileged access, irreversible actions or critical business operations | Explicit risk assessment, threat modeling, appropriate independent review, production-like acceptance, tested recovery and owner release approval |
+| T1 — Lightweight | Local disposable utility, limited data and no external trust boundary | Minimal project contract, targeted checks, basic rollback and concise evidence |
+| T2 — Operational | Maintained internal tool, public site or hosted service | Document architecture, tests, change review, CI or equivalent gates, representative acceptance and recovery plan |
+| T3 — High impact | Payments, sensitive data, privileged access, irreversible actions or critical business operations | Explicit risk assessment, threat modeling, appropriate independent review, production-like acceptance, tested recovery and owner release approval |
 
 Select the highest applicable tier. Reassess if scope, exposure, permissions or data change. A small application with sensitive data is not T1 merely because it has few lines. Tiers adjust the implementation and evidence burden, not the applicability of mandatory controls. Existing projects may adopt a phased baseline, but open applicable MUST failures are not conformant. Do not delay action on critical exposure simply because a baseline exists.
 

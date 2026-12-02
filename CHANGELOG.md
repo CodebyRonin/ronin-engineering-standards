@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 � Draft
+## 0.1.0 — Draft
 
 - Introduces constitution, governance, risk tiers, stable control IDs and evidence-based audit states.
 - Establishes core engineering controls spanning architecture, quality, security, privacy, APIs, operations, dependencies, testing, version control, delivery, cost, UX, documentation and AI accountability.

@@ -1,6 +1,6 @@
 # Release checklist
 
-Candidate commit/artifact: [ ] � Target: [ ] � Owner: [ ] � Risk tier: [ ]
+Candidate commit/artifact: [ ] · Target: [ ] · Owner: [ ] · Risk tier: [ ]
 
 For each item record PASS, FAIL, NOT VERIFIED or justified N/A, plus evidence; valid waivers are EXCEPTION with the approval link.
 

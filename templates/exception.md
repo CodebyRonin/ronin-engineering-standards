@@ -1,4 +1,4 @@
-# Exception � [identifier]
+# Exception — [identifier]
 
 - Exact RES version, revision and rule ID:
 - Requirement and limited affected scope:

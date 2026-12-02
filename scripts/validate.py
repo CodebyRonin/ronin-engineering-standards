@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-RULE = re.compile(r'^## ([A-Z]+-[0-9]{3}) � (MUST|SHOULD|MAY) � (\S.*)$', re.M)
+RULE = re.compile(r'^## ([A-Z]+-[0-9]{3}) — (MUST|SHOULD|MAY) — (\S.*)$', re.M)
 INDEX = re.compile(r'^\| \[[^\]]+\]\(([^)]+)\) \| `([A-Z]+)` \| (\d+) \|$', re.M)
 LINK = re.compile(r'(?<!!)\[[^\]\n]+\]\(([^\s)]+)\)')
 VERSION = re.compile(r'(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)')
