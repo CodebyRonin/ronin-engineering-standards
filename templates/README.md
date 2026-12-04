@@ -8,7 +8,7 @@ Once a template contains project work, it is a project record. RES updates, unin
 
 | Template | Purpose |
 |---|---|
-| [Adoption prompt](adoption-prompt.md) | Short AI request to inspect RES and adapt project governance |
+| [Adoption prompt](adoption-prompt.md) | Short AI request to agree a plan and guide new or existing project setup |
 | [RES update policy](res-update-policy.md) | Update frequency, verified scheduling method and compact check status |
 | [Project assessment](project-assessment.md) | New-project assessment or existing-project current state and gaps |
 | [Launch plan](launch-plan.md) | Ordered milestones, gates, blockers and the final 1.0.0 decision |
