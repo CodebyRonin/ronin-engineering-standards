@@ -2,6 +2,8 @@
 
 This guide explains how to add RES to a new or existing project while preserving what already works. Start at [RES.md](../RES.md) or use the [setup prompt](../templates/adoption-prompt.md); follow the steps here for the setup details.
 
+Only have an idea or need help with the basics? Start with [the beginner guide](getting-started.md) to agree a first version, then [GitHub basics](github-basics.md) if you need a project home. Preliminary planning uses RES as a reference; it does not activate rules or a schedule. If the plan and tools already exist, continue here without repeating them.
+
 ## 1. Identify what already exists
 
 Ask two setup questions, in this order:
@@ -92,6 +94,8 @@ Follow the [update workflow](../workflows/res-updates.md). Compare the clean ado
 Offer a focused comparison and accept-merge, ignore or explicit scoped-overwrite choices where a new update affects project customizations. Reuse saved decisions when the area's inputs and authority are unchanged. Group new decisions into one review rather than asking again about every file.
 
 Apply accepted results with recovery and affected checks. Record per-area source revisions if some updates were ignored; do not advance the shared source or claim a full update inaccurately. Preserve independent project policy and release history. Do not automatically enable new modules.
+
+- **0.5.x → 0.6.0:** a shorter README and optional beginner/GitHub guides make the path from idea to first useful version easier to follow. Existing projects skip completed planning and setup. All 99 numbered rules and existing scope, update choices, project records, versions and permissions remain unchanged. GitHub is a suggested walkthrough, not a new RES requirement.
 
 - **0.5.0 → 0.5.1:** clarify existing preservation requirements for populated project records during updates, uninstalling and fresh reinstalls. Check current ownership rather than treating old install manifests as deletion authority. Reuse records and change only identified RES metadata or a factual maintenance note. This guidance does not itself modify installed projects or prove their records were preserved; all 99 numbered rules remain unchanged.
 

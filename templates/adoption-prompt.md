@@ -1,43 +1,31 @@
-# Add RES to a project
+# Plan and start a project with RES
 
-This prompt asks an AI coding tool to help add RES to your project. Paste it into the intended project's workspace. It permits local setup within existing restrictions, not publication, deployment or changes to the project's own license.
+This prompt helps a person or AI turn an idea into an agreed plan and the setup it needs. Use it for a new idea or an existing project; existing work stays in place. It requests planning and scoped local setup, not publication, deployment or changes to the project's license.
 
 ```text
-Help this project use RES:
+Help me plan and start my project using RES:
 https://github.com/CodebyRonin/ronin-engineering-standards
 
-First ask: use full RES as provided (recommended), or choose only parts?
-Then ask: weekly update checks (recommended), Off, or daily/monthly?
-Keep choices I already made. Wait for my answers before activating them.
+My idea or existing project: [describe it in a sentence or two]
 
-Start at RES.md from one verified source revision. Inspect what this
-project already has. Preserve its rules, versions and working practices.
-Keep one short project RES.md for confirmed choices, source paths,
-extensions and exact setup additions.
-
-Keep populated project records through updates, uninstalling and reinstalls.
-Never replace progress, decisions or test history with new templates.
-
-Connect each AI tool to the same project instructions and checkpoint.
-For shared work, record task ownership and verify a fresh agent can resume.
-
-Read only included parts relevant to the task, even with full RES.
-Use local copies or referenced sources. Add only the setup this project
-needs. Make instructions clear for humans and AI: say when they apply,
-what to do and how to check the result. Explain necessary technical terms.
-
-Verify what works and report the revision, changes and gaps.
-Do not deploy, publish, change permissions or licensing, or overwrite
-unrelated work.
+Start at RES.md, then use docs/getting-started.md to guide me.
+Ask one useful question at a time. Help me agree on the first useful
+version and a short plan before coding. Preserve existing project work.
+Explain setup as we need it, including GitHub if I am new to it.
+Follow RES's setup choices and the standards we adopt.
+Finish with the agreed plan, anything still undecided and one next step.
+Do not publish or deploy without my authorization.
 ```
 
-The agent begins with [RES.md](../RES.md), then reads setup details relevant to the observed project. Use the same source commit for all RES files. If access is unavailable, report it and use a verified local copy; never claim inaccessible material was read.
+Start at [RES.md](../RES.md) using one verified source commit. For a new builder, use [the beginner guide](../docs/getting-started.md); for a project with an agreed plan and working tools, go to [adoption details](../docs/adoption.md) and skip completed stages. If the source is inaccessible, report that and use a verified local copy; do not claim unread instructions were followed.
 
-Keep selections in one entry file. Track exact setup additions for removal, and do not automatically load disabled modules or generate every template. Reference-only use needs no installation.
+Clarify the creator's goal, smallest useful first version, acceptance conditions and next task before implementation. Reuse accepted decisions and existing planning records. Preliminary planning is reference use, not automatic adoption of the standard.
 
-The result is a small, reviewable setup: selected revision and acceptance status, project stage and version, reused instruction/evidence sources, missing coverage, applicable checks and confirmed update preference. No new document is needed when an existing one serves the purpose.
+When RES setup begins, first ask full RES or selected parts, then weekly update checks, Off or daily/monthly. Preserve existing answers and wait for missing choices. Keep selections and the exact source in one project entry point. Read only task-relevant selected guidance and copy only missing material; keep project history protected through updates and removal.
 
-Verify actual project checks and instruction discovery. For enabled updates, distinguish a registered background job from session-start checks; Off means neither. Prepare owner decisions still needed after completing safe, authorized work. Finish when setup is complete; do not use adoption as permission for a broad refactor or full historical audit.
+For GitHub setup, guide the person through the [account and repository steps](../docs/github-basics.md). Reuse existing repositories. Confirm the intended account, project and visibility before an authorized external write; do not change existing permissions or create accounts on the user's behalf. A saved plan is not permission for a release.
+
+Finish with the agreed plan or unresolved decisions, the source used, actual setup and check results, and one useful next step. Distinguish a configured schedule from a verified run and source access from fresh-session loading. Do not claim automatic synchronization or compliance from copied files.
 
 ## Licensing
 

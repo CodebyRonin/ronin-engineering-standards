@@ -4,6 +4,8 @@ This workflow takes a new project from its initial idea toward a verified launch
 
 **Assess the idea → agree a plan → set up → build a useful slice → verify → launch.**
 
+For a person new to development, use [the beginner guide](../docs/getting-started.md) to explain this path one step at a time. [GitHub basics](../docs/github-basics.md) supplies an optional project-home walkthrough; reuse existing tools and history. These guides explain the workflow without adding mandatory tools or another planning record.
+
 1. Follow the [project assessment workflow](project-assessment.md) before implementation. Agree the creator's intended outcome, users, feasibility, constraints, smallest useful launch, non-goals and success criteria; record material unknowns and the authorized next step.
 2. Inspect existing version sources and release history. Use the project's chosen version policy; when LIFE is adopted, initialize to `0.0.1` only if no version is established. Preserve existing identity; keep the product version distinct from RES and independent schema/components.
 3. Classify risk using [governance](../foundation/governance.md), identify data and trust boundaries, and document important failure modes. Evaluate realistic architectures and existing services; record consequential choices in a [design decision record](../templates/architecture-decision.md).

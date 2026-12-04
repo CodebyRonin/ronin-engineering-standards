@@ -2,6 +2,15 @@
 
 This file records what changed in each RES version and what users need to consider when updating. Add new changes at the top and preserve earlier release entries.
 
+## 0.6.0 — draft
+
+- Shorten the README around a clear invitation, a small setup prompt and the path from an agreed idea to checked work. Move deeper explanations to linked guides.
+- Add optional beginner guidance: define the first useful version, save one plan, set up only needed tools, follow selected standards and finish one task at a time. Keep later ideas separate while allowing deliberate plan changes.
+- Add plain-language GitHub setup: why a repository helps, account creation, a new private project, saving the plan, connecting a coding tool and understanding commits/pushes. Link official instructions and preserve existing repositories and visibility.
+- Route the main entry point and setup prompt through the appropriate guide. Planning can start as reference use; adoption still confirms full/selected scope and weekly/Off/daily/monthly update choices.
+- Make the validator's broken-link test create its own invalid link instead of depending on a particular README link. The validator's behavior and CI configuration are unchanged.
+- Preserve all 99 numbered rules, project-record protections, established versions, permissions, MIT licensing and repository visibility. No account, consuming project, schedule or deployment is created by this documentation update.
+
 ## 0.5.1 — draft
 
 - Clarify that checkpoints, task history, decisions, completed audits, test evidence and other populated records are project-owned, regardless of template origin, folder or an old install manifest.

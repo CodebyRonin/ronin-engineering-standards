@@ -6,6 +6,8 @@ This is the library's main entry point. It points people and AI to the file they
 
 | Purpose | Next step |
 |---|---|
+| Start with an idea or learn the basics | Use [the beginner guide](docs/getting-started.md) to agree a first version, save the plan and take one step at a time |
+| Create a GitHub account and project home | Follow [GitHub basics](docs/github-basics.md); reuse an existing repository instead of starting over |
 | Add RES to a project | Follow [adoption](docs/adoption.md); make the project's short RES.md from [this template](templates/RES.md) |
 | Use RES without installing it | Read the module names in [the catalog](standards/README.md), choose relevant guidance, and read only those sources |
 | Work in a project already using RES | Use that project's RES.md or designated equivalent, not this library's selection |
@@ -13,7 +15,9 @@ This is the library's main entry point. It points people and AI to the file they
 | Customize or remove an integration | [Customization](docs/customization.md) or [removal](docs/removing-res.md), only when requested |
 | Maintain RES itself | Follow [AGENTS.md](AGENTS.md) and [the maintenance contract](docs/maintaining.md) |
 
-For setup, ask **Full RES as provided (recommended), or choose only parts?** Then ask **Weekly update checks (recommended), Off, or daily/monthly?** Keep existing choices. Wait for explicit answers before activating scope or scheduling checks. Full RES includes all standard topics; it does not require reading every file for every task.
+Idea planning can begin as reference use before adoption or account setup. Agree the smallest useful version and how to check it before implementation; preserve an existing plan. Do not make GitHub a requirement for using RES.
+
+When RES setup begins, ask **Full RES as provided (recommended), or choose only parts?** Then ask **Weekly update checks (recommended), Off, or daily/monthly?** Keep existing choices. Wait for explicit answers before activating scope or scheduling checks. Full RES includes all standard topics; it does not require reading every file for every task.
 
 ## Keep loading focused
 

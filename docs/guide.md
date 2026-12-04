@@ -6,7 +6,17 @@ This guide explains how RES's principles, standards and working steps fit togeth
 
 This guide is optional background reading. For an AI setup task, begin with [RES.md](../RES.md); for a routine task, use the project's own instructions.
 
+Want help getting started? Use [the beginner guide](getting-started.md) for an idea, plan and first build task, or [GitHub basics](github-basics.md) for an account and project home. You can begin planning before installing RES. Existing projects keep their progress and skip completed steps.
+
 [The building blocks](#the-building-blocks) · [Project setup](#what-happens-during-setup) · [Versions and launch](#versions-and-launch) · [AI efficiency](#using-ai-without-repeating-everything) · [Agent handoffs](#working-across-different-agents) · [Updates](#keeping-up-with-res) · [Repository map](#where-to-find-the-details)
+
+## Why RES exists
+
+RES helps people build with confidence and creativity while keeping work understandable, tested, focused and secure. It aims to prevent AI slop and cowboy coding: software rushed out without clear intent, meaningful checks or responsibility for the result.
+
+Governance means a clear agreement about how the project is run and who decides. RES connects that agreement to practical engineering standards; it provides guidance and starting documents, while each project still needs real checks and working release controls.
+
+RES is open source and open to ideas. Share unclear instructions, unnecessary complexity or a practice that helped your project through [Contributing](../CONTRIBUTING.md). You do not need to write code to suggest an improvement.
 
 ## The building blocks
 
@@ -33,7 +43,7 @@ Each rule has a stable label, such as `AI-009`, so a developer or reviewer can p
 
 ## What happens during setup
 
-The [setup prompt](../templates/adoption-prompt.md) first asks whether to use full RES or choose parts, then asks about update frequency. It then guides the AI through inspection, adaptation and verification within the user's authority.
+The [setup prompt](../templates/adoption-prompt.md) helps a new builder agree a plan before implementation and preserves an existing project's plan. Preliminary planning is reference use. When adoption begins, its first setup questions remain full RES or selected parts, then update frequency; existing answers are reused. Setup then follows inspection, adaptation and verification within the user's authority.
 
 1. **Understand the project.** Identify its purpose, current state, version, existing instructions and owners.
 2. **Choose the RES reference.** Record the exact version and commit: the commit identifies the precise saved revision, including changes within a draft version.
@@ -129,6 +139,8 @@ For changed areas, compare the clean source, current project version and incomin
 
 A scheduled check prepares a proposal; it does not apply it. An authorized update verifies affected changes and records per-area sources if only part was accepted. Read [update checks](../workflows/res-updates.md) for the exact process.
 
+Project checkpoints, task history, decisions, completed audits and test evidence remain project-owned even when they began as RES templates. Updates change only identified RES details in shared files; fresh templates do not replace filled records. See [project-record protection](../workflows/res-updates.md#protect-project-records).
+
 ## Adapt it, extend it or leave
 
 Use one [project RES.md](../templates/RES.md) for selection, source pointers and setup-addition ownership. Installed projects keep selected local sources; reference-only users can work directly from the library. Adapters point to that same record.
@@ -139,6 +151,8 @@ Use one [project RES.md](../templates/RES.md) for selection, source pointers and
 
 | Need | Start here |
 |---|---|
+| Turn a new idea into a first useful version | [Beginner guide](getting-started.md) |
+| Set up GitHub and save a first plan | [GitHub basics](github-basics.md) |
 | Add RES to a project | [Setup prompt](../templates/adoption-prompt.md), [adoption guide](adoption.md) |
 | Assess an idea or existing product | [Project assessment](../workflows/project-assessment.md) |
 | Set the project's working rules | [Project contract](../templates/PROJECT.md), [agent entry point](../templates/AGENTS.md) |
@@ -161,4 +175,4 @@ python -m unittest discover -s scripts -p 'test_*.py'
 
 ## Licensing
 
-RES remains a draft for owner acceptance and is available under the [MIT License](../LICENSE). Keep its notice with copied RES material; see [status and licensing](../README.md#status-and-licensing).
+RES remains a draft for owner acceptance. Its standards, documentation, templates and supporting code use the [MIT License](../LICENSE). You can use, adapt and share them, including commercially; keep the copyright and license notice with copies or substantial portions. The license includes warranty and liability disclaimers. Your project's own license remains a separate choice. See [status and licensing](../README.md#status-and-licensing).

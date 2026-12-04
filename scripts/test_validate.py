@@ -48,7 +48,8 @@ class ValidationTests(unittest.TestCase):
         self.assert_error('malformed or missing rule heading')
 
     def test_broken_link(self):
-        self.change('README.md', '(foundation/principles.md)', '(missing.md)')
+        with (self.root / 'README.md').open('a', encoding='utf-8') as file:
+            file.write('\n[Broken test link](missing.md)\n')
         self.assert_error('invalid local link missing.md')
 
     def test_invalid_version(self):
